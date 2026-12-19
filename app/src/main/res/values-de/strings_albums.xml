@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Alben</string>
+    <string name="albums_all_photos">Alle Fotos</string>
+    <string name="albums_imported">Importiert</string>
+    <string name="albums_empty">Leer</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d Foto</item>
+        <item quantity="other">%d Fotos</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d Video</item>
+        <item quantity="other">%d Videos</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s und %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d Element</item>
+        <item quantity="other">%d Elemente</item>
+    </plurals>
+    <string name="albums_open">%1$s öffnen</string>
+    <string name="albums_new">Neues Album</string>
+    <string name="albums_create">Erstellen</string>
+    <string name="albums_name_label">Name</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">%d hinzufügen zu…</item>
+        <item quantity="other">%d hinzufügen zu…</item>
+    </plurals>
+    <string name="albums_new_detail">Erstellen und Auswahl hinzufügen</string>
+    <string name="albums_take_out_of">Aus %1$s entfernen</string>
+    <string name="albums_take_out_of_this">Aus diesem Album entfernen</string>
+    <string name="albums_take_out_detail">Sie bleiben in der Galerie</string>
+
+    <string name="locked_name">Gesperrt</string>
+    <string name="locked_row_empty">Mit PIN oder Fingerabdruck</string>
+    <string name="locked_pin_or_fingerprint">PIN oder Fingerabdruck</string>
+    <string name="locked_picker_detail">Versteckt, mit PIN oder Fingerabdruck</string>
+
+    <string name="locked_warning_title">Bevor Sie Fotos sperren</string>
+    <string name="locked_warning_line">Gesperrte Fotos werden nur in dieser App aufbewahrt. Wenn Sie die App deinstallieren oder ihren Speicher löschen, sind sie für immer weg. Nehmen Sie sie also vorher heraus.</string>
+    <string name="locked_choose_pin_button">PIN wählen</string>
+    <string name="locked_cancel">Abbrechen</string>
+
+    <string name="locked_choose_pin">PIN wählen</string>
+    <string name="locked_enter_again">PIN wiederholen</string>
+    <string name="locked_enter_pin">PIN eingeben</string>
+    <string name="locked_wrong_pin">Falsche PIN</string>
+    <string name="locked_no_match">Die PINs stimmen nicht überein. Wählen Sie neu.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Zu viele Versuche. Versuchen Sie es in %d Sekunde erneut.</item>
+        <item quantity="other">Zu viele Versuche. Versuchen Sie es in %d Sekunden erneut.</item>
+    </plurals>
+    <string name="locked_wait_until">Zu viele Versuche. Versuchen Sie es um %1$s erneut.</string>
+    <string name="locked_pin_rule_phone_lock">4 bis 8 Ziffern. Wenn Sie sie vergessen, können Sie mit der Displaysperre des Telefons eine neue wählen.</string>
+    <string name="locked_pin_rule_no_phone_lock">4 bis 8 Ziffern. Ohne sie lässt sich das Album Gesperrt nicht öffnen.</string>
+    <string name="locked_same_again">Dieselbe PIN noch einmal</string>
+    <string name="locked_or_fingerprint">Oder den Fingerabdrucksensor berühren</string>
+    <string name="locked_next">Weiter</string>
+    <string name="locked_use_fingerprint">Fingerabdruck verwenden</string>
+    <string name="locked_delete_digit">Ziffer löschen</string>
+    <string name="locked_forgot">PIN vergessen?</string>
+    <string name="locked_forgot_no_phone_lock">Ohne seine PIN lässt sich das Album Gesperrt nicht öffnen.</string>
+
+    <string name="locked_fingerprint_title">Album Gesperrt</string>
+    <string name="locked_fingerprint_subtitle">Berühren Sie den Fingerabdrucksensor</string>
+    <string name="locked_use_pin">PIN verwenden</string>
+    <string name="locked_new_pin_title">Neue PIN für Gesperrt festlegen</string>
+    <string name="locked_new_pin_subtitle">Mit der Displaysperre des Telefons entsperren</string>
+</resources>

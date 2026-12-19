@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dutch, informal "je", buttons as infinitives. -->
+    <string name="common_back">Terug</string>
+    <string name="common_done_selecting">Klaar met selecteren</string>
+    <string name="common_close">Sluiten</string>
+    <string name="common_previous_page">Vorige pagina</string>
+    <string name="common_next_page">Volgende pagina</string>
+    <string name="common_timer_off">Timer, uit</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Timer, %d seconde</item>
+        <item quantity="other">Timer, %d seconden</item>
+    </plurals>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Album</string>
+    <string name="albums_all_photos">Tutte le foto</string>
+    <string name="albums_imported">Importati</string>
+    <string name="albums_empty">Vuoto</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d foto</item>
+        <item quantity="many">%d foto</item>
+        <item quantity="other">%d foto</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d video</item>
+        <item quantity="many">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s e %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d elemento</item>
+        <item quantity="many">%d elementi</item>
+        <item quantity="other">%d elementi</item>
+    </plurals>
+    <string name="albums_open">aprire %1$s</string>
+    <string name="albums_new">Nuovo album</string>
+    <string name="albums_create">Crea</string>
+    <string name="albums_name_label">Nome</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">Aggiungi %d a…</item>
+        <item quantity="many">Aggiungi %d a…</item>
+        <item quantity="other">Aggiungi %d a…</item>
+    </plurals>
+    <string name="albums_new_detail">Creane uno e aggiungile lì</string>
+    <string name="albums_take_out_of">Togli da %1$s</string>
+    <string name="albums_take_out_of_this">Togli da questo album</string>
+    <string name="albums_take_out_detail">Restano nella Galleria</string>
+
+    <string name="locked_name">Protetto</string>
+    <string name="locked_row_empty">Si apre con PIN o impronta</string>
+    <string name="locked_pin_or_fingerprint">PIN o impronta</string>
+    <string name="locked_picker_detail">Nascosto, con PIN o impronta</string>
+
+    <string name="locked_warning_title">Prima di proteggere le foto</string>
+    <string name="locked_warning_line">Le foto protette restano solo dentro questa app. Se la disinstalli o ne cancelli lo spazio di archiviazione, vengono eliminate per sempre. Prima spostale fuori.</string>
+    <string name="locked_choose_pin_button">Scegli un PIN</string>
+    <string name="locked_cancel">Annulla</string>
+
+    <string name="locked_choose_pin">Scegli un PIN</string>
+    <string name="locked_enter_again">Inseriscilo di nuovo</string>
+    <string name="locked_enter_pin">Inserisci il PIN</string>
+    <string name="locked_wrong_pin">PIN errato</string>
+    <string name="locked_no_match">Non coincidono. Scegli di nuovo.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Troppi tentativi. Riprova tra %d secondo.</item>
+        <item quantity="many">Troppi tentativi. Riprova tra %d secondi.</item>
+        <item quantity="other">Troppi tentativi. Riprova tra %d secondi.</item>
+    </plurals>
+    <string name="locked_wait_until">Troppi tentativi. Riprova alle %1$s.</string>
+    <string name="locked_pin_rule_phone_lock">Da 4 a 8 cifre. Se lo dimentichi, il blocco del telefono ti permette di sceglierne uno nuovo.</string>
+    <string name="locked_pin_rule_no_phone_lock">Da 4 a 8 cifre. Senza questo PIN, Protetto non si può aprire.</string>
+    <string name="locked_same_again">Lo stesso PIN di nuovo</string>
+    <string name="locked_or_fingerprint">Oppure tocca il sensore di impronte</string>
+    <string name="locked_next">Avanti</string>
+    <string name="locked_use_fingerprint">Usa l’impronta</string>
+    <string name="locked_delete_digit">Elimina cifra</string>
+    <string name="locked_forgot">PIN dimenticato?</string>
+    <string name="locked_forgot_no_phone_lock">Senza il suo PIN, Protetto non si può aprire.</string>
+
+    <string name="locked_fingerprint_title">Album Protetto</string>
+    <string name="locked_fingerprint_subtitle">Tocca il sensore di impronte</string>
+    <string name="locked_use_pin">Usa il PIN</string>
+    <string name="locked_new_pin_title">Nuovo PIN per Protetto</string>
+    <string name="locked_new_pin_subtitle">Sblocca con il blocco del telefono</string>
+</resources>

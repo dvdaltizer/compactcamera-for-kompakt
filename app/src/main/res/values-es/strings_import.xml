@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Importar</string>
+    <string name="import_title_count">Importar %1$d</string>
+    <string name="import_select_all">Todos</string>
+    <string name="import_select_none">Ninguno</string>
+
+    <string name="import_reading_title">Leyendo…</string>
+    <string name="import_reading_line">Una cámara con la tarjeta llena puede tardar un minuto.</string>
+    <string name="import_allow_camera">Permitir la cámara</string>
+    <string name="import_allow_reader">Permitir el lector</string>
+    <string name="import_allow_line">Toca Aceptar cuando Android lo pida para que CompactCamera pueda leerlo.</string>
+    <string name="import_wrong_pick_title">Elige la tarjeta, no el teléfono</string>
+    <string name="import_one_step_title">Un paso para esta tarjeta</string>
+    <string name="import_wrong_pick_named">Eso era el almacenamiento del teléfono. Toca ☰ arriba a la izquierda, elige %1$s y luego Usar esta carpeta.</string>
+    <string name="import_wrong_pick">Eso era el almacenamiento del teléfono. Toca ☰ arriba a la izquierda, elige la tarjeta y luego Usar esta carpeta.</string>
+    <string name="import_picker_opens_named">Android muestra su pantalla de archivos una vez por tarjeta. Se abre en %1$s: toca Usar esta carpeta abajo y luego Permitir.</string>
+    <string name="import_picker_opens">Android muestra su pantalla de archivos una vez por tarjeta. Se abre en la tarjeta: toca Usar esta carpeta abajo y luego Permitir.</string>
+    <string name="import_picker_choose">Android muestra su pantalla de archivos una vez por tarjeta. Toca ☰ arriba a la izquierda, elige la tarjeta y luego Usar esta carpeta y Permitir.</string>
+    <string name="import_open_named">Abrir %1$s</string>
+    <string name="import_open_card">Abrir la tarjeta</string>
+    <string name="import_nothing_title">Nada que importar</string>
+    <string name="import_nothing_line">Conecta un lector de tarjetas o una cámara por USB (en modo PTP o de almacenamiento). Aquí aparecerán sus fotos y vídeos.</string>
+
+    <string name="import_leave_out_action">Dejar fuera</string>
+    <string name="import_import_this_action">Importar esto</string>
+    <string name="import_photo_desc">Foto %1$s</string>
+    <string name="import_video_desc">Vídeo %1$s</string>
+    <string name="import_photo_already_desc">Foto %1$s, ya está en la Galería</string>
+    <string name="import_video_already_desc">Vídeo %1$s, ya está en la Galería</string>
+    <string name="import_photo_state_ticked">Se importará</string>
+    <string name="import_photo_state_left_out">No se importará</string>
+
+    <string name="import_day_today">Hoy</string>
+    <string name="import_day_yesterday">Ayer</string>
+    <plurals name="import_day_ticked">
+        <item quantity="one">%1$d de %2$d marcado</item>
+        <item quantity="many">%1$d de %2$d marcados</item>
+        <item quantity="other">%1$d de %2$d marcados</item>
+    </plurals>
+    <plurals name="import_day_all_imported">
+        <item quantity="one">Ya está importado</item>
+        <item quantity="many">Los %1$d ya importados</item>
+        <item quantity="other">Los %1$d ya importados</item>
+    </plurals>
+    <plurals name="import_day_some_imported">
+        <item quantity="one">Nuevos: %1$d, importados: %2$d</item>
+        <item quantity="many">Nuevos: %1$d, importados: %2$d</item>
+        <item quantity="other">Nuevos: %1$d, importados: %2$d</item>
+    </plurals>
+    <string name="import_day_leave_out_action">Dejar fuera este día</string>
+    <string name="import_day_import_action">Importar este día</string>
+    <string name="import_day_open_action">Abrir este día</string>
+    <string name="import_day_state_ticked">Se importará</string>
+    <string name="import_day_state_partly">Marcado en parte</string>
+    <string name="import_day_state_left_out">No se importará</string>
+
+    <plurals name="import_photos_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="many">%d de fotos</item>
+        <item quantity="other">%d fotos</item>
+    </plurals>
+    <plurals name="import_videos_count">
+        <item quantity="one">%d vídeo</item>
+        <item quantity="many">%d de vídeos</item>
+        <item quantity="other">%d vídeos</item>
+    </plurals>
+    <string name="import_photos_and_videos">%1$s y %2$s</string>
+
+    <string name="import_button">Importar %1$s</string>
+    <string name="import_progress">Importando %1$d de %2$d…</string>
+    <string name="import_checking_videos">Comprobando los vídeos…</string>
+    <string name="import_hint_days">Marca un día o ábrelo</string>
+    <string name="import_hint_photos">Marca qué importar</string>
+
+    <plurals name="import_done">
+        <item quantity="one">%d IMPORTADO</item>
+        <item quantity="many">%d IMPORTADOS</item>
+        <item quantity="other">%d IMPORTADOS</item>
+    </plurals>
+    <plurals name="import_done_stopped">
+        <item quantity="one">%d IMPORTADO, DETENIDO</item>
+        <item quantity="many">%d IMPORTADOS, DETENIDO</item>
+        <item quantity="other">%d IMPORTADOS, DETENIDO</item>
+    </plurals>
+    <plurals name="import_done_some_failed">
+        <item quantity="one">%1$d importados, %2$d falló</item>
+        <item quantity="many">%1$d importados, %2$d fallaron</item>
+        <item quantity="other">%1$d importados, %2$d fallaron</item>
+    </plurals>
+
+    <string name="import_save_where">¿Dónde guardar?</string>
+    <string name="import_save_line">%1$s, %2$s</string>
+    <string name="import_place_phone">Teléfono</string>
+    <string name="import_place_sd">Tarjeta microSD</string>
+    <string name="import_free_space">%1$s libres</string>
+    <string name="import_not_enough_room">sin espacio</string>
+    <string name="import_cancel">Cancelar</string>
+
+    <string name="import_tile_4k_video">Vídeo 4K</string>
+    <string name="import_tile_p_video">Vídeo %1$dp</string>
+    <string name="import_tile_video">Vídeo</string>
+
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_grid">Siatka</string>
+    <string name="settings_level">Poziomica</string>
+    <string name="settings_show_each_shot">Pokazuj każde ujęcie</string>
+    <string name="settings_scan_qr">Skanuj kody QR</string>
+    <string name="settings_location">Lokalizacja</string>
+    <string name="settings_location_on_detail">Zapisywana w każdym zdjęciu i filmie i udostępniana razem z nimi</string>
+    <string name="settings_location_off_detail">Zapisuje, gdzie zrobiono każde zdjęcie i film</string>
+    <string name="settings_video">Wideo</string>
+    <string name="settings_coffee">Postaw mi kawę</string>
+    <string name="settings_coffee_detail">Napiwek na podziękowanie</string>
+    <string name="settings_about">O aplikacji</string>
+
+    <string name="settings_video_title">Wideo</string>
+    <string name="settings_fps">%d fps</string>
+    <string name="settings_stabilization">Stabilizacja</string>
+    <string name="settings_steady_smooth">Płynna</string>
+    <string name="settings_steady_smooth_detail">Najstabilniejsza, nieco mocniej przycina kadr</string>
+    <string name="settings_steady_standard">Standardowa</string>
+    <string name="settings_steady_standard_detail">Wbudowana w aparat, lżejsza</string>
+    <string name="settings_steady_off">Wyłączona</string>
+    <string name="settings_steady_off_detail">Bez stabilizacji, najszerszy kadr</string>
+    <string name="settings_pause_viewfinder">Wstrzymanie podglądu</string>
+    <string name="settings_pause_viewfinder_detail">Podczas nagrywania mniej utraconych klatek, ale ekran pokazuje ostatni obraz</string>
+    <string name="settings_focus_exposure">Ostrość i ekspozycja</string>
+    <string name="settings_focus_locked">Zablokuj na początku nagrania</string>
+    <string name="settings_focus_locked_detail">Ustawiane na środek kadru, potem stałe</string>
+    <string name="settings_focus_continuous">Podążaj za sceną</string>
+    <string name="settings_focus_continuous_detail">Dopasowuje się w trakcie filmowania</string>
+
+    <string name="about_title">O aplikacji</string>
+    <string name="about_app">Aplikacja</string>
+    <string name="about_version">Wersja</string>
+    <string name="about_made_by">Autor</string>
+    <string name="about_questions">Pytania</string>
+    <string name="about_photos">Zdjęcia</string>
+    <string name="about_photos_value">3264 × 2448 (8 MP), JPEG prosto z aparatu z pełnymi danymi EXIF</string>
+    <string name="about_privacy">Prywatność</string>
+    <string name="about_privacy_value">Bez internetu i bez kont. Zdjęcia i filmy zostają w tym telefonie. Lokalizacja, jeśli jest włączona, jest odczytywana tylko przy otwartym aparacie.</string>
+    <string name="about_privacy_policy">Polityka prywatności</string>
+    <string name="about_privacy_policy_header">Polityka prywatności</string>
+    <string name="about_terms">Warunki korzystania</string>
+    <string name="about_terms_header">Warunki korzystania</string>
+    <string name="about_licences">Licencje open source</string>
+    <string name="about_licences_header">Licencje open source</string>
+    <string name="about_made_with_love">Z miłością dla Mudita Kompakt stworzyło\nSlow Pixels</string>
+    <string name="about_bible_verse">Łukasza 11,9 UBG</string>
+    <string name="about_document_in_english">Ten dokument jest w języku angielskim.</string>
+
+    <string name="coffee_title">Postaw mi kawę</string>
+    <string name="coffee_body">CompactCamera jest bezpłatna i taka zostanie. Jeśli ci się przydaje i chcesz podziękować, możesz postawić mi kawę. Zeskanuj kod innym telefonem.</string>
+    <string name="coffee_qr_description">Kod QR do slowpixels.com/coffee</string>
+
+    <string name="share_photo">Udostępnij zdjęcie</string>
+    <string name="share_video">Udostępnij film</string>
+    <plurals name="share_photos">
+        <item quantity="one">Udostępnij %d zdjęcie</item>
+        <item quantity="few">Udostępnij %d zdjęcia</item>
+        <item quantity="many">Udostępnij %d zdjęć</item>
+        <item quantity="other">Udostępnij %d zdjęcia</item>
+    </plurals>
+    <plurals name="share_videos">
+        <item quantity="one">Udostępnij %d film</item>
+        <item quantity="few">Udostępnij %d filmy</item>
+        <item quantity="many">Udostępnij %d filmów</item>
+        <item quantity="other">Udostępnij %d filmu</item>
+    </plurals>
+    <plurals name="share_items">
+        <item quantity="one">Udostępnij %d element</item>
+        <item quantity="few">Udostępnij %d elementy</item>
+        <item quantity="many">Udostępnij %d elementów</item>
+        <item quantity="other">Udostępnij %d elementu</item>
+    </plurals>
+    <string name="share_none_title">Żadna aplikacja ich nie przyjmie</string>
+    <string name="share_none_line">Zainstaluj komunikator, aby udostępniać zdjęcia i filmy.</string>
+</resources>

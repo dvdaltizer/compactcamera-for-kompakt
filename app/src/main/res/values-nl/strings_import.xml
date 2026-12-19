@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Importeren</string>
+    <string name="import_title_count">%1$d importeren</string>
+    <string name="import_select_all">Alle</string>
+    <string name="import_select_none">Geen</string>
+
+    <string name="import_reading_title">Lezen…</string>
+    <string name="import_reading_line">Een camera met een volle kaart kan een minuut nodig hebben.</string>
+    <string name="import_allow_camera">Camera toestaan</string>
+    <string name="import_allow_reader">Kaartlezer toestaan</string>
+    <string name="import_allow_line">Tik op OK als Android erom vraagt, zodat CompactCamera hem kan lezen.</string>
+    <string name="import_wrong_pick_title">Kies de kaart, niet de telefoon</string>
+    <string name="import_one_step_title">Eén stap voor deze kaart</string>
+    <string name="import_wrong_pick_named">Dat was de eigen opslag van de telefoon. Tik linksboven op ☰, kies %1$s en dan Deze map gebruiken.</string>
+    <string name="import_wrong_pick">Dat was de eigen opslag van de telefoon. Tik linksboven op ☰, kies de kaart en dan Deze map gebruiken.</string>
+    <string name="import_picker_opens_named">Android toont zijn bestandsscherm één keer per kaart. Het opent op %1$s. Tik onderaan op Deze map gebruiken en dan op Toestaan.</string>
+    <string name="import_picker_opens">Android toont zijn bestandsscherm één keer per kaart. Het opent op de kaart. Tik onderaan op Deze map gebruiken en dan op Toestaan.</string>
+    <string name="import_picker_choose">Android toont zijn bestandsscherm één keer per kaart. Tik linksboven op ☰, kies de kaart en tik dan op Deze map gebruiken en Toestaan.</string>
+    <string name="import_open_named">%1$s openen</string>
+    <string name="import_open_card">Kaart openen</string>
+    <string name="import_nothing_title">Niets te importeren</string>
+    <string name="import_nothing_line">Sluit een kaartlezer aan, of een camera via USB (in de PTP- of opslagstand). De foto’s en video’s erop verschijnen hier.</string>
+
+    <string name="import_leave_out_action">Weglaten</string>
+    <string name="import_import_this_action">Dit importeren</string>
+    <string name="import_photo_desc">Foto %1$s</string>
+    <string name="import_video_desc">Video %1$s</string>
+    <string name="import_photo_already_desc">Foto %1$s, al in de Galerij</string>
+    <string name="import_video_already_desc">Video %1$s, al in de Galerij</string>
+    <string name="import_photo_state_ticked">Wordt geïmporteerd</string>
+    <string name="import_photo_state_left_out">Weggelaten</string>
+
+    <string name="import_day_today">Vandaag</string>
+    <string name="import_day_yesterday">Gisteren</string>
+    <plurals name="import_day_ticked">
+        <item quantity="one">%1$d van %2$d aangevinkt</item>
+        <item quantity="other">%1$d van %2$d aangevinkt</item>
+    </plurals>
+    <plurals name="import_day_all_imported">
+        <item quantity="one">Al geïmporteerd</item>
+        <item quantity="other">Alle %1$d geïmporteerd</item>
+    </plurals>
+    <plurals name="import_day_some_imported">
+        <item quantity="one">%1$d nieuw, %2$d geïmporteerd</item>
+        <item quantity="other">%1$d nieuw, %2$d geïmporteerd</item>
+    </plurals>
+    <string name="import_day_leave_out_action">Deze dag weglaten</string>
+    <string name="import_day_import_action">Deze dag importeren</string>
+    <string name="import_day_open_action">Deze dag openen</string>
+    <string name="import_day_state_ticked">Wordt geïmporteerd</string>
+    <string name="import_day_state_partly">Deels aangevinkt</string>
+    <string name="import_day_state_left_out">Weggelaten</string>
+
+    <plurals name="import_photos_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foto’s</item>
+    </plurals>
+    <plurals name="import_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video’s</item>
+    </plurals>
+    <string name="import_photos_and_videos">%1$s en %2$s</string>
+
+    <string name="import_button">%1$s importeren</string>
+    <string name="import_progress">%1$d van %2$d importeren…</string>
+    <string name="import_checking_videos">Video’s controleren…</string>
+    <string name="import_hint_days">Vink een dag aan of open hem</string>
+    <string name="import_hint_photos">Vink aan wat je importeert</string>
+
+    <plurals name="import_done">
+        <item quantity="one">%d GEÏMPORTEERD</item>
+        <item quantity="other">%d GEÏMPORTEERD</item>
+    </plurals>
+    <plurals name="import_done_stopped">
+        <item quantity="one">%d GEÏMPORTEERD, GESTOPT</item>
+        <item quantity="other">%d GEÏMPORTEERD, GESTOPT</item>
+    </plurals>
+    <plurals name="import_done_some_failed">
+        <item quantity="one">%1$d geïmporteerd, %2$d mislukt</item>
+        <item quantity="other">%1$d geïmporteerd, %2$d mislukt</item>
+    </plurals>
+
+    <string name="import_save_where">Waar opslaan?</string>
+    <string name="import_save_line">%1$s, %2$s</string>
+    <string name="import_place_phone">Telefoon</string>
+    <string name="import_place_sd">microSD-kaart</string>
+    <string name="import_free_space">%1$s vrij</string>
+    <string name="import_not_enough_room">te weinig ruimte</string>
+    <string name="import_cancel">Annuleren</string>
+
+    <string name="import_tile_4k_video">4K-video</string>
+    <string name="import_tile_p_video">%1$dp-video</string>
+    <string name="import_tile_video">Video</string>
+</resources>

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Photo and video details (Gallery › Details): row labels on the left. Keep each label short, about 14 characters. ===== -->
+
+    <!-- Details row label: when the photo or video was taken (value is a date and time). -->
+    <string name="details_taken">Taken</string>
+    <!-- Details row label: how long a video runs (value like 2:15). -->
+    <string name="details_length">Length</string>
+    <!-- Details row label: picture size in pixels (value like 1920 × 1080 · 30 fps, or 3264 × 2448 · 8.0 MP). -->
+    <string name="details_size">Size</string>
+    <!-- Details row label: a video's data rate (value like 12.0 Mb/s). -->
+    <string name="details_bitrate">Bitrate</string>
+    <!-- Details row label: where the photo or video was taken (value is latitude and longitude). -->
+    <string name="details_place">Place</string>
+    <!-- Details row label: a video's picture codec (value like HEVC (H.265)). -->
+    <string name="details_video">Video</string>
+    <!-- Details row label: a video's sound track (value like AAC · stereo · 48 kHz). -->
+    <string name="details_sound">Sound</string>
+    <!-- Details row label: the camera that took the photo (value like Panasonic DC-S5M2). -->
+    <string name="details_camera">Camera</string>
+    <!-- Details row label: the lens model written in the photo. -->
+    <string name="details_lens">Lens</string>
+    <!-- Details row label: the lens's focal length (value like 3.3 mm (24 mm equivalent)). -->
+    <string name="details_focal_length">Focal length</string>
+    <!-- Details row label: shutter speed, aperture and ISO (value like 1/60 s · f/2.8 · ISO 200). -->
+    <string name="details_exposure">Exposure</string>
+    <!-- Details row label: whether the flash fired. -->
+    <string name="details_flash">Flash</string>
+    <!-- Details row value for Flash: the flash went off for this photo. -->
+    <string name="details_flash_fired">Fired</string>
+    <!-- Details row value for Flash: the flash did not go off. -->
+    <string name="details_flash_off">Off</string>
+    <!-- Details row label: the photographer's name written in the photo. -->
+    <string name="details_by">By</string>
+    <!-- Details row label: the copyright notice written in the photo. -->
+    <string name="details_copyright">Copyright</string>
+    <!-- Details row label: the app or firmware that wrote the photo (value like CompactCamera 1.0.8). -->
+    <string name="details_software">Software</string>
+    <!-- Details row label: the file's name and size (value like IMG_20261130_140509.jpg · 3.2 MB). -->
+    <string name="details_file">File</string>
+
+    <!-- Details, Sound row: one sound channel. Joined with the codec and sample rate by " · ". -->
+    <string name="details_sound_mono">mono</string>
+    <!-- Details, Sound row: two sound channels. Joined with the codec and sample rate by " · ". -->
+    <string name="details_sound_stereo">stereo</string>
+    <!-- Details, Sound row: three or more sound channels. %1$d = how many channels. -->
+    <plurals name="details_sound_channels">
+        <item quantity="one">%1$d channel</item>
+        <item quantity="other">%1$d channels</item>
+    </plurals>
+
+    <!-- A file size under 1 KB, in Details and when importing from a card. %1$d = how many bytes. -->
+    <plurals name="details_bytes">
+        <item quantity="one">%1$d byte</item>
+        <item quantity="other">%1$d bytes</item>
+    </plurals>
+
+    <!-- Details, Focal length value. %1$s = the lens's real focal length in mm (like 3.3); %2$d = the focal length a 35 mm film camera would need for the same view (like 24). -->
+    <string name="details_lens_equivalent">%1$s mm (%2$d mm equivalent)</string>
+
+    <!-- Details row label: the camera's exposure mode (value like Aperture priority). -->
+    <string name="details_mode">Mode</string>
+    <!-- Details, Mode value: everything set by hand. -->
+    <string name="details_mode_manual">Manual</string>
+    <!-- Details, Mode value: the camera's program mode. -->
+    <string name="details_mode_program">Program</string>
+    <!-- Details, Mode value: aperture chosen by hand, shutter by the camera. -->
+    <string name="details_mode_aperture">Aperture priority</string>
+    <!-- Details, Mode value: shutter chosen by hand, aperture by the camera. -->
+    <string name="details_mode_shutter">Shutter priority</string>
+    <!-- Details, Mode value: the camera's creative program (favours depth of field). -->
+    <string name="details_mode_creative">Creative</string>
+    <!-- Details, Mode value: the camera's action program (favours fast shutter). -->
+    <string name="details_mode_action">Action</string>
+    <!-- Details, Mode value: the camera's portrait scene mode. -->
+    <string name="details_mode_portrait">Portrait</string>
+    <!-- Details, Mode value: the camera's landscape scene mode. -->
+    <string name="details_mode_landscape">Landscape</string>
+
+    <!-- Details row label: exposure compensation (value like +0.7 EV). -->
+    <string name="details_compensation">Compensation</string>
+
+    <!-- Details row label: how the camera measured light (value like Centre-weighted). -->
+    <string name="details_metering">Metering</string>
+    <!-- Details, Metering value. -->
+    <string name="details_metering_average">Average</string>
+    <!-- Details, Metering value. -->
+    <string name="details_metering_centre">Centre-weighted</string>
+    <!-- Details, Metering value. -->
+    <string name="details_metering_spot">Spot</string>
+    <!-- Details, Metering value. -->
+    <string name="details_metering_multi_spot">Multi-spot</string>
+    <!-- Details, Metering value: matrix or evaluative metering. -->
+    <string name="details_metering_multi_zone">Multi-zone</string>
+    <!-- Details, Metering value. -->
+    <string name="details_metering_partial">Partial</string>
+
+    <!-- Details row label: the white balance setting (value like Auto or Daylight). -->
+    <string name="details_white_balance">White balance</string>
+    <!-- Details, White balance value: set by the camera on its own. -->
+    <string name="details_white_balance_auto">Auto</string>
+    <!-- Details, White balance value: set by the photographer, light source unknown. -->
+    <string name="details_white_balance_by_hand">Set by hand</string>
+    <!-- Details, White balance value: the light source chosen. -->
+    <string name="details_light_daylight">Daylight</string>
+    <!-- Details, White balance value: the light source chosen. -->
+    <string name="details_light_fluorescent">Fluorescent</string>
+    <!-- Details, White balance value: the light source chosen (incandescent bulbs). -->
+    <string name="details_light_tungsten">Tungsten</string>
+    <!-- Details, White balance value: the light source chosen (camera flash). -->
+    <string name="details_light_flash">Flash</string>
+    <!-- Details, White balance value: the light source chosen (sunny weather). -->
+    <string name="details_light_fine_weather">Fine weather</string>
+    <!-- Details, White balance value: the light source chosen. -->
+    <string name="details_light_cloudy">Cloudy</string>
+    <!-- Details, White balance value: the light source chosen. -->
+    <string name="details_light_shade">Shade</string>
+
+    <!-- ===== Folder albums (Albums list and the album's title). Keep under about 20 characters. Only the name shown changes; the folder on the phone keeps its own name. ===== -->
+
+    <!-- Album name for the phone's Screenshots folder. -->
+    <string name="details_folder_screenshots">Screenshots</string>
+    <!-- Album name for the phone's Download folder. -->
+    <string name="details_folder_downloads">Downloads</string>
+    <!-- Album name for pictures stored at the top of the phone's storage, in no folder. -->
+    <string name="details_folder_phone">Phone</string>
+
+    <!-- ===== Things found in a photo's text (Text screen rows and the sheet opened from them) ===== -->
+
+    <!-- Kind of thing found in a photo's text: a row title and its sheet's title. Under about 20 characters. -->
+    <string name="finds_kind_phone">Phone number</string>
+    <!-- Kind of thing found in a photo's text: a street address. Row title and sheet title. -->
+    <string name="finds_kind_address">Address</string>
+    <!-- Kind of thing found in a photo's text: a web link. Row title and sheet title. -->
+    <string name="finds_kind_link">Link</string>
+    <!-- Kind of thing found in a photo's text: an email address. Row title and sheet title. -->
+    <string name="finds_kind_email">Email</string>
+
+    <!-- Button on a found phone number's sheet: opens the phone's dialler. Under about 20 characters. -->
+    <string name="finds_action_call">Call</string>
+    <!-- Button on a found phone number's sheet: writes a text message to it. Under about 20 characters. -->
+    <string name="finds_action_message">Message</string>
+    <!-- Button on a found phone number's or email's sheet: adds it to Contacts. Under about 20 characters. -->
+    <string name="finds_action_add_contact">Add to contacts</string>
+    <!-- Button on a found address's sheet: shows it in a maps app. Under about 20 characters. -->
+    <string name="finds_action_map">Map</string>
+    <!-- Button on a found link's sheet: opens it in the browser. Under about 20 characters. -->
+    <string name="finds_action_open">Open</string>
+
+    <!-- ===== QR codes (the pill over the picture and its sheet) ===== -->
+
+    <!-- Kind of QR code, the sheet's title: a web address. Under about 20 characters. -->
+    <string name="qr_kind_website">Website</string>
+    <!-- Kind of QR code, the sheet's title: a Wi-Fi network to join. -->
+    <string name="qr_kind_wifi">Wi-Fi</string>
+    <!-- Kind of QR code, the sheet's title: a phone number. -->
+    <string name="qr_kind_phone">Phone number</string>
+    <!-- Kind of QR code, the sheet's title: a text message to send. -->
+    <string name="qr_kind_message">Message</string>
+    <!-- Kind of QR code, the sheet's title: a place on a map. -->
+    <string name="qr_kind_place">Place</string>
+    <!-- Kind of QR code, the sheet's title: a person's contact card. -->
+    <string name="qr_kind_contact">Contact</string>
+    <!-- Kind of QR code, the sheet's title: plain text. -->
+    <string name="qr_kind_text">Text</string>
+    <!-- The pill's line for a contact card with no name, number or email in it. -->
+    <string name="qr_contact_unnamed">Contact</string>
+
+    <!-- Button on a QR code's sheet: opens the website. Under about 20 characters. -->
+    <string name="qr_action_open">Open</string>
+    <!-- Button on a QR code's sheet: opens the phone's dialler with the number. -->
+    <string name="qr_action_call">Call</string>
+    <!-- Button on a QR code's sheet: writes the text message. -->
+    <string name="qr_action_message">Message</string>
+    <!-- Button on a QR code's sheet: shows the place in a maps app. -->
+    <string name="qr_action_map">Map</string>
+    <!-- Button on a QR code's sheet: adds the contact card to Contacts. -->
+    <string name="qr_action_add_contact">Add contact</string>
+    <!-- Button on a Wi-Fi QR code's sheet: joins the network. -->
+    <string name="qr_action_join">Join</string>
+    <!-- Button on a QR code's sheet: copies what the code holds. -->
+    <string name="qr_copy">Copy</string>
+    <!-- Button on a Wi-Fi QR code's sheet: copies the network's password. -->
+    <string name="qr_copy_password">Copy password</string>
+    <!-- Button closing a QR code's sheet. -->
+    <string name="qr_cancel">Cancel</string>
+    <!-- Line on a Wi-Fi QR code's sheet, under the network name. %1$s = the password. -->
+    <string name="qr_wifi_password">Password: %1$s</string>
+    <!-- Short note shown in a pill after a QR code's text is copied. All capitals in English; under about 12 characters. -->
+    <string name="qr_copied">COPIED</string>
+    <!-- Note shown when no app could open what the code holds. -->
+    <string name="qr_cant_open">That couldn\'t be opened.</string>
+    <!-- TalkBack: what tapping the QR pill does. -->
+    <string name="qr_open_action">Open QR code</string>
+    <!-- TalkBack: the QR pill read aloud. %1$s = the kind of code (like Website); %2$s = its short line (like example.com). -->
+    <string name="qr_pill_description">QR code, %1$s: %2$s</string>
+    <!-- Name given to the copied text on the clipboard (some phones show it). -->
+    <string name="qr_clip_label">QR code</string>
+
+    <!-- ===== Text read from a photo (the Text screen) ===== -->
+
+    <!-- Text screen title, when the whole photo was read. Under about 20 characters. -->
+    <string name="text_title">Text</string>
+    <!-- Text screen title, when only the zoomed-in part was read. Under about 20 characters. -->
+    <string name="text_title_in_view">Text in view</string>
+    <!-- Header button: copies all the text read. Under about 12 characters. -->
+    <string name="text_copy_all">Copy all</string>
+    <!-- Header button after Copy all was pressed, for 3 seconds. Under about 12 characters. -->
+    <string name="text_copied">Copied</string>
+    <!-- Short note shown in a pill after text is copied. All capitals in English; under about 12 characters. -->
+    <string name="text_copied_note">COPIED</string>
+    <!-- Shown while the photo's text is being read. -->
+    <string name="text_reading">Reading text…</string>
+    <!-- Shown when no text was found in the photo. -->
+    <string name="text_none">No text found</string>
+    <!-- Hint under "No text found" when only the zoomed-in part was read. -->
+    <string name="text_none_zoomed_hint">Zoom out to read the whole photo.</string>
+    <!-- Hint under "No text found" when the whole photo was read. -->
+    <string name="text_none_hint">Zoom in on small text, then try again.</string>
+    <!-- Heading above all the text read from the photo, under the things found in it. -->
+    <string name="text_all">All text</string>
+    <!-- Note shown when no app could open what was found. -->
+    <string name="text_cant_open">That couldn\'t be opened.</string>
+    <!-- Button on a found thing's sheet: copies it. -->
+    <string name="text_copy">Copy</string>
+    <!-- Button closing a found thing's sheet. -->
+    <string name="text_cancel">Cancel</string>
+    <!-- Name given to the copied text on the clipboard (some phones show it). -->
+    <string name="text_clip_label">Text</string>
+</resources>

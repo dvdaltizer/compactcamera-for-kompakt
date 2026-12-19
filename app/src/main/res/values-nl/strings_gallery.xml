@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery_title">Galerij</string>
+    <string name="gallery_locked_title">Vergrendeld</string>
+    <string name="gallery_album_fallback">Album</string>
+    <string name="gallery_new_pin_title">Nieuwe PIN</string>
+    <string name="gallery_select_title">Selecteren</string>
+    <plurals name="gallery_selected_count">
+        <item quantity="one">%d geselecteerd</item>
+        <item quantity="other">%d geselecteerd</item>
+    </plurals>
+    <string name="gallery_select_none">Geen</string>
+    <string name="gallery_select_all">Alle</string>
+    <string name="gallery_import">Import</string>
+    <string name="gallery_albums">Albums</string>
+    <string name="gallery_edit">Bewerken</string>
+    <string name="gallery_pin_button">PIN</string>
+    <string name="gallery_select_action">Selecteren</string>
+
+    <string name="gallery_empty_title">Nog geen foto’s</string>
+    <string name="gallery_empty_line">Foto’s en video’s die je maakt, verschijnen hier.</string>
+    <string name="gallery_locked_empty_title">Niets vergrendeld</string>
+    <string name="gallery_locked_empty_line">Tik in de Galerij op het potlood, kies foto’s en dan Album en Vergrendeld. Ze worden alleen in deze app bewaard. Als je de app verwijdert, ben je ze dus kwijt.</string>
+    <string name="gallery_imported_empty_title">Nog niets geïmporteerd</string>
+    <string name="gallery_imported_empty_line">Foto’s die je van een kaart of camera importeert, verschijnen hier.</string>
+    <string name="gallery_album_empty_title">Hier nog geen foto’s</string>
+    <string name="gallery_album_empty_line">Tik in de Galerij op het potlood, kies foto’s en dan Album.</string>
+
+    <string name="gallery_next_page">Volgende pagina</string>
+    <string name="gallery_previous_page">Vorige pagina</string>
+    <string name="gallery_tile_unselect">Deselecteren</string>
+    <string name="gallery_tile_select">Selecteren</string>
+    <string name="gallery_tile_open_video">Video openen</string>
+    <string name="gallery_tile_open_photo">Foto openen</string>
+    <string name="gallery_tile_video">Video %1$d</string>
+    <string name="gallery_tile_photo">Foto %1$d</string>
+    <string name="gallery_tile_selected">Geselecteerd</string>
+    <string name="gallery_tile_not_selected">Niet geselecteerd</string>
+
+    <string name="gallery_move_out">Terugzetten</string>
+    <string name="gallery_share">Delen</string>
+    <string name="gallery_album_button">Album</string>
+    <string name="gallery_delete">Verwijderen</string>
+
+    <string name="gallery_pill_locked">VERGRENDELD</string>
+    <string name="gallery_pill_not_locked">Niet vergrendeld</string>
+    <string name="gallery_pill_taken_out">ERUIT GEHAALD</string>
+    <string name="gallery_pill_added_to">TOEGEVOEGD AAN %1$s</string>
+    <string name="gallery_pill_added_to_album">TOEGEVOEGD AAN HET ALBUM</string>
+    <string name="gallery_pill_back_in_gallery">TERUG IN DE GALERIJ</string>
+    <string name="gallery_error_lock">Ze konden niet allemaal worden vergrendeld.</string>
+    <string name="gallery_error_move">Ze konden niet allemaal worden verplaatst.</string>
+    <string name="gallery_error_delete_all">Ze konden niet allemaal worden verwijderd.</string>
+
+    <string name="gallery_rename_album_title">Albumnaam wijzigen</string>
+    <string name="gallery_rename_save">Opslaan</string>
+    <string name="gallery_edit_sheet_line">Als je het album verwijdert, blijven de foto’s in de Galerij.</string>
+    <string name="gallery_rename">Naam wijzigen</string>
+    <string name="gallery_delete_album">Album verwijderen</string>
+    <string name="gallery_cancel">Annuleren</string>
+    <string name="gallery_confirm_delete">Verwijderen</string>
+
+    <plurals name="gallery_delete_photos">
+        <item quantity="one">%d foto verwijderen?</item>
+        <item quantity="other">%d foto’s verwijderen?</item>
+    </plurals>
+    <plurals name="gallery_delete_videos">
+        <item quantity="one">%d video verwijderen?</item>
+        <item quantity="other">%d video’s verwijderen?</item>
+    </plurals>
+    <string name="gallery_delete_both">%1$s en %2$s verwijderen?</string>
+    <plurals name="gallery_delete_photos_forever">
+        <item quantity="one">%d foto voorgoed verwijderen?</item>
+        <item quantity="other">%d foto’s voorgoed verwijderen?</item>
+    </plurals>
+    <plurals name="gallery_delete_videos_forever">
+        <item quantity="one">%d video voorgoed verwijderen?</item>
+        <item quantity="other">%d video’s voorgoed verwijderen?</item>
+    </plurals>
+    <string name="gallery_delete_both_forever">%1$s en %2$s voorgoed verwijderen?</string>
+    <plurals name="gallery_photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foto’s</item>
+    </plurals>
+    <plurals name="gallery_video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video’s</item>
+    </plurals>
+
+    <string name="gallery_details">Details</string>
+    <string name="gallery_share_video">Video delen</string>
+    <string name="gallery_share_photo">Foto delen</string>
+    <string name="gallery_delete_video">Video verwijderen</string>
+    <string name="gallery_delete_photo">Foto verwijderen</string>
+    <string name="gallery_next">Volgende</string>
+    <string name="gallery_previous">Vorige</string>
+    <string name="gallery_error_video_play">Deze video kan niet worden afgespeeld.</string>
+    <string name="gallery_viewer_photo">Foto %1$d</string>
+    <string name="gallery_whole_video">Hele video</string>
+    <string name="gallery_whole_photo">Hele foto</string>
+    <string name="gallery_delete_this_video">Deze video verwijderen?</string>
+    <string name="gallery_delete_this_photo">Deze foto verwijderen?</string>
+    <string name="gallery_error_delete">Het kon niet worden verwijderd.</string>
+    <string name="gallery_video_still">Video</string>
+    <string name="gallery_play">Afspelen</string>
+    <string name="gallery_pause">Pauzeren</string>
+    <string name="gallery_close_video">Video sluiten</string>
+    <string name="gallery_timeline_position">%1$s van %2$s</string>
+    <string name="gallery_back_10">10 seconden terug</string>
+    <string name="gallery_forward_10">10 seconden vooruit</string>
+    <string name="gallery_zoomed">Ingezoomd tot %1$d%%</string>
+    <string name="gallery_zoom_in">Inzoomen</string>
+    <string name="gallery_zoom_out">Uitzoomen</string>
+    <string name="gallery_text_in_photo">Tekst in foto</string>
+    <string name="gallery_close">Sluiten</string>
+    <string name="gallery_taken_details">Gemaakt op %1$s om %2$s. Details</string>
+    <string name="gallery_details_title">Details</string>
+
+    <string name="gallery_pin_missing_title">PIN ontbreekt</string>
+    <string name="gallery_pin_missing_unlock_line">Ontgrendel met de eigen vergrendeling van de telefoon om een nieuwe PIN te kiezen.</string>
+    <string name="gallery_pin_missing_settings_line">Stel een schermvergrendeling in bij Instellingen van de telefoon en kom dan terug om een nieuwe PIN te kiezen.</string>
+    <string name="gallery_unlock_with_phone_lock">Ontgrendelen met telefoon</string>
+</resources>

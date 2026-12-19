@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Einstellungen</string>
+
+    <string name="camera_off_title">Kamera ist aus</string>
+    <string name="camera_off_line">CompactCamera braucht die Kamera, um Fotos und Videos aufzunehmen.</string>
+    <string name="camera_allow">Kamera erlauben</string>
+
+    <string name="camera_smooth_unavailable">RUHIG NICHT MÖGLICH</string>
+    <string name="camera_could_not_start">Die Kamera konnte nicht starten.</string>
+    <string name="camera_photo_saved">FOTO GESPEICHERT</string>
+    <string name="camera_photo_not_saved">Das Foto konnte nicht gespeichert werden.</string>
+    <string name="camera_photo_not_taken">Das Foto konnte nicht aufgenommen werden.</string>
+    <string name="camera_getting_ready">STARTET GLEICH</string>
+    <string name="camera_video_not_saved">Das Video konnte nicht gespeichert werden.</string>
+    <string name="camera_video_saved">VIDEO GESPEICHERT</string>
+    <string name="camera_focusing">STELLT SCHARF</string>
+    <string name="camera_not_ready">Die Kamera ist nicht bereit. Versuchen Sie es noch einmal.</string>
+    <string name="camera_not_handed_over">Das konnte nicht übergeben werden.</string>
+
+    <string name="camera_video_just_taken">Gerade aufgenommenes Video</string>
+    <string name="camera_photo_just_taken">Gerade aufgenommenes Foto</string>
+    <string name="camera_recording_described">Aufnahme, %1$s</string>
+
+    <string name="camera_pill_photo">FOTO</string>
+    <string name="camera_pill_video">VIDEO</string>
+    <string name="camera_mode_photo">Foto</string>
+    <string name="camera_mode_video">Video</string>
+
+    <string name="camera_unlock">Fixierung lösen</string>
+    <string name="camera_locked_described">Fokus und Belichtung fixiert. Tippen Sie, um zur Automatik zurückzukehren.</string>
+    <string name="camera_locked">FIXIERT</string>
+    <string name="camera_viewfinder_paused">SUCHER ANGEHALTEN</string>
+
+    <string name="camera_cancel">Abbrechen</string>
+    <string name="camera_gallery">Galerie</string>
+    <string name="camera_done">Fertig</string>
+    <string name="camera_use_video">Video verwenden</string>
+    <string name="camera_use_photo">Foto verwenden</string>
+    <string name="camera_stop_timer">Timer stoppen</string>
+    <string name="camera_take_photo">Foto aufnehmen</string>
+    <string name="camera_stop_recording">Aufnahme beenden</string>
+    <string name="camera_record_video">Video aufnehmen</string>
+
+    <string name="camera_record_again">Neu aufnehmen</string>
+    <string name="camera_take_again">Neu aufnehmen</string>
+    <string name="camera_delete_video">Video löschen</string>
+    <string name="camera_delete_photo">Foto löschen</string>
+
+    <string name="camera_light_on">Licht, ein</string>
+    <string name="camera_light_off">Licht, aus</string>
+    <string name="camera_flash_off">Blitz, aus</string>
+    <string name="camera_flash_auto">Blitz, automatisch</string>
+    <string name="camera_flash_on">Blitz, ein</string>
+
+    <string name="camera_ask_record_again">Dieses Video neu aufnehmen?</string>
+    <string name="camera_ask_take_again">Dieses Foto neu aufnehmen?</string>
+    <string name="camera_ask_delete_video">Dieses Video löschen?</string>
+    <string name="camera_ask_delete_photo">Dieses Foto löschen?</string>
+    <string name="camera_delete">Löschen</string>
+    <string name="camera_sheet_cancel">Abbrechen</string>
+
+    <string name="camera_level">Waagerecht</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Foto in %1$d Sekunde aufnehmen</item>
+        <item quantity="other">Foto in %1$d Sekunden aufnehmen</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Video in %1$d Sekunde aufnehmen</item>
+        <item quantity="other">Video in %1$d Sekunden aufnehmen</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">%1$d Grad schief</item>
+        <item quantity="other">%1$d Grad schief</item>
+    </plurals>
+</resources>

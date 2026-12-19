@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Paramètres</string>
+
+    <string name="camera_off_title">Appareil photo désactivé</string>
+    <string name="camera_off_line">CompactCamera a besoin de l’appareil photo pour prendre des photos et des vidéos.</string>
+    <string name="camera_allow">Autoriser l’appareil photo</string>
+
+    <string name="camera_smooth_unavailable">FLUIDE INDISPONIBLE</string>
+    <string name="camera_could_not_start">L’appareil photo n’a pas pu démarrer.</string>
+    <string name="camera_photo_saved">PHOTO ENREGISTRÉE</string>
+    <string name="camera_photo_not_saved">La photo n’a pas pu être enregistrée.</string>
+    <string name="camera_photo_not_taken">La photo n’a pas pu être prise.</string>
+    <string name="camera_getting_ready">PRÉPARATION</string>
+    <string name="camera_video_not_saved">La vidéo n’a pas pu être enregistrée.</string>
+    <string name="camera_video_saved">VIDÉO ENREGISTRÉE</string>
+    <string name="camera_focusing">MISE AU POINT</string>
+    <string name="camera_not_ready">L’appareil photo n’est pas prêt. Réessayez.</string>
+    <string name="camera_not_handed_over">Impossible de la transmettre.</string>
+
+    <string name="camera_video_just_taken">Vidéo tout juste prise</string>
+    <string name="camera_photo_just_taken">Photo tout juste prise</string>
+    <string name="camera_recording_described">Enregistrement, %1$s</string>
+
+    <string name="camera_pill_photo">PHOTO</string>
+    <string name="camera_pill_video">VIDÉO</string>
+    <string name="camera_mode_photo">Photo</string>
+    <string name="camera_mode_video">Vidéo</string>
+
+    <string name="camera_unlock">Débloquer</string>
+    <string name="camera_locked_described">Mise au point et exposition bloquées. Touchez pour revenir en automatique.</string>
+    <string name="camera_locked">BLOQUÉ</string>
+    <string name="camera_viewfinder_paused">VISEUR EN PAUSE</string>
+
+    <string name="camera_cancel">Annuler</string>
+    <string name="camera_gallery">Galerie</string>
+    <string name="camera_done">Terminé</string>
+    <string name="camera_use_video">Utiliser la vidéo</string>
+    <string name="camera_use_photo">Utiliser la photo</string>
+    <string name="camera_stop_timer">Arrêter le retardateur</string>
+    <string name="camera_take_photo">Prendre une photo</string>
+    <string name="camera_stop_recording">Arrêter l’enregistrement</string>
+    <string name="camera_record_video">Enregistrer une vidéo</string>
+
+    <string name="camera_record_again">Refaire la vidéo</string>
+    <string name="camera_take_again">Reprendre la photo</string>
+    <string name="camera_delete_video">Supprimer la vidéo</string>
+    <string name="camera_delete_photo">Supprimer la photo</string>
+
+    <string name="camera_light_on">Lampe, activée</string>
+    <string name="camera_light_off">Lampe, désactivée</string>
+    <string name="camera_flash_off">Flash, désactivé</string>
+    <string name="camera_flash_auto">Flash, auto</string>
+    <string name="camera_flash_on">Flash, activé</string>
+
+    <string name="camera_ask_record_again">Refaire cette vidéo ?</string>
+    <string name="camera_ask_take_again">Reprendre cette photo ?</string>
+    <string name="camera_ask_delete_video">Supprimer cette vidéo ?</string>
+    <string name="camera_ask_delete_photo">Supprimer cette photo ?</string>
+    <string name="camera_delete">Supprimer</string>
+    <string name="camera_sheet_cancel">Annuler</string>
+
+    <string name="camera_level">À niveau</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Prendre une photo dans %1$d seconde</item>
+        <item quantity="many">Prendre une photo dans %1$d secondes</item>
+        <item quantity="other">Prendre une photo dans %1$d secondes</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Enregistrer une vidéo dans %1$d seconde</item>
+        <item quantity="many">Enregistrer une vidéo dans %1$d secondes</item>
+        <item quantity="other">Enregistrer une vidéo dans %1$d secondes</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">Incliné de %1$d degré</item>
+        <item quantity="many">Incliné de %1$d degrés</item>
+        <item quantity="other">Incliné de %1$d degrés</item>
+    </plurals>
+</resources>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery_title">Galleria</string>
+    <string name="gallery_locked_title">Protetto</string>
+    <string name="gallery_album_fallback">Album</string>
+    <string name="gallery_new_pin_title">Nuovo PIN</string>
+    <string name="gallery_select_title">Seleziona</string>
+    <plurals name="gallery_selected_count">
+        <item quantity="one">%d selezionato</item>
+        <item quantity="many">%d selezionati</item>
+        <item quantity="other">%d selezionati</item>
+    </plurals>
+    <string name="gallery_select_none">Nessuno</string>
+    <string name="gallery_select_all">Tutti</string>
+    <string name="gallery_import">Importa</string>
+    <string name="gallery_albums">Album</string>
+    <string name="gallery_edit">Modifica</string>
+    <string name="gallery_pin_button">PIN</string>
+    <string name="gallery_select_action">Seleziona</string>
+
+    <string name="gallery_empty_title">Ancora nessuna foto</string>
+    <string name="gallery_empty_line">Qui compaiono le foto e i video che scatti.</string>
+    <string name="gallery_locked_empty_title">Niente di protetto</string>
+    <string name="gallery_locked_empty_line">Nella Galleria tocca la matita, scegli le foto, poi Album e Protetto. Restano solo dentro questa app, quindi se la disinstalli vengono eliminate.</string>
+    <string name="gallery_imported_empty_title">Ancora niente di importato</string>
+    <string name="gallery_imported_empty_line">Qui compaiono le foto che importi da una scheda o da una fotocamera.</string>
+    <string name="gallery_album_empty_title">Ancora nessuna foto qui</string>
+    <string name="gallery_album_empty_line">Nella Galleria tocca la matita, scegli le foto, poi Album.</string>
+
+    <string name="gallery_next_page">Pagina successiva</string>
+    <string name="gallery_previous_page">Pagina precedente</string>
+    <string name="gallery_tile_unselect">deselezionare</string>
+    <string name="gallery_tile_select">selezionare</string>
+    <string name="gallery_tile_open_video">aprire il video</string>
+    <string name="gallery_tile_open_photo">aprire la foto</string>
+    <string name="gallery_tile_video">Video %1$d</string>
+    <string name="gallery_tile_photo">Foto %1$d</string>
+    <string name="gallery_tile_selected">Selezionato</string>
+    <string name="gallery_tile_not_selected">Non selezionato</string>
+
+    <string name="gallery_move_out">Sposta fuori</string>
+    <string name="gallery_share">Condividi</string>
+    <string name="gallery_album_button">Album</string>
+    <string name="gallery_delete">Elimina</string>
+
+    <string name="gallery_pill_locked">PROTETTI</string>
+    <string name="gallery_pill_not_locked">Non protetti</string>
+    <string name="gallery_pill_taken_out">TOLTI DALL’ALBUM</string>
+    <string name="gallery_pill_added_to">AGGIUNTI A %1$s</string>
+    <string name="gallery_pill_added_to_album">AGGIUNTI ALL’ALBUM</string>
+    <string name="gallery_pill_back_in_gallery">DI NUOVO IN GALLERIA</string>
+    <string name="gallery_error_lock">Impossibile proteggere tutto.</string>
+    <string name="gallery_error_move">Impossibile spostare tutto.</string>
+    <string name="gallery_error_delete_all">Impossibile eliminare tutto.</string>
+
+    <string name="gallery_rename_album_title">Rinomina album</string>
+    <string name="gallery_rename_save">Salva</string>
+    <string name="gallery_edit_sheet_line">Se elimini l’album, le sue foto restano nella Galleria.</string>
+    <string name="gallery_rename">Rinomina</string>
+    <string name="gallery_delete_album">Elimina album</string>
+    <string name="gallery_cancel">Annulla</string>
+    <string name="gallery_confirm_delete">Elimina</string>
+
+    <plurals name="gallery_delete_photos">
+        <item quantity="one">Eliminare %d foto?</item>
+        <item quantity="many">Eliminare %d foto?</item>
+        <item quantity="other">Eliminare %d foto?</item>
+    </plurals>
+    <plurals name="gallery_delete_videos">
+        <item quantity="one">Eliminare %d video?</item>
+        <item quantity="many">Eliminare %d video?</item>
+        <item quantity="other">Eliminare %d video?</item>
+    </plurals>
+    <string name="gallery_delete_both">Eliminare %1$s e %2$s?</string>
+    <plurals name="gallery_delete_photos_forever">
+        <item quantity="one">Eliminare per sempre %d foto?</item>
+        <item quantity="many">Eliminare per sempre %d foto?</item>
+        <item quantity="other">Eliminare per sempre %d foto?</item>
+    </plurals>
+    <plurals name="gallery_delete_videos_forever">
+        <item quantity="one">Eliminare per sempre %d video?</item>
+        <item quantity="many">Eliminare per sempre %d video?</item>
+        <item quantity="other">Eliminare per sempre %d video?</item>
+    </plurals>
+    <string name="gallery_delete_both_forever">Eliminare per sempre %1$s e %2$s?</string>
+    <plurals name="gallery_photo_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="many">%d foto</item>
+        <item quantity="other">%d foto</item>
+    </plurals>
+    <plurals name="gallery_video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="many">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+
+    <string name="gallery_details">Dettagli</string>
+    <string name="gallery_share_video">Condividi il video</string>
+    <string name="gallery_share_photo">Condividi la foto</string>
+    <string name="gallery_delete_video">Elimina il video</string>
+    <string name="gallery_delete_photo">Elimina la foto</string>
+    <string name="gallery_next">Successivo</string>
+    <string name="gallery_previous">Precedente</string>
+    <string name="gallery_error_video_play">Impossibile riprodurre questo video.</string>
+    <string name="gallery_viewer_photo">Foto %1$d</string>
+    <string name="gallery_whole_video">Video intero</string>
+    <string name="gallery_whole_photo">Foto intera</string>
+    <string name="gallery_delete_this_video">Eliminare questo video?</string>
+    <string name="gallery_delete_this_photo">Eliminare questa foto?</string>
+    <string name="gallery_error_delete">Eliminazione non riuscita.</string>
+    <string name="gallery_video_still">Video</string>
+    <string name="gallery_play">Riproduci</string>
+    <string name="gallery_pause">Pausa</string>
+    <string name="gallery_close_video">Chiudi il video</string>
+    <string name="gallery_timeline_position">%1$s di %2$s</string>
+    <string name="gallery_back_10">Indietro di 10 secondi</string>
+    <string name="gallery_forward_10">Avanti di 10 secondi</string>
+    <string name="gallery_zoomed">Zoom al %1$d%%</string>
+    <string name="gallery_zoom_in">Ingrandisci</string>
+    <string name="gallery_zoom_out">Riduci</string>
+    <string name="gallery_text_in_photo">Testo nella foto</string>
+    <string name="gallery_close">Chiudi</string>
+    <string name="gallery_taken_details">Data: %1$s alle %2$s. Dettagli</string>
+    <string name="gallery_details_title">Dettagli</string>
+
+    <string name="gallery_pin_missing_title">PIN mancante</string>
+    <string name="gallery_pin_missing_unlock_line">Sblocca con il blocco del telefono per scegliere un nuovo PIN.</string>
+    <string name="gallery_pin_missing_settings_line">Imposta un blocco schermo nelle Impostazioni del telefono, poi torna qui per scegliere un nuovo PIN.</string>
+    <string name="gallery_unlock_with_phone_lock">Usa il blocco del telefono</string>
+
+</resources>

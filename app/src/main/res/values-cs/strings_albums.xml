@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Alba</string>
+    <string name="albums_all_photos">Všechny fotky</string>
+    <string name="albums_imported">Importované</string>
+    <string name="albums_empty">Prázdné</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d fotka</item>
+        <item quantity="few">%d fotky</item>
+        <item quantity="many">%d fotky</item>
+        <item quantity="other">%d fotek</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d video</item>
+        <item quantity="few">%d videa</item>
+        <item quantity="many">%d videa</item>
+        <item quantity="other">%d videí</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s a %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d položka</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položky</item>
+        <item quantity="other">%d položek</item>
+    </plurals>
+    <string name="albums_open">Otevřít %1$s</string>
+    <string name="albums_new">Nové album</string>
+    <string name="albums_create">Vytvořit</string>
+    <string name="albums_name_label">Název</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">Vložit %d do…</item>
+        <item quantity="few">Vložit %d do…</item>
+        <item quantity="many">Vložit %d do…</item>
+        <item quantity="other">Vložit %d do…</item>
+    </plurals>
+    <string name="albums_new_detail">Vytvořit nové a vložit je do něj</string>
+    <string name="albums_take_out_of">Odebrat z alba %1$s</string>
+    <string name="albums_take_out_of_this">Odebrat z tohoto alba</string>
+    <string name="albums_take_out_detail">Zůstanou v Galerii</string>
+
+    <string name="locked_name">Zamčené</string>
+    <string name="locked_row_empty">Na PIN nebo otisk prstu</string>
+    <string name="locked_pin_or_fingerprint">PIN nebo otisk prstu</string>
+    <string name="locked_picker_detail">Skryté, na PIN nebo otisk prstu</string>
+
+    <string name="locked_warning_title">Než zamknete fotky</string>
+    <string name="locked_warning_line">Zamčené fotky jsou uložené jen v této aplikaci. Když ji odinstalujete nebo vymažete její data, nenávratně se smažou. Proto je předtím přesuňte ven.</string>
+    <string name="locked_choose_pin_button">Zvolit PIN</string>
+    <string name="locked_cancel">Zrušit</string>
+
+    <string name="locked_choose_pin">Zvolte PIN</string>
+    <string name="locked_enter_again">Zadejte ho znovu</string>
+    <string name="locked_enter_pin">Zadejte PIN</string>
+    <string name="locked_wrong_pin">Nesprávný PIN</string>
+    <string name="locked_no_match">PINy se neshodují. Zvolte znovu.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Příliš mnoho pokusů. Zkuste to znovu za %d sekundu.</item>
+        <item quantity="few">Příliš mnoho pokusů. Zkuste to znovu za %d sekundy.</item>
+        <item quantity="many">Příliš mnoho pokusů. Zkuste to znovu za %d sekundy.</item>
+        <item quantity="other">Příliš mnoho pokusů. Zkuste to znovu za %d sekund.</item>
+    </plurals>
+    <string name="locked_wait_until">Příliš mnoho pokusů. Zkuste to znovu v %1$s.</string>
+    <string name="locked_pin_rule_phone_lock">4 až 8 číslic. Pokud ho zapomenete, nový zvolíte pomocí zámku telefonu.</string>
+    <string name="locked_pin_rule_no_phone_lock">4 až 8 číslic. Bez něj album Zamčené nepůjde otevřít.</string>
+    <string name="locked_same_again">Stejný PIN ještě jednou</string>
+    <string name="locked_or_fingerprint">Nebo se dotkněte snímače otisků prstů</string>
+    <string name="locked_next">Další</string>
+    <string name="locked_use_fingerprint">Použít otisk prstu</string>
+    <string name="locked_delete_digit">Smazat číslici</string>
+    <string name="locked_forgot">Zapomněli jste PIN?</string>
+    <string name="locked_forgot_no_phone_lock">Bez PINu album Zamčené nepůjde otevřít.</string>
+
+    <string name="locked_fingerprint_title">Album Zamčené</string>
+    <string name="locked_fingerprint_subtitle">Dotkněte se snímače otisků prstů</string>
+    <string name="locked_use_pin">Použít PIN</string>
+    <string name="locked_new_pin_title">Nový PIN pro Zamčené</string>
+    <string name="locked_new_pin_subtitle">Odemkněte zámkem telefonu</string>
+</resources>

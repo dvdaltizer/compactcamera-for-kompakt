@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Formal address ("Sie"), buttons as infinitives, as in Mudita’s own German. -->
+<resources>
+    <string name="common_back">Zurück</string>
+    <string name="common_done_selecting">Auswahl beenden</string>
+    <string name="common_close">Schließen</string>
+    <string name="common_previous_page">Vorherige Seite</string>
+    <string name="common_next_page">Nächste Seite</string>
+    <string name="common_timer_off">Timer, aus</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Timer, %d Sekunde</item>
+        <item quantity="other">Timer, %d Sekunden</item>
+    </plurals>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Português europeu, tratamento informal "tu", botões no infinitivo. -->
+    <string name="common_back">Voltar</string>
+    <string name="common_done_selecting">Terminar seleção</string>
+    <string name="common_close">Fechar</string>
+    <string name="common_previous_page">Página anterior</string>
+    <string name="common_next_page">Página seguinte</string>
+    <string name="common_timer_off">Temporizador, desligado</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Temporizador, %d segundo</item>
+        <item quantity="many">Temporizador, %d segundos</item>
+        <item quantity="other">Temporizador, %d segundos</item>
+    </plurals>
+</resources>

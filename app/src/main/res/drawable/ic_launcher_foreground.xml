@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's icon: Mudita's line-drawn camera (a body with the bump on top and a round lens), centred, with a small
+     plus in its upper right corner: Kamera+.
+     Sized and weighted to Mudita's own icons as measured on the Kompakt's app screen (106 px tiles): the square's
+     line and the glyph's lines are both 2.3 of 108 (about 3.4 px), the square's corners curve like Mudita's (radius
+     16), and the camera is 33 by 30 units (about 52 × 47 px), like Mudita's Camera (52 × 47 px). See the mudita-app-icons
+     skill. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M35.6,19.6 H72.4 A16,16 0 0 1 88.4,35.6 V72.4 A16,16 0 0 1 72.4,88.4 H35.6 A16,16 0 0 1 19.6,72.4 V35.6 A16,16 0 0 1 35.6,19.6 Z" />
+    <!-- The body and the bump on top. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3" android:strokeLineJoin="round"
+        android:pathData="M41.5,46 H45 L47.5,41.5 H60.5 L63,46 H66.5 A4,4 0 0 1 70.5,50 V67 A4,4 0 0 1 66.5,71 H41.5 A4,4 0 0 1 37.5,67 V50 A4,4 0 0 1 41.5,46 Z" />
+    <!-- The lens. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M54,52 A7,7 0 1 1 53.99,52 Z" />
+    <!-- The little plus, where a camera's flash window would be. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3" android:strokeLineCap="round"
+        android:pathData="M65.5,49.5 V54.5 M63,52 H68" />
+</vector>

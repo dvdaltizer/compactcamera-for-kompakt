@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Albums</string>
+    <string name="albums_all_photos">Alle foto’s</string>
+    <string name="albums_imported">Geïmporteerd</string>
+    <string name="albums_empty">Leeg</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d foto</item>
+        <item quantity="other">%d foto’s</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d video’s</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s en %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="albums_open">%1$s openen</string>
+    <string name="albums_new">Nieuw album</string>
+    <string name="albums_create">Maken</string>
+    <string name="albums_name_label">Naam</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">%d toevoegen aan…</item>
+        <item quantity="other">%d toevoegen aan…</item>
+    </plurals>
+    <string name="albums_new_detail">Maak er een en zet ze erin</string>
+    <string name="albums_take_out_of">Uit %1$s halen</string>
+    <string name="albums_take_out_of_this">Uit dit album halen</string>
+    <string name="albums_take_out_detail">Ze blijven in de Galerij</string>
+
+    <string name="locked_name">Vergrendeld</string>
+    <string name="locked_row_empty">Opent met PIN of vingerafdruk</string>
+    <string name="locked_pin_or_fingerprint">PIN of vingerafdruk</string>
+    <string name="locked_picker_detail">Verborgen, met PIN of vingerafdruk</string>
+
+    <string name="locked_warning_title">Voordat je foto’s vergrendelt</string>
+    <string name="locked_warning_line">Vergrendelde foto’s worden alleen in deze app bewaard. Als je de app verwijdert of de opslag ervan wist, ben je ze voorgoed kwijt. Zet ze dus eerst ergens anders.</string>
+    <string name="locked_choose_pin_button">PIN kiezen</string>
+    <string name="locked_cancel">Annuleren</string>
+
+    <string name="locked_choose_pin">Kies een PIN</string>
+    <string name="locked_enter_again">Voer hem opnieuw in</string>
+    <string name="locked_enter_pin">Voer de PIN in</string>
+    <string name="locked_wrong_pin">Verkeerde PIN</string>
+    <string name="locked_no_match">Ze kwamen niet overeen. Kies opnieuw.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Te vaak geprobeerd. Probeer het over %d seconde opnieuw.</item>
+        <item quantity="other">Te vaak geprobeerd. Probeer het over %d seconden opnieuw.</item>
+    </plurals>
+    <string name="locked_wait_until">Te vaak geprobeerd. Probeer het om %1$s opnieuw.</string>
+    <string name="locked_pin_rule_phone_lock">4 tot 8 cijfers. Vergeet je hem, dan kun je met de eigen vergrendeling van de telefoon een nieuwe kiezen.</string>
+    <string name="locked_pin_rule_no_phone_lock">4 tot 8 cijfers. Zonder deze PIN gaat Vergrendeld niet open.</string>
+    <string name="locked_same_again">Dezelfde PIN nog een keer</string>
+    <string name="locked_or_fingerprint">Of raak de vingerafdruksensor aan</string>
+    <string name="locked_next">Verder</string>
+    <string name="locked_use_fingerprint">Vingerafdruk gebruiken</string>
+    <string name="locked_delete_digit">Cijfer wissen</string>
+    <string name="locked_forgot">PIN vergeten?</string>
+    <string name="locked_forgot_no_phone_lock">Zonder de PIN gaat Vergrendeld niet open.</string>
+
+    <string name="locked_fingerprint_title">Vergrendeld album</string>
+    <string name="locked_fingerprint_subtitle">Raak de vingerafdruksensor aan</string>
+    <string name="locked_use_pin">PIN gebruiken</string>
+    <string name="locked_new_pin_title">Nieuwe PIN voor Vergrendeld</string>
+    <string name="locked_new_pin_subtitle">Ontgrendel met de eigen vergrendeling van de telefoon</string>
+</resources>

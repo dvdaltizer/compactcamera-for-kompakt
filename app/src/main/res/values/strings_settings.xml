@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Settings ===== -->
+
+    <!-- Settings screen: header title, about 20 letters at most. -->
+    <string name="settings_title">Settings</string>
+    <!-- Settings: switch row that draws lines of thirds over the viewfinder. Row title, one line, about 25 letters at most. -->
+    <string name="settings_grid">Grid</string>
+    <!-- Settings: switch row that draws a level (horizon line) across the viewfinder. Row title, one line, about 25 letters at most. -->
+    <string name="settings_level">Level</string>
+    <!-- Settings: switch row; when on, each photo or video is shown once it's saved, to keep or delete. Row title, one line, about 25 letters at most. -->
+    <string name="settings_show_each_shot">Show each shot</string>
+    <!-- Settings: switch row; when on, QR codes in the viewfinder are recognised. Row title, one line, about 25 letters at most. -->
+    <string name="settings_scan_qr">Scan QR codes</string>
+    <!-- Settings: switch row; when on, where each photo was taken is saved in it. Row title, one line, about 25 letters at most. -->
+    <string name="settings_location">Location</string>
+    <!-- Settings: line under the Location switch while it's on. Up to 3 lines. -->
+    <string name="settings_location_on_detail">Saved in each photo and video, and goes with it when shared</string>
+    <!-- Settings: line under the Location switch while it's off. Up to 3 lines. -->
+    <string name="settings_location_off_detail">Saves where each photo and video was taken</string>
+    <!-- Settings: row that opens the video settings. Row title, one line, about 25 letters at most. -->
+    <string name="settings_video">Video</string>
+    <!-- Settings: row that opens the Buy me a coffee page (also in About). "Buy me a coffee" is the tip service's phrase; translate it as a phrase. Row title, one line, about 25 letters at most. -->
+    <string name="settings_coffee">Buy me a coffee</string>
+    <!-- Settings: line under "Buy me a coffee". One line, about 30 letters at most. -->
+    <string name="settings_coffee_detail">A tip says thanks</string>
+    <!-- Settings: row that opens About (the app's version, privacy, licences). Row title, one line, about 25 letters at most. -->
+    <string name="settings_about">About</string>
+
+    <!-- ===== Video settings ===== -->
+
+    <!-- Video settings screen: header title, about 20 letters at most. -->
+    <string name="settings_video_title">Video</string>
+    <!-- Video settings: the frame rate, shown after the video size ("1920 × 1080 · 30 fps") and in the Video row of Settings ("1080p · 30 fps · Smooth"). %d is the frames per second (30). Short. -->
+    <string name="settings_fps">%d fps</string>
+    <!-- Video settings: bold section title over the choices for steadying video. About 25 letters at most. -->
+    <string name="settings_stabilization">Stabilization</string>
+    <!-- Video settings, Stabilization: the app's own steadying from the phone's gyroscope. Choice label, one line, about 25 letters at most. Also shown in the Video row of Settings. -->
+    <string name="settings_steady_smooth">Smooth</string>
+    <!-- Video settings, Stabilization: line under Smooth. -->
+    <string name="settings_steady_smooth_detail">Steadiest; crops in a little more</string>
+    <!-- Video settings, Stabilization: the camera's own steadying. Choice label, one line, about 25 letters at most. Also shown in the Video row of Settings. -->
+    <string name="settings_steady_standard">Standard</string>
+    <!-- Video settings, Stabilization: line under Standard. -->
+    <string name="settings_steady_standard_detail">The camera\'s own, lighter</string>
+    <!-- Video settings, Stabilization: no steadying (agrees with "Stabilization"). Choice label, one line. Also shown in the Video row of Settings ("1080p · 30 fps · Off"). -->
+    <string name="settings_steady_off">Off</string>
+    <!-- Video settings, Stabilization: line under Off. -->
+    <string name="settings_steady_off_detail">Not steadied; the widest view</string>
+    <!-- Video settings: switch row, only with Smooth; when on, the viewfinder stops updating while recording. Row title, one line, about 25 letters at most. -->
+    <string name="settings_pause_viewfinder">Pause viewfinder</string>
+    <!-- Video settings: line under "Pause viewfinder". Up to 3 lines. -->
+    <string name="settings_pause_viewfinder_detail">While recording: fewer lost frames, but the screen keeps its last picture</string>
+    <!-- Video settings: bold section title over how video focuses and sets its brightness. About 25 letters at most. -->
+    <string name="settings_focus_exposure">Focus and exposure</string>
+    <!-- Video settings, Focus and exposure: focus and exposure are set as recording starts and then held. Choice label, about 30 letters. -->
+    <string name="settings_focus_locked">Lock when recording starts</string>
+    <!-- Video settings, Focus and exposure: line under "Lock when recording starts". -->
+    <string name="settings_focus_locked_detail">Set for the middle, then held</string>
+    <!-- Video settings, Focus and exposure: focus and exposure keep adjusting. Choice label, about 30 letters. -->
+    <string name="settings_focus_continuous">Follow the scene</string>
+    <!-- Video settings, Focus and exposure: line under "Follow the scene". -->
+    <string name="settings_focus_continuous_detail">Keeps adjusting as you film</string>
+
+    <!-- ===== About ===== -->
+
+    <!-- About screen: header title, about 20 letters at most. -->
+    <string name="about_title">About</string>
+    <!-- About: small bold label over the app's name (CompactCamera, never translated). -->
+    <string name="about_app">App</string>
+    <!-- About: small bold label over the app's version number ("1.0.9"). -->
+    <string name="about_version">Version</string>
+    <!-- About: small bold label over who made the app ("Slow Pixels (David Altizer)", never translated). -->
+    <string name="about_made_by">Made by</string>
+    <!-- About: small bold label over the email address to write to with questions. -->
+    <string name="about_questions">Questions</string>
+    <!-- About: small bold label over what photos the app takes. -->
+    <string name="about_photos">Photos</string>
+    <!-- About: the value under "Photos". 8 MP is 8 megapixels; JPEG and EXIF are file formats. -->
+    <string name="about_photos_value">3264 × 2448 (8 MP), the camera\'s own JPEG with full EXIF</string>
+    <!-- About: small bold label over the privacy summary. -->
+    <string name="about_privacy">Privacy</string>
+    <!-- About: the value under "Privacy". -->
+    <string name="about_privacy_value">No internet, no accounts. Photos and videos stay on this phone. Location is read only while the camera is open, if it\'s on.</string>
+    <!-- About: row that opens the privacy policy. Row title, one line, about 25 letters at most. -->
+    <string name="about_privacy_policy">Privacy policy</string>
+    <!-- Privacy policy screen: header title, about 20 letters at most. -->
+    <string name="about_privacy_policy_header">Privacy policy</string>
+    <!-- About: row that opens the terms of use. Row title, one line, about 25 letters at most. -->
+    <string name="about_terms">Terms of use</string>
+    <!-- Terms of use screen: header title, about 20 letters at most. -->
+    <string name="about_terms_header">Terms of use</string>
+    <!-- About: row that opens the notices and licences of the open-source code in the app. Row title, one line, about 25 letters at most. -->
+    <string name="about_licences">Open-source licences</string>
+    <!-- Open-source licences screen: header title, about 20 letters at most. -->
+    <string name="about_licences_header">Open-source licences</string>
+    <!-- About: centred at the bottom, on two lines (the \n breaks the line). Mudita Kompakt is the phone and Slow Pixels the maker; neither is translated. -->
+    <string name="about_made_with_love">Made with love for the Mudita Kompakt\nby Slow Pixels</string>
+    <!-- About: centred at the bottom, under "by Slow Pixels": a Bible reference (the Gospel of Luke, chapter 11, verse 9), written as Bibles in this language write it. -->
+    <string name="about_bible_verse">Luke 11:9</string>
+    <!-- First line of the privacy policy, terms of use and licences screens, shown only when the phone isn't set to English, as those documents are only in English. -->
+    <string name="about_document_in_english">This document is in English.</string>
+
+    <!-- ===== Buy me a coffee ===== -->
+
+    <!-- Buy me a coffee screen: header title, about 20 letters at most. "Buy me a coffee" is the tip service's phrase; translate it as a phrase. -->
+    <string name="coffee_title">Buy me a coffee</string>
+    <!-- Buy me a coffee: the words over the QR code. CompactCamera is the app's name, never translated. "Another phone" scans the QR code. The address is in bold under it. -->
+    <string name="coffee_body">CompactCamera is free, and it stays free. If it\'s useful to you and you\'d like to say thanks, you can buy me a coffee. Scan the code with another phone.</string>
+    <!-- Buy me a coffee: screen reader description of the QR code picture (spoken, never shown). The address stays as it is. -->
+    <string name="coffee_qr_description">QR code for slowpixels.com/coffee</string>
+
+    <!-- ===== Share ===== -->
+
+    <!-- Share screen: header title when sharing one photo, about 20 letters at most. -->
+    <string name="share_photo">Share photo</string>
+    <!-- Share screen: header title when sharing one video, about 20 letters at most. -->
+    <string name="share_video">Share video</string>
+    <!-- Share screen: header title when sharing several photos, about 20 letters at most. %d is how many (2 or more). -->
+    <plurals name="share_photos">
+        <item quantity="one">Share %d photo</item>
+        <item quantity="other">Share %d photos</item>
+    </plurals>
+    <!-- Share screen: header title when sharing several videos, about 20 letters at most. %d is how many (2 or more). -->
+    <plurals name="share_videos">
+        <item quantity="one">Share %d video</item>
+        <item quantity="other">Share %d videos</item>
+    </plurals>
+    <!-- Share screen: header title when sharing both photos and videos, about 20 letters at most. %d is how many in all (2 or more). -->
+    <plurals name="share_items">
+        <item quantity="one">Share %d item</item>
+        <item quantity="other">Share %d items</item>
+    </plurals>
+    <!-- Share screen: bold headline when no app on the phone can receive photos or videos. -->
+    <string name="share_none_title">No app can take these</string>
+    <!-- Share screen: line under "No app can take these". -->
+    <string name="share_none_line">Install a messaging app to share photos and videos.</string>
+</resources>

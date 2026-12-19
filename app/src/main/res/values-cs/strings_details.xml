@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_taken">Pořízeno</string>
+    <string name="details_length">Délka</string>
+    <string name="details_size">Rozlišení</string>
+    <string name="details_bitrate">Datový tok</string>
+    <string name="details_place">Místo</string>
+    <string name="details_video">Video</string>
+    <string name="details_sound">Zvuk</string>
+    <string name="details_camera">Fotoaparát</string>
+    <string name="details_lens">Objektiv</string>
+    <string name="details_focal_length">Ohnisko</string>
+    <string name="details_exposure">Expozice</string>
+    <string name="details_flash">Blesk</string>
+    <string name="details_flash_fired">Spuštěn</string>
+    <string name="details_flash_off">Vypnut</string>
+    <string name="details_by">Autor</string>
+    <string name="details_copyright">Autorská práva</string>
+    <string name="details_software">Software</string>
+    <string name="details_file">Soubor</string>
+
+    <string name="details_sound_mono">mono</string>
+    <string name="details_sound_stereo">stereo</string>
+    <plurals name="details_sound_channels">
+        <item quantity="one">%1$d kanál</item>
+        <item quantity="few">%1$d kanály</item>
+        <item quantity="many">%1$d kanálu</item>
+        <item quantity="other">%1$d kanálů</item>
+    </plurals>
+
+    <plurals name="details_bytes">
+        <item quantity="one">%1$d bajt</item>
+        <item quantity="few">%1$d bajty</item>
+        <item quantity="many">%1$d bajtu</item>
+        <item quantity="other">%1$d bajtů</item>
+    </plurals>
+
+    <string name="details_lens_equivalent">%1$s mm (ekvivalent %2$d mm)</string>
+
+    <string name="details_mode">Režim</string>
+    <string name="details_mode_manual">Manuální</string>
+    <string name="details_mode_program">Program</string>
+    <string name="details_mode_aperture">Priorita clony</string>
+    <string name="details_mode_shutter">Priorita závěrky</string>
+    <string name="details_mode_creative">Kreativní</string>
+    <string name="details_mode_action">Akce</string>
+    <string name="details_mode_portrait">Portrét</string>
+    <string name="details_mode_landscape">Krajina</string>
+
+    <string name="details_compensation">Korekce</string>
+
+    <string name="details_metering">Měření</string>
+    <string name="details_metering_average">Průměrové</string>
+    <string name="details_metering_centre">Zdůrazněný střed</string>
+    <string name="details_metering_spot">Bodové</string>
+    <string name="details_metering_multi_spot">Vícebodové</string>
+    <string name="details_metering_multi_zone">Vícezónové</string>
+    <string name="details_metering_partial">Částečné</string>
+
+    <string name="details_white_balance">Vyvážení bílé</string>
+    <string name="details_white_balance_auto">Auto</string>
+    <string name="details_white_balance_by_hand">Nastaveno ručně</string>
+    <string name="details_light_daylight">Denní světlo</string>
+    <string name="details_light_fluorescent">Zářivka</string>
+    <string name="details_light_tungsten">Žárovka</string>
+    <string name="details_light_flash">Blesk</string>
+    <string name="details_light_fine_weather">Jasno</string>
+    <string name="details_light_cloudy">Zataženo</string>
+    <string name="details_light_shade">Stín</string>
+
+    <string name="details_folder_screenshots">Snímky obrazovky</string>
+    <string name="details_folder_downloads">Stažené soubory</string>
+    <string name="details_folder_phone">Telefon</string>
+
+    <string name="finds_kind_phone">Telefonní číslo</string>
+    <string name="finds_kind_address">Adresa</string>
+    <string name="finds_kind_link">Odkaz</string>
+    <string name="finds_kind_email">E-mail</string>
+
+    <string name="finds_action_call">Zavolat</string>
+    <string name="finds_action_message">Napsat zprávu</string>
+    <string name="finds_action_add_contact">Přidat do kontaktů</string>
+    <string name="finds_action_map">Zobrazit na mapě</string>
+    <string name="finds_action_open">Otevřít</string>
+
+    <string name="qr_kind_website">Webová stránka</string>
+    <string name="qr_kind_wifi">Wi-Fi</string>
+    <string name="qr_kind_phone">Telefonní číslo</string>
+    <string name="qr_kind_message">Zpráva</string>
+    <string name="qr_kind_place">Místo</string>
+    <string name="qr_kind_contact">Kontakt</string>
+    <string name="qr_kind_text">Text</string>
+    <string name="qr_contact_unnamed">Kontakt</string>
+
+    <string name="qr_action_open">Otevřít</string>
+    <string name="qr_action_call">Zavolat</string>
+    <string name="qr_action_message">Napsat zprávu</string>
+    <string name="qr_action_map">Zobrazit na mapě</string>
+    <string name="qr_action_add_contact">Přidat kontakt</string>
+    <string name="qr_action_join">Připojit</string>
+    <string name="qr_copy">Kopírovat</string>
+    <string name="qr_copy_password">Kopírovat heslo</string>
+    <string name="qr_cancel">Zrušit</string>
+    <string name="qr_wifi_password">Heslo: %1$s</string>
+    <string name="qr_copied">ZKOPÍROVÁNO</string>
+    <string name="qr_cant_open">Nepodařilo se to otevřít.</string>
+    <string name="qr_open_action">Otevřít QR kód</string>
+    <string name="qr_pill_description">QR kód, %1$s: %2$s</string>
+    <string name="qr_clip_label">QR kód</string>
+
+    <string name="text_title">Text</string>
+    <string name="text_title_in_view">Text v záběru</string>
+    <string name="text_copy_all">Kopírovat vše</string>
+    <string name="text_copied">Zkopírováno</string>
+    <string name="text_copied_note">ZKOPÍROVÁNO</string>
+    <string name="text_reading">Čtení textu…</string>
+    <string name="text_none">Žádný text nenalezen</string>
+    <string name="text_none_zoomed_hint">Oddalte obraz a přečte se celá fotka.</string>
+    <string name="text_none_hint">Přibližte malý text a zkuste to znovu.</string>
+    <string name="text_all">Celý text</string>
+    <string name="text_cant_open">Nepodařilo se to otevřít.</string>
+    <string name="text_copy">Kopírovat</string>
+    <string name="text_cancel">Zrušit</string>
+    <string name="text_clip_label">Text</string>
+</resources>

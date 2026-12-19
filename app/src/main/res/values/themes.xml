@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plain black-on-white window with no transitions; Compose and MMD draw the rest. -->
+    <style name="Theme.KameraPlus" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <!-- No status bar from the very first frame: hidden only once the window was up, it showed for a moment. -->
+        <item name="android:windowFullscreen">true</item>
+        <!-- And no launch window either (it ignores windowFullscreen): the launcher stays until the camera draws. -->
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Nastavení</string>
+
+    <string name="camera_off_title">Fotoaparát je vypnutý</string>
+    <string name="camera_off_line">CompactCamera potřebuje fotoaparát, aby mohla pořizovat fotky a videa.</string>
+    <string name="camera_allow">Povolit fotoaparát</string>
+
+    <string name="camera_smooth_unavailable">PLYNULÁ NEDOSTUPNÁ</string>
+    <string name="camera_could_not_start">Fotoaparát se nepodařilo spustit.</string>
+    <string name="camera_photo_saved">FOTKA ULOŽENA</string>
+    <string name="camera_photo_not_saved">Fotku se nepodařilo uložit.</string>
+    <string name="camera_photo_not_taken">Fotku se nepodařilo pořídit.</string>
+    <string name="camera_getting_ready">PŘÍPRAVA</string>
+    <string name="camera_video_not_saved">Video se nepodařilo uložit.</string>
+    <string name="camera_video_saved">VIDEO ULOŽENO</string>
+    <string name="camera_focusing">OSTŘENÍ</string>
+    <string name="camera_not_ready">Fotoaparát není připravený. Zkuste to znovu.</string>
+    <string name="camera_not_handed_over">Nepodařilo se to předat.</string>
+
+    <string name="camera_video_just_taken">Právě natočené video</string>
+    <string name="camera_photo_just_taken">Právě pořízená fotka</string>
+    <string name="camera_recording_described">Nahrávání, %1$s</string>
+
+    <string name="camera_pill_photo">FOTO</string>
+    <string name="camera_pill_video">VIDEO</string>
+    <string name="camera_mode_photo">Foto</string>
+    <string name="camera_mode_video">Video</string>
+
+    <string name="camera_unlock">Odemknout</string>
+    <string name="camera_locked_described">Zaostření a expozice jsou zamčené. Klepnutím se vrátíte k automatice.</string>
+    <string name="camera_locked">ZAMČENO</string>
+    <string name="camera_viewfinder_paused">HLEDÁČEK POZASTAVEN</string>
+
+    <string name="camera_cancel">Zrušit</string>
+    <string name="camera_gallery">Galerie</string>
+    <string name="camera_done">Hotovo</string>
+    <string name="camera_use_video">Použít video</string>
+    <string name="camera_use_photo">Použít fotku</string>
+    <string name="camera_stop_timer">Zastavit časovač</string>
+    <string name="camera_take_photo">Vyfotit</string>
+    <string name="camera_stop_recording">Zastavit nahrávání</string>
+    <string name="camera_record_video">Natočit video</string>
+
+    <string name="camera_record_again">Natočit znovu</string>
+    <string name="camera_take_again">Vyfotit znovu</string>
+    <string name="camera_delete_video">Smazat video</string>
+    <string name="camera_delete_photo">Smazat fotku</string>
+
+    <string name="camera_light_on">Světlo, zapnuto</string>
+    <string name="camera_light_off">Světlo, vypnuto</string>
+    <string name="camera_flash_off">Blesk, vypnuto</string>
+    <string name="camera_flash_auto">Blesk, automaticky</string>
+    <string name="camera_flash_on">Blesk, zapnuto</string>
+
+    <string name="camera_ask_record_again">Natočit toto video znovu?</string>
+    <string name="camera_ask_take_again">Pořídit tuto fotku znovu?</string>
+    <string name="camera_ask_delete_video">Smazat toto video?</string>
+    <string name="camera_ask_delete_photo">Smazat tuto fotku?</string>
+    <string name="camera_delete">Smazat</string>
+    <string name="camera_sheet_cancel">Zrušit</string>
+
+    <string name="camera_level">Vodováha</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Vyfotit za %1$d sekundu</item>
+        <item quantity="few">Vyfotit za %1$d sekundy</item>
+        <item quantity="many">Vyfotit za %1$d sekundy</item>
+        <item quantity="other">Vyfotit za %1$d sekund</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Natočit video za %1$d sekundu</item>
+        <item quantity="few">Natočit video za %1$d sekundy</item>
+        <item quantity="many">Natočit video za %1$d sekundy</item>
+        <item quantity="other">Natočit video za %1$d sekund</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">Nakloněno o %1$d stupeň</item>
+        <item quantity="few">Nakloněno o %1$d stupně</item>
+        <item quantity="many">Nakloněno o %1$d stupně</item>
+        <item quantity="other">Nakloněno o %1$d stupňů</item>
+    </plurals>
+</resources>

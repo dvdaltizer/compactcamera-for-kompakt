@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_taken">Gemaakt</string>
+    <string name="details_length">Duur</string>
+    <string name="details_size">Formaat</string>
+    <string name="details_bitrate">Bitrate</string>
+    <string name="details_place">Locatie</string>
+    <string name="details_video">Video</string>
+    <string name="details_sound">Geluid</string>
+    <string name="details_camera">Camera</string>
+    <string name="details_lens">Lens</string>
+    <string name="details_focal_length">Brandpunt</string>
+    <string name="details_exposure">Belichting</string>
+    <string name="details_flash">Flitser</string>
+    <string name="details_flash_fired">Afgegaan</string>
+    <string name="details_flash_off">Uit</string>
+    <string name="details_by">Maker</string>
+    <string name="details_copyright">Copyright</string>
+    <string name="details_software">Software</string>
+    <string name="details_file">Bestand</string>
+
+    <string name="details_sound_mono">mono</string>
+    <string name="details_sound_stereo">stereo</string>
+    <plurals name="details_sound_channels">
+        <item quantity="one">%1$d kanaal</item>
+        <item quantity="other">%1$d kanalen</item>
+    </plurals>
+
+    <plurals name="details_bytes">
+        <item quantity="one">%1$d byte</item>
+        <item quantity="other">%1$d bytes</item>
+    </plurals>
+
+    <string name="details_lens_equivalent">%1$s mm (gelijk aan %2$d mm)</string>
+
+    <string name="details_mode">Modus</string>
+    <string name="details_mode_manual">Handmatig</string>
+    <string name="details_mode_program">Programma</string>
+    <string name="details_mode_aperture">Diafragmavoorkeur</string>
+    <string name="details_mode_shutter">Sluitervoorkeur</string>
+    <string name="details_mode_creative">Creatief</string>
+    <string name="details_mode_action">Actie</string>
+    <string name="details_mode_portrait">Portret</string>
+    <string name="details_mode_landscape">Landschap</string>
+
+    <string name="details_compensation">Correctie</string>
+
+    <string name="details_metering">Lichtmeting</string>
+    <string name="details_metering_average">Gemiddeld</string>
+    <string name="details_metering_centre">Centrumgericht</string>
+    <string name="details_metering_spot">Spot</string>
+    <string name="details_metering_multi_spot">Multispot</string>
+    <string name="details_metering_multi_zone">Meervlaks</string>
+    <string name="details_metering_partial">Deelmeting</string>
+
+    <string name="details_white_balance">Witbalans</string>
+    <string name="details_white_balance_auto">Auto</string>
+    <string name="details_white_balance_by_hand">Handmatig</string>
+    <string name="details_light_daylight">Daglicht</string>
+    <string name="details_light_fluorescent">Tl-licht</string>
+    <string name="details_light_tungsten">Gloeilamp</string>
+    <string name="details_light_flash">Flitser</string>
+    <string name="details_light_fine_weather">Zonnig</string>
+    <string name="details_light_cloudy">Bewolkt</string>
+    <string name="details_light_shade">Schaduw</string>
+
+    <string name="details_folder_screenshots">Screenshots</string>
+    <string name="details_folder_downloads">Downloads</string>
+    <string name="details_folder_phone">Telefoon</string>
+
+    <string name="finds_kind_phone">Telefoonnummer</string>
+    <string name="finds_kind_address">Adres</string>
+    <string name="finds_kind_link">Link</string>
+    <string name="finds_kind_email">E-mail</string>
+
+    <string name="finds_action_call">Bellen</string>
+    <string name="finds_action_message">Bericht sturen</string>
+    <string name="finds_action_add_contact">Contact toevoegen</string>
+    <string name="finds_action_map">Op kaart tonen</string>
+    <string name="finds_action_open">Openen</string>
+
+    <string name="qr_kind_website">Website</string>
+    <string name="qr_kind_wifi">Wi-Fi</string>
+    <string name="qr_kind_phone">Telefoonnummer</string>
+    <string name="qr_kind_message">Bericht</string>
+    <string name="qr_kind_place">Locatie</string>
+    <string name="qr_kind_contact">Contact</string>
+    <string name="qr_kind_text">Tekst</string>
+    <string name="qr_contact_unnamed">Contact</string>
+
+    <string name="qr_action_open">Openen</string>
+    <string name="qr_action_call">Bellen</string>
+    <string name="qr_action_message">Bericht sturen</string>
+    <string name="qr_action_map">Op kaart tonen</string>
+    <string name="qr_action_add_contact">Contact toevoegen</string>
+    <string name="qr_action_join">Verbinden</string>
+    <string name="qr_copy">Kopiëren</string>
+    <string name="qr_copy_password">Wachtwoord kopiëren</string>
+    <string name="qr_cancel">Annuleren</string>
+    <string name="qr_wifi_password">Wachtwoord: %1$s</string>
+    <string name="qr_copied">GEKOPIEERD</string>
+    <string name="qr_cant_open">Dat kon niet worden geopend.</string>
+    <string name="qr_open_action">QR-code openen</string>
+    <string name="qr_pill_description">QR-code, %1$s: %2$s</string>
+    <string name="qr_clip_label">QR-code</string>
+
+    <string name="text_title">Tekst</string>
+    <string name="text_title_in_view">Tekst in beeld</string>
+    <string name="text_copy_all">Alles kopiëren</string>
+    <string name="text_copied">Gekopieerd</string>
+    <string name="text_copied_note">GEKOPIEERD</string>
+    <string name="text_reading">Tekst lezen…</string>
+    <string name="text_none">Geen tekst gevonden</string>
+    <string name="text_none_zoomed_hint">Zoom uit om de hele foto te lezen.</string>
+    <string name="text_none_hint">Zoom in op kleine tekst en probeer het opnieuw.</string>
+    <string name="text_all">Alle tekst</string>
+    <string name="text_cant_open">Dat kon niet worden geopend.</string>
+    <string name="text_copy">Kopiëren</string>
+    <string name="text_cancel">Annuleren</string>
+    <string name="text_clip_label">Tekst</string>
+</resources>

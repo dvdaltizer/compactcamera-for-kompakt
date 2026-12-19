@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What opens Import when plugged in: cameras in PTP mode (still image) and card readers or cameras in storage mode. -->
+<resources>
+    <usb-device class="6" />
+    <usb-device class="8" />
+</resources>

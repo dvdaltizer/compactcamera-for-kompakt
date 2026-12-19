@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_taken">Data</string>
+    <string name="details_length">Długość</string>
+    <string name="details_size">Rozdzielczość</string>
+    <string name="details_bitrate">Bitrate</string>
+    <string name="details_place">Miejsce</string>
+    <string name="details_video">Wideo</string>
+    <string name="details_sound">Dźwięk</string>
+    <string name="details_camera">Aparat</string>
+    <string name="details_lens">Obiektyw</string>
+    <string name="details_focal_length">Ogniskowa</string>
+    <string name="details_exposure">Ekspozycja</string>
+    <string name="details_flash">Lampa błyskowa</string>
+    <string name="details_flash_fired">Użyta</string>
+    <string name="details_flash_off">Wyłączona</string>
+    <string name="details_by">Autor</string>
+    <string name="details_copyright">Prawa autorskie</string>
+    <string name="details_software">Oprogramowanie</string>
+    <string name="details_file">Plik</string>
+
+    <string name="details_sound_mono">mono</string>
+    <string name="details_sound_stereo">stereo</string>
+    <plurals name="details_sound_channels">
+        <item quantity="one">%1$d kanał</item>
+        <item quantity="few">%1$d kanały</item>
+        <item quantity="many">%1$d kanałów</item>
+        <item quantity="other">%1$d kanału</item>
+    </plurals>
+
+    <plurals name="details_bytes">
+        <item quantity="one">%1$d bajt</item>
+        <item quantity="few">%1$d bajty</item>
+        <item quantity="many">%1$d bajtów</item>
+        <item quantity="other">%1$d bajta</item>
+    </plurals>
+
+    <string name="details_lens_equivalent">%1$s mm (odpowiednik %2$d mm)</string>
+
+    <string name="details_mode">Tryb</string>
+    <string name="details_mode_manual">Manualny</string>
+    <string name="details_mode_program">Program</string>
+    <string name="details_mode_aperture">Preselekcja przysłony</string>
+    <string name="details_mode_shutter">Preselekcja czasu</string>
+    <string name="details_mode_creative">Kreatywny</string>
+    <string name="details_mode_action">Sport</string>
+    <string name="details_mode_portrait">Portret</string>
+    <string name="details_mode_landscape">Krajobraz</string>
+
+    <string name="details_compensation">Kompensacja</string>
+
+    <string name="details_metering">Pomiar światła</string>
+    <string name="details_metering_average">Uśredniony</string>
+    <string name="details_metering_centre">Centralnie ważony</string>
+    <string name="details_metering_spot">Punktowy</string>
+    <string name="details_metering_multi_spot">Wielopunktowy</string>
+    <string name="details_metering_multi_zone">Matrycowy</string>
+    <string name="details_metering_partial">Częściowy</string>
+
+    <string name="details_white_balance">Balans bieli</string>
+    <string name="details_white_balance_auto">Auto</string>
+    <string name="details_white_balance_by_hand">Ustawiony ręcznie</string>
+    <string name="details_light_daylight">Światło dzienne</string>
+    <string name="details_light_fluorescent">Świetlówka</string>
+    <string name="details_light_tungsten">Żarówka</string>
+    <string name="details_light_flash">Lampa błyskowa</string>
+    <string name="details_light_fine_weather">Słonecznie</string>
+    <string name="details_light_cloudy">Pochmurno</string>
+    <string name="details_light_shade">Cień</string>
+
+    <string name="details_folder_screenshots">Zrzuty ekranu</string>
+    <string name="details_folder_downloads">Pobrane</string>
+    <string name="details_folder_phone">Telefon</string>
+
+    <string name="finds_kind_phone">Numer telefonu</string>
+    <string name="finds_kind_address">Adres</string>
+    <string name="finds_kind_link">Link</string>
+    <string name="finds_kind_email">E-mail</string>
+
+    <string name="finds_action_call">Zadzwoń</string>
+    <string name="finds_action_message">Napisz SMS</string>
+    <string name="finds_action_add_contact">Dodaj do kontaktów</string>
+    <string name="finds_action_map">Pokaż na mapie</string>
+    <string name="finds_action_open">Otwórz</string>
+
+    <string name="qr_kind_website">Strona internetowa</string>
+    <string name="qr_kind_wifi">Wi-Fi</string>
+    <string name="qr_kind_phone">Numer telefonu</string>
+    <string name="qr_kind_message">Wiadomość</string>
+    <string name="qr_kind_place">Miejsce</string>
+    <string name="qr_kind_contact">Kontakt</string>
+    <string name="qr_kind_text">Tekst</string>
+    <string name="qr_contact_unnamed">Kontakt</string>
+
+    <string name="qr_action_open">Otwórz</string>
+    <string name="qr_action_call">Zadzwoń</string>
+    <string name="qr_action_message">Napisz SMS</string>
+    <string name="qr_action_map">Pokaż na mapie</string>
+    <string name="qr_action_add_contact">Dodaj kontakt</string>
+    <string name="qr_action_join">Połącz</string>
+    <string name="qr_copy">Kopiuj</string>
+    <string name="qr_copy_password">Kopiuj hasło</string>
+    <string name="qr_cancel">Anuluj</string>
+    <string name="qr_wifi_password">Hasło: %1$s</string>
+    <string name="qr_copied">SKOPIOWANO</string>
+    <string name="qr_cant_open">Nie udało się tego otworzyć.</string>
+    <string name="qr_open_action">Otwórz kod QR</string>
+    <string name="qr_pill_description">Kod QR, %1$s: %2$s</string>
+    <string name="qr_clip_label">Kod QR</string>
+
+    <string name="text_title">Tekst</string>
+    <string name="text_title_in_view">Widoczny tekst</string>
+    <string name="text_copy_all">Kopiuj całość</string>
+    <string name="text_copied">Skopiowano</string>
+    <string name="text_copied_note">SKOPIOWANO</string>
+    <string name="text_reading">Odczytywanie tekstu…</string>
+    <string name="text_none">Nie znaleziono tekstu</string>
+    <string name="text_none_zoomed_hint">Pomniejsz, aby odczytać całe zdjęcie.</string>
+    <string name="text_none_hint">Powiększ drobny tekst i spróbuj ponownie.</string>
+    <string name="text_all">Cały tekst</string>
+    <string name="text_cant_open">Nie udało się tego otworzyć.</string>
+    <string name="text_copy">Kopiuj</string>
+    <string name="text_cancel">Anuluj</string>
+    <string name="text_clip_label">Tekst</string>
+</resources>

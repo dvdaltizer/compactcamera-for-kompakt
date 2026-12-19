@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_taken">Aufgenommen</string>
+    <string name="details_length">Länge</string>
+    <string name="details_size">Größe</string>
+    <string name="details_bitrate">Bitrate</string>
+    <string name="details_place">Ort</string>
+    <string name="details_video">Video</string>
+    <string name="details_sound">Ton</string>
+    <string name="details_camera">Kamera</string>
+    <string name="details_lens">Objektiv</string>
+    <string name="details_focal_length">Brennweite</string>
+    <string name="details_exposure">Belichtung</string>
+    <string name="details_flash">Blitz</string>
+    <string name="details_flash_fired">Ausgelöst</string>
+    <string name="details_flash_off">Aus</string>
+    <string name="details_by">Fotograf</string>
+    <string name="details_copyright">Copyright</string>
+    <string name="details_software">Software</string>
+    <string name="details_file">Datei</string>
+
+    <string name="details_sound_mono">Mono</string>
+    <string name="details_sound_stereo">Stereo</string>
+    <plurals name="details_sound_channels">
+        <item quantity="one">%1$d Kanal</item>
+        <item quantity="other">%1$d Kanäle</item>
+    </plurals>
+
+    <plurals name="details_bytes">
+        <item quantity="one">%1$d Byte</item>
+        <item quantity="other">%1$d Byte</item>
+    </plurals>
+
+    <string name="details_lens_equivalent">%1$s mm (entspricht %2$d mm)</string>
+
+    <string name="details_mode">Modus</string>
+    <string name="details_mode_manual">Manuell</string>
+    <string name="details_mode_program">Programm</string>
+    <string name="details_mode_aperture">Blendenvorwahl</string>
+    <string name="details_mode_shutter">Zeitvorwahl</string>
+    <string name="details_mode_creative">Kreativ</string>
+    <string name="details_mode_action">Action</string>
+    <string name="details_mode_portrait">Porträt</string>
+    <string name="details_mode_landscape">Landschaft</string>
+
+    <string name="details_compensation">Korrektur</string>
+
+    <string name="details_metering">Messung</string>
+    <string name="details_metering_average">Durchschnitt</string>
+    <string name="details_metering_centre">Mittenbetont</string>
+    <string name="details_metering_spot">Spot</string>
+    <string name="details_metering_multi_spot">Multi-Spot</string>
+    <string name="details_metering_multi_zone">Mehrfeld</string>
+    <string name="details_metering_partial">Selektiv</string>
+
+    <string name="details_white_balance">Weißabgleich</string>
+    <string name="details_white_balance_auto">Auto</string>
+    <string name="details_white_balance_by_hand">Manuell</string>
+    <string name="details_light_daylight">Tageslicht</string>
+    <string name="details_light_fluorescent">Leuchtstofflampe</string>
+    <string name="details_light_tungsten">Glühlampe</string>
+    <string name="details_light_flash">Blitz</string>
+    <string name="details_light_fine_weather">Sonnig</string>
+    <string name="details_light_cloudy">Bewölkt</string>
+    <string name="details_light_shade">Schatten</string>
+
+    <string name="details_folder_screenshots">Screenshots</string>
+    <string name="details_folder_downloads">Downloads</string>
+    <string name="details_folder_phone">Telefon</string>
+
+    <string name="finds_kind_phone">Telefonnummer</string>
+    <string name="finds_kind_address">Adresse</string>
+    <string name="finds_kind_link">Link</string>
+    <string name="finds_kind_email">E-Mail</string>
+
+    <string name="finds_action_call">Anrufen</string>
+    <string name="finds_action_message">Nachricht senden</string>
+    <string name="finds_action_add_contact">Kontakt hinzufügen</string>
+    <string name="finds_action_map">Auf Karte zeigen</string>
+    <string name="finds_action_open">Öffnen</string>
+
+    <string name="qr_kind_website">Website</string>
+    <string name="qr_kind_wifi">Wi-Fi</string>
+    <string name="qr_kind_phone">Telefonnummer</string>
+    <string name="qr_kind_message">Nachricht</string>
+    <string name="qr_kind_place">Ort</string>
+    <string name="qr_kind_contact">Kontakt</string>
+    <string name="qr_kind_text">Text</string>
+    <string name="qr_contact_unnamed">Kontakt</string>
+
+    <string name="qr_action_open">Öffnen</string>
+    <string name="qr_action_call">Anrufen</string>
+    <string name="qr_action_message">Nachricht senden</string>
+    <string name="qr_action_map">Auf Karte zeigen</string>
+    <string name="qr_action_add_contact">Kontakt hinzufügen</string>
+    <string name="qr_action_join">Verbinden</string>
+    <string name="qr_copy">Kopieren</string>
+    <string name="qr_copy_password">Passwort kopieren</string>
+    <string name="qr_cancel">Abbrechen</string>
+    <string name="qr_wifi_password">Passwort: %1$s</string>
+    <string name="qr_copied">KOPIERT</string>
+    <string name="qr_cant_open">Das konnte nicht geöffnet werden.</string>
+    <string name="qr_open_action">QR-Code öffnen</string>
+    <string name="qr_pill_description">QR-Code, %1$s: %2$s</string>
+    <string name="qr_clip_label">QR-Code</string>
+
+    <string name="text_title">Text</string>
+    <string name="text_title_in_view">Text im Ausschnitt</string>
+    <string name="text_copy_all">Kopieren</string>
+    <string name="text_copied">Kopiert</string>
+    <string name="text_copied_note">KOPIERT</string>
+    <string name="text_reading">Text wird gelesen…</string>
+    <string name="text_none">Kein Text gefunden</string>
+    <string name="text_none_zoomed_hint">Verkleinern Sie die Ansicht, um das ganze Foto zu lesen.</string>
+    <string name="text_none_hint">Vergrößern Sie kleinen Text und versuchen Sie es noch einmal.</string>
+    <string name="text_all">Gesamter Text</string>
+    <string name="text_cant_open">Das konnte nicht geöffnet werden.</string>
+    <string name="text_copy">Kopieren</string>
+    <string name="text_cancel">Abbrechen</string>
+    <string name="text_clip_label">Text</string>
+</resources>

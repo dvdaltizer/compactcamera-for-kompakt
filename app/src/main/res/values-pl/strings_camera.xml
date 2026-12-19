@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Ustawienia</string>
+
+    <string name="camera_off_title">Aparat wyłączony</string>
+    <string name="camera_off_line">CompactCamera potrzebuje dostępu do aparatu, aby robić zdjęcia i nagrywać filmy.</string>
+    <string name="camera_allow">Zezwól na aparat</string>
+
+    <string name="camera_smooth_unavailable">PŁYNNA NIEDOSTĘPNA</string>
+    <string name="camera_could_not_start">Nie udało się uruchomić aparatu.</string>
+    <string name="camera_photo_saved">ZDJĘCIE ZAPISANE</string>
+    <string name="camera_photo_not_saved">Nie udało się zapisać zdjęcia.</string>
+    <string name="camera_photo_not_taken">Nie udało się zrobić zdjęcia.</string>
+    <string name="camera_getting_ready">PRZYGOTOWANIE</string>
+    <string name="camera_video_not_saved">Nie udało się zapisać filmu.</string>
+    <string name="camera_video_saved">FILM ZAPISANY</string>
+    <string name="camera_focusing">OSTRZENIE</string>
+    <string name="camera_not_ready">Aparat nie jest gotowy. Spróbuj ponownie.</string>
+    <string name="camera_not_handed_over">Nie udało się tego przekazać.</string>
+
+    <string name="camera_video_just_taken">Właśnie nagrany film</string>
+    <string name="camera_photo_just_taken">Właśnie zrobione zdjęcie</string>
+    <string name="camera_recording_described">Nagrywanie, %1$s</string>
+
+    <string name="camera_pill_photo">ZDJĘCIE</string>
+    <string name="camera_pill_video">WIDEO</string>
+    <string name="camera_mode_photo">Zdjęcie</string>
+    <string name="camera_mode_video">Wideo</string>
+
+    <string name="camera_unlock">Odblokuj</string>
+    <string name="camera_locked_described">Ostrość i ekspozycja zablokowane. Dotknij, aby wrócić do trybu automatycznego.</string>
+    <string name="camera_locked">BLOKADA</string>
+    <string name="camera_viewfinder_paused">PODGLĄD WSTRZYMANY</string>
+
+    <string name="camera_cancel">Anuluj</string>
+    <string name="camera_gallery">Galeria</string>
+    <string name="camera_done">Gotowe</string>
+    <string name="camera_use_video">Użyj filmu</string>
+    <string name="camera_use_photo">Użyj zdjęcia</string>
+    <string name="camera_stop_timer">Zatrzymaj samowyzwalacz</string>
+    <string name="camera_take_photo">Zrób zdjęcie</string>
+    <string name="camera_stop_recording">Zatrzymaj nagrywanie</string>
+    <string name="camera_record_video">Nagraj film</string>
+
+    <string name="camera_record_again">Nagraj ponownie</string>
+    <string name="camera_take_again">Zrób ponownie</string>
+    <string name="camera_delete_video">Usuń film</string>
+    <string name="camera_delete_photo">Usuń zdjęcie</string>
+
+    <string name="camera_light_on">Światło, włączone</string>
+    <string name="camera_light_off">Światło, wyłączone</string>
+    <string name="camera_flash_off">Lampa błyskowa, wyłączona</string>
+    <string name="camera_flash_auto">Lampa błyskowa, automatyczna</string>
+    <string name="camera_flash_on">Lampa błyskowa, włączona</string>
+
+    <string name="camera_ask_record_again">Nagrać ten film ponownie?</string>
+    <string name="camera_ask_take_again">Zrobić to zdjęcie ponownie?</string>
+    <string name="camera_ask_delete_video">Usunąć ten film?</string>
+    <string name="camera_ask_delete_photo">Usunąć to zdjęcie?</string>
+    <string name="camera_delete">Usuń</string>
+    <string name="camera_sheet_cancel">Anuluj</string>
+
+    <string name="camera_level">Poziomica</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Zrób zdjęcie za %1$d sekundę</item>
+        <item quantity="few">Zrób zdjęcie za %1$d sekundy</item>
+        <item quantity="many">Zrób zdjęcie za %1$d sekund</item>
+        <item quantity="other">Zrób zdjęcie za %1$d sekundy</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Nagraj film za %1$d sekundę</item>
+        <item quantity="few">Nagraj film za %1$d sekundy</item>
+        <item quantity="many">Nagraj film za %1$d sekund</item>
+        <item quantity="other">Nagraj film za %1$d sekundy</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">Odchylenie od poziomu o %1$d stopień</item>
+        <item quantity="few">Odchylenie od poziomu o %1$d stopnie</item>
+        <item quantity="many">Odchylenie od poziomu o %1$d stopni</item>
+        <item quantity="other">Odchylenie od poziomu o %1$d stopnia</item>
+    </plurals>
+</resources>

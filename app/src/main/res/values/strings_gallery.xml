@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Gallery grid: header ===== -->
+
+    <!-- Gallery header title for the main gallery of all photos and videos. Header title, keep short. -->
+    <string name="gallery_title">Gallery</string>
+    <!-- Name of the Locked album (photos kept behind a PIN): header title of that album, title over its PIN pad, and header of the "PIN missing" screen. Keep short. -->
+    <string name="gallery_locked_title">Locked</string>
+    <!-- Header title for an album whose name couldn't be read. Header title, keep short. -->
+    <string name="gallery_album_fallback">Album</string>
+    <!-- Title over the PIN pad when choosing a new PIN for the Locked album. Keep short. -->
+    <string name="gallery_new_pin_title">New PIN</string>
+    <!-- Gallery header title after tapping the pencil, before any photo is ticked. Header title, keep short. -->
+    <string name="gallery_select_title">Select</string>
+    <!-- Gallery header title while photos are selected. %d is how many photos and videos are ticked. Header title, keep short. -->
+    <plurals name="gallery_selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <!-- Header button while selecting: unticks everything. Button, keep very short. -->
+    <string name="gallery_select_none">None</string>
+    <!-- Header button while selecting: ticks every photo and video. Button, keep very short. -->
+    <string name="gallery_select_all">All</string>
+    <!-- Gallery header button shown when a memory card or camera is plugged in; opens the import screen. Button, keep very short. -->
+    <string name="gallery_import">Import</string>
+    <!-- TalkBack label of the Albums icon in the Gallery header. -->
+    <string name="gallery_albums">Albums</string>
+    <!-- Header button in an album: opens the sheet to rename or delete the album. Button, keep very short. -->
+    <string name="gallery_edit">Edit</string>
+    <!-- Header button in the Locked album: changes its PIN. Button, keep very short. -->
+    <string name="gallery_pin_button">PIN</string>
+    <!-- TalkBack label of the pencil icon in the header, which starts selecting photos. -->
+    <string name="gallery_select_action">Select</string>
+
+    <!-- ===== Gallery grid: empty states ===== -->
+
+    <!-- Title in the middle of the empty Gallery. -->
+    <string name="gallery_empty_title">No photos yet</string>
+    <!-- Line under the title in the empty Gallery. -->
+    <string name="gallery_empty_line">Photos and videos you take show here.</string>
+    <!-- Title in the middle of the empty Locked album. -->
+    <string name="gallery_locked_empty_title">Nothing locked</string>
+    <!-- Line under the title in the empty Locked album. "pencil", "Album" and "Locked" name the app's own buttons and album. -->
+    <string name="gallery_locked_empty_line">In the Gallery, tap the pencil, choose photos, then Album and Locked. They\'re kept only inside this app, so uninstalling it deletes them.</string>
+    <!-- Title in the middle of the empty Imported album. -->
+    <string name="gallery_imported_empty_title">Nothing imported yet</string>
+    <!-- Line under the title in the empty Imported album. -->
+    <string name="gallery_imported_empty_line">Photos you import from a card or a camera show here.</string>
+    <!-- Title in the middle of an empty album the person made. -->
+    <string name="gallery_album_empty_title">No photos here yet</string>
+    <!-- Line under the title in an empty album the person made. "pencil" and "Album" name the app's own buttons. -->
+    <string name="gallery_album_empty_line">In the Gallery, tap the pencil, choose photos, then Album.</string>
+
+    <!-- ===== Gallery grid: tiles and pages ===== -->
+
+    <!-- TalkBack action on the grid: shows the next page of photos. -->
+    <string name="gallery_next_page">Next page</string>
+    <!-- TalkBack action on the grid: shows the previous page of photos. -->
+    <string name="gallery_previous_page">Previous page</string>
+    <!-- TalkBack tap action on a ticked tile while selecting: unticks it. -->
+    <string name="gallery_tile_unselect">Unselect</string>
+    <!-- TalkBack tap action on an unticked tile while selecting: ticks it. -->
+    <string name="gallery_tile_select">Select</string>
+    <!-- TalkBack tap action on a video tile: opens the video. -->
+    <string name="gallery_tile_open_video">Open video</string>
+    <!-- TalkBack tap action on a photo tile: opens the photo. -->
+    <string name="gallery_tile_open_photo">Open photo</string>
+    <!-- TalkBack name of a video tile in the grid. %1$d is its place in the gallery (1, 2, 3...). -->
+    <string name="gallery_tile_video">Video %1$d</string>
+    <!-- TalkBack name of a photo tile in the grid. %1$d is its place in the gallery (1, 2, 3...). -->
+    <string name="gallery_tile_photo">Photo %1$d</string>
+    <!-- TalkBack state of a tile (a photo) while selecting: it is ticked. -->
+    <string name="gallery_tile_selected">Selected</string>
+    <!-- TalkBack state of a tile (a photo) while selecting: it is not ticked. -->
+    <string name="gallery_tile_not_selected">Not selected</string>
+
+    <!-- ===== Gallery grid: bar while selecting ===== -->
+
+    <!-- Button in the bar under the Locked album while selecting: moves the ticked photos back to the Gallery. Button, keep short. -->
+    <string name="gallery_move_out">Move out</string>
+    <!-- Button in the bar under the grid while selecting: shares the ticked photos. Button, keep short. -->
+    <string name="gallery_share">Share</string>
+    <!-- Button in the bar under the grid while selecting: puts the ticked photos in an album. Button, keep short. -->
+    <string name="gallery_album_button">Album</string>
+    <!-- Button in the bar under the grid while selecting: asks to delete the ticked photos. Button, keep short. -->
+    <string name="gallery_delete">Delete</string>
+
+    <!-- ===== Gallery grid: short notes in a pill at the bottom ===== -->
+
+    <!-- Note in a pill after photos were moved into the Locked album. Written in capitals on purpose. Keep short. -->
+    <string name="gallery_pill_locked">LOCKED</string>
+    <!-- Note in a pill when Android refused to move other cameras' photos into the Locked album. Keep short. -->
+    <string name="gallery_pill_not_locked">Not locked</string>
+    <!-- Note in a pill after photos were taken out of an album. Written in capitals on purpose. Keep short. -->
+    <string name="gallery_pill_taken_out">TAKEN OUT</string>
+    <!-- Note in a pill after photos were added to an album. %1$s is the album's name, in capitals. Written in capitals on purpose. -->
+    <string name="gallery_pill_added_to">ADDED TO %1$s</string>
+    <!-- Note in a pill after photos were added to an album whose name couldn't be read. Written in capitals on purpose. -->
+    <string name="gallery_pill_added_to_album">ADDED TO THE ALBUM</string>
+    <!-- Note in a pill after photos were moved out of the Locked album back to the Gallery. Written in capitals on purpose. -->
+    <string name="gallery_pill_back_in_gallery">BACK IN THE GALLERY</string>
+    <!-- Note in a pill when some photos couldn't be moved into the Locked album. -->
+    <string name="gallery_error_lock">They couldn\'t all be locked.</string>
+    <!-- Note in a pill when some photos couldn't be moved out of the Locked album. -->
+    <string name="gallery_error_move">They couldn\'t all be moved.</string>
+    <!-- Note in a pill when some of the selected photos couldn't be deleted. -->
+    <string name="gallery_error_delete_all">They couldn\'t all be deleted.</string>
+
+    <!-- ===== Album sheets ===== -->
+
+    <!-- Title of the screen for typing an album's new name. Keep short. -->
+    <string name="gallery_rename_album_title">Rename album</string>
+    <!-- Button that saves the album's new name. Button, keep short. -->
+    <string name="gallery_rename_save">Save</string>
+    <!-- Line in the sheet that opens from an album's Edit button, under the album's name. -->
+    <string name="gallery_edit_sheet_line">Deleting the album leaves its photos in the Gallery.</string>
+    <!-- Button in the album's Edit sheet: renames the album. Button, keep short. -->
+    <string name="gallery_rename">Rename</string>
+    <!-- Button in the album's Edit sheet: deletes the album (its photos stay). Button, keep short. -->
+    <string name="gallery_delete_album">Delete album</string>
+    <!-- Button that closes a sheet without doing anything. Button, keep short. -->
+    <string name="gallery_cancel">Cancel</string>
+    <!-- Button in a "Delete ...?" sheet that deletes. Button, keep short. -->
+    <string name="gallery_confirm_delete">Delete</string>
+
+    <!-- ===== Deleting selected photos and videos ===== -->
+
+    <!-- Sheet title asking to delete selected photos (no videos). %d is how many. -->
+    <plurals name="gallery_delete_photos">
+        <item quantity="one">Delete %d photo?</item>
+        <item quantity="other">Delete %d photos?</item>
+    </plurals>
+    <!-- Sheet title asking to delete selected videos (no photos). %d is how many. -->
+    <plurals name="gallery_delete_videos">
+        <item quantity="one">Delete %d video?</item>
+        <item quantity="other">Delete %d videos?</item>
+    </plurals>
+    <!-- Sheet title asking to delete selected photos and videos together. %1$s is the photos count from gallery_photo_count (e.g. "3 photos"), %2$s is the videos count from gallery_video_count (e.g. "1 video"). -->
+    <string name="gallery_delete_both">Delete %1$s and %2$s?</string>
+    <!-- Sheet title in the Locked album asking to delete selected photos (no videos) for good: they have no other copy. %d is how many. -->
+    <plurals name="gallery_delete_photos_forever">
+        <item quantity="one">Delete %d photo for good?</item>
+        <item quantity="other">Delete %d photos for good?</item>
+    </plurals>
+    <!-- Sheet title in the Locked album asking to delete selected videos (no photos) for good. %d is how many. -->
+    <plurals name="gallery_delete_videos_forever">
+        <item quantity="one">Delete %d video for good?</item>
+        <item quantity="other">Delete %d videos for good?</item>
+    </plurals>
+    <!-- Sheet title in the Locked album asking to delete selected photos and videos together for good. %1$s is the photos count from gallery_photo_count (e.g. "3 photos"), %2$s is the videos count from gallery_video_count (e.g. "1 video"). -->
+    <string name="gallery_delete_both_forever">Delete %1$s and %2$s for good?</string>
+    <!-- A number of photos, used only inside gallery_delete_both and gallery_delete_both_forever. %d is how many. -->
+    <plurals name="gallery_photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <!-- A number of videos, used only inside gallery_delete_both and gallery_delete_both_forever. %d is how many. -->
+    <plurals name="gallery_video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+
+    <!-- ===== Viewer (one photo or video) ===== -->
+
+    <!-- TalkBack label of the Details icon in the viewer's header, and the tap action on the date there. -->
+    <string name="gallery_details">Details</string>
+    <!-- TalkBack label of the Share icon in the viewer when a video is open. -->
+    <string name="gallery_share_video">Share video</string>
+    <!-- TalkBack label of the Share icon in the viewer when a photo is open. -->
+    <string name="gallery_share_photo">Share photo</string>
+    <!-- TalkBack label of the bin icon in the viewer when a video is open. -->
+    <string name="gallery_delete_video">Delete video</string>
+    <!-- TalkBack label of the bin icon in the viewer when a photo is open. -->
+    <string name="gallery_delete_photo">Delete photo</string>
+    <!-- TalkBack action in the viewer, and label of the right arrow under the grid: goes to the next photo or page. -->
+    <string name="gallery_next">Next</string>
+    <!-- TalkBack action in the viewer, and label of the left arrow under the grid: goes to the previous photo or page. -->
+    <string name="gallery_previous">Previous</string>
+    <!-- Note in a pill when a video won't play. -->
+    <string name="gallery_error_video_play">This video couldn\'t be played.</string>
+    <!-- TalkBack name of the photo shown in the viewer. %1$d is its place in the gallery (1, 2, 3...). -->
+    <string name="gallery_viewer_photo">Photo %1$d</string>
+    <!-- TalkBack label of the 1:1 key under a zoomed-in video: back to the whole video. -->
+    <string name="gallery_whole_video">Whole video</string>
+    <!-- TalkBack label of the 1:1 key under a zoomed-in photo: back to the whole photo. -->
+    <string name="gallery_whole_photo">Whole photo</string>
+    <!-- Sheet title asking to delete the open video. -->
+    <string name="gallery_delete_this_video">Delete this video?</string>
+    <!-- Sheet title asking to delete the open photo. -->
+    <string name="gallery_delete_this_photo">Delete this photo?</string>
+    <!-- Note in a pill when the open photo or video couldn't be deleted. -->
+    <string name="gallery_error_delete">It couldn\'t be deleted.</string>
+    <!-- TalkBack name of the still picture shown before a video starts playing. -->
+    <string name="gallery_video_still">Video</string>
+    <!-- TalkBack action and label of the key that plays the video. -->
+    <string name="gallery_play">Play</string>
+    <!-- TalkBack action and label of the key that pauses the video. -->
+    <string name="gallery_pause">Pause</string>
+    <!-- TalkBack label of the round close key over a full-screen video: back to the normal view. -->
+    <string name="gallery_close_video">Close video</string>
+    <!-- TalkBack description of the video's timeline. %1$s is the time played so far, %2$s the video's length, both like 0:07 or 1:02:03. -->
+    <string name="gallery_timeline_position">%1$s of %2$s</string>
+    <!-- TalkBack action on the video's timeline: jumps back 10 seconds. -->
+    <string name="gallery_back_10">Back 10 seconds</string>
+    <!-- TalkBack action on the video's timeline: jumps forward 10 seconds. -->
+    <string name="gallery_forward_10">Forward 10 seconds</string>
+    <!-- TalkBack state of the photo in the viewer. %1$d is the zoom in percent (100 is the whole photo). -->
+    <string name="gallery_zoomed">Zoomed %1$d%%</string>
+    <!-- TalkBack action and label of the + key under a photo: zooms in. -->
+    <string name="gallery_zoom_in">Zoom in</string>
+    <!-- TalkBack action and label of the − key under a photo: zooms out. -->
+    <string name="gallery_zoom_out">Zoom out</string>
+    <!-- TalkBack label of the icon under a photo that reads the text in it. -->
+    <string name="gallery_text_in_photo">Text in photo</string>
+    <!-- TalkBack label of the ✕ at the left of the viewer's header: closes the photo. -->
+    <string name="gallery_close">Close</string>
+    <!-- TalkBack description of the date in the viewer's header, which opens the details when tapped. %1$s is the day (e.g. 05 Nov 2026), %2$s the time (e.g. 14:32). -->
+    <string name="gallery_taken_details">Taken %1$s at %2$s. Details</string>
+    <!-- Header title of the screen listing a photo's or video's details. Header title, keep short. -->
+    <string name="gallery_details_title">Details</string>
+
+    <!-- ===== Locked album: PIN missing ===== -->
+
+    <!-- Title in the middle of the screen shown when the Locked album has photos but its PIN is gone. -->
+    <string name="gallery_pin_missing_title">PIN missing</string>
+    <!-- Line under "PIN missing" when the phone has a screen lock. -->
+    <string name="gallery_pin_missing_unlock_line">Unlock with the phone\'s own lock to choose a new PIN.</string>
+    <!-- Line under "PIN missing" when the phone has no screen lock. -->
+    <string name="gallery_pin_missing_settings_line">Set a screen lock in the phone\'s Settings, then come back to choose a new PIN.</string>
+    <!-- Button under "PIN missing": asks for the phone's own screen lock. Button. -->
+    <string name="gallery_unlock_with_phone_lock">Unlock with phone lock</string>
+
+</resources>

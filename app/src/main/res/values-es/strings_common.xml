@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spanish: informal "tú", buttons as infinitives, as in MuditaOS. -->
+<resources>
+    <string name="common_back">Atrás</string>
+    <string name="common_done_selecting">Terminar selección</string>
+    <string name="common_close">Cerrar</string>
+    <string name="common_previous_page">Página anterior</string>
+    <string name="common_next_page">Página siguiente</string>
+    <string name="common_timer_off">Temporizador, desactivado</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Temporizador, %d segundo</item>
+        <item quantity="many">Temporizador, %d de segundos</item>
+        <item quantity="other">Temporizador, %d segundos</item>
+    </plurals>
+</resources>

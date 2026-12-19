@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_grid">Raster</string>
+    <string name="settings_level">Waterpas</string>
+    <string name="settings_show_each_shot">Elke opname tonen</string>
+    <string name="settings_scan_qr">QR-codes scannen</string>
+    <string name="settings_location">Locatie</string>
+    <string name="settings_location_on_detail">Opgeslagen in elke foto en video, en gaat mee als je ze deelt</string>
+    <string name="settings_location_off_detail">Slaat op waar elke foto en video is gemaakt</string>
+    <string name="settings_video">Video</string>
+    <string name="settings_coffee">Trakteer me op koffie</string>
+    <string name="settings_coffee_detail">Een fooitje als dankjewel</string>
+    <string name="settings_about">Over</string>
+
+    <string name="settings_video_title">Video</string>
+    <string name="settings_fps">%d fps</string>
+    <string name="settings_stabilization">Stabilisatie</string>
+    <string name="settings_steady_smooth">Vloeiend</string>
+    <string name="settings_steady_smooth_detail">Het stabielst, snijdt iets meer bij</string>
+    <string name="settings_steady_standard">Standaard</string>
+    <string name="settings_steady_standard_detail">Die van de camera zelf, lichter</string>
+    <string name="settings_steady_off">Uit</string>
+    <string name="settings_steady_off_detail">Niet gestabiliseerd, het breedste beeld</string>
+    <string name="settings_pause_viewfinder">Zoeker pauzeren</string>
+    <string name="settings_pause_viewfinder_detail">Tijdens het opnemen: minder verloren beelden, maar het scherm houdt het laatste beeld vast</string>
+    <string name="settings_focus_exposure">Focus en belichting</string>
+    <string name="settings_focus_locked">Vastzetten bij opnamestart</string>
+    <string name="settings_focus_locked_detail">Op het midden ingesteld en dan vastgezet</string>
+    <string name="settings_focus_continuous">De scène volgen</string>
+    <string name="settings_focus_continuous_detail">Past zich aan terwijl je filmt</string>
+
+    <string name="about_title">Over</string>
+    <string name="about_app">App</string>
+    <string name="about_version">Versie</string>
+    <string name="about_made_by">Gemaakt door</string>
+    <string name="about_questions">Vragen</string>
+    <string name="about_photos">Foto’s</string>
+    <string name="about_photos_value">3264 × 2448 (8 MP), de eigen JPEG van de camera met volledige EXIF</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_value">Geen internet, geen accounts. Foto’s en video’s blijven op deze telefoon. De locatie wordt alleen gelezen als de camera open is en Locatie aan staat.</string>
+    <string name="about_privacy_policy">Privacybeleid</string>
+    <string name="about_privacy_policy_header">Privacybeleid</string>
+    <string name="about_terms">Gebruiksvoorwaarden</string>
+    <string name="about_terms_header">Gebruiksvoorwaarden</string>
+    <string name="about_licences">Opensourcelicenties</string>
+    <string name="about_licences_header">Opensourcelicenties</string>
+    <string name="about_made_with_love">Met liefde gemaakt voor de Mudita Kompakt\ndoor Slow Pixels</string>
+    <string name="about_bible_verse">Lukas 11:9</string>
+    <string name="about_document_in_english">Dit document is in het Engels.</string>
+
+    <string name="coffee_title">Trakteer me op koffie</string>
+    <string name="coffee_body">CompactCamera is gratis en blijft gratis. Heb je er iets aan en wil je me bedanken, dan kun je me op een kopje koffie trakteren. Scan de code met een andere telefoon.</string>
+    <string name="coffee_qr_description">QR-code voor slowpixels.com/coffee</string>
+
+    <string name="share_photo">Foto delen</string>
+    <string name="share_video">Video delen</string>
+    <plurals name="share_photos">
+        <item quantity="one">%d foto delen</item>
+        <item quantity="other">%d foto’s delen</item>
+    </plurals>
+    <plurals name="share_videos">
+        <item quantity="one">%d video delen</item>
+        <item quantity="other">%d video’s delen</item>
+    </plurals>
+    <plurals name="share_items">
+        <item quantity="one">%d item delen</item>
+        <item quantity="other">%d items delen</item>
+    </plurals>
+    <string name="share_none_title">Geen app kan deze ontvangen</string>
+    <string name="share_none_line">Installeer een berichtenapp om foto’s en video’s te delen.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Italian: informal "tu", buttons in the imperative, as in Mudita's own software. -->
+    <string name="common_back">Indietro</string>
+    <string name="common_done_selecting">Fine selezione</string>
+    <string name="common_close">Chiudi</string>
+    <string name="common_previous_page">Pagina precedente</string>
+    <string name="common_next_page">Pagina successiva</string>
+    <string name="common_timer_off">Timer, disattivato</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Timer, %d secondo</item>
+        <item quantity="many">Timer, %d secondi</item>
+        <item quantity="other">Timer, %d secondi</item>
+    </plurals>
+</resources>

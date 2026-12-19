@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Ajustes</string>
+
+    <string name="camera_off_title">Cámara desactivada</string>
+    <string name="camera_off_line">CompactCamera necesita la cámara para hacer fotos y vídeos.</string>
+    <string name="camera_allow">Permitir cámara</string>
+
+    <string name="camera_smooth_unavailable">SUAVE NO DISPONIBLE</string>
+    <string name="camera_could_not_start">No se pudo iniciar la cámara.</string>
+    <string name="camera_photo_saved">FOTO GUARDADA</string>
+    <string name="camera_photo_not_saved">No se pudo guardar la foto.</string>
+    <string name="camera_photo_not_taken">No se pudo hacer la foto.</string>
+    <string name="camera_getting_ready">PREPARANDO</string>
+    <string name="camera_video_not_saved">No se pudo guardar el vídeo.</string>
+    <string name="camera_video_saved">VÍDEO GUARDADO</string>
+    <string name="camera_focusing">ENFOCANDO</string>
+    <string name="camera_not_ready">La cámara no está lista. Inténtalo de nuevo.</string>
+    <string name="camera_not_handed_over">No se pudo pasar a la otra app.</string>
+
+    <string name="camera_video_just_taken">Vídeo recién grabado</string>
+    <string name="camera_photo_just_taken">Foto recién hecha</string>
+    <string name="camera_recording_described">Grabando, %1$s</string>
+
+    <string name="camera_pill_photo">FOTO</string>
+    <string name="camera_pill_video">VÍDEO</string>
+    <string name="camera_mode_photo">Foto</string>
+    <string name="camera_mode_video">Vídeo</string>
+
+    <string name="camera_unlock">Desbloquear</string>
+    <string name="camera_locked_described">Enfoque y exposición bloqueados. Toca para volver al modo automático.</string>
+    <string name="camera_locked">BLOQUEADO</string>
+    <string name="camera_viewfinder_paused">VISOR EN PAUSA</string>
+
+    <string name="camera_cancel">Cancelar</string>
+    <string name="camera_gallery">Galería</string>
+    <string name="camera_done">Listo</string>
+    <string name="camera_use_video">Usar vídeo</string>
+    <string name="camera_use_photo">Usar foto</string>
+    <string name="camera_stop_timer">Detener el temporizador</string>
+    <string name="camera_take_photo">Hacer foto</string>
+    <string name="camera_stop_recording">Detener grabación</string>
+    <string name="camera_record_video">Grabar vídeo</string>
+
+    <string name="camera_record_again">Volver a grabar</string>
+    <string name="camera_take_again">Volver a hacerla</string>
+    <string name="camera_delete_video">Eliminar vídeo</string>
+    <string name="camera_delete_photo">Eliminar foto</string>
+
+    <string name="camera_light_on">Luz, activada</string>
+    <string name="camera_light_off">Luz, desactivada</string>
+    <string name="camera_flash_off">Flash, desactivado</string>
+    <string name="camera_flash_auto">Flash, automático</string>
+    <string name="camera_flash_on">Flash, activado</string>
+
+    <string name="camera_ask_record_again">¿Volver a grabar este vídeo?</string>
+    <string name="camera_ask_take_again">¿Volver a hacer esta foto?</string>
+    <string name="camera_ask_delete_video">¿Eliminar este vídeo?</string>
+    <string name="camera_ask_delete_photo">¿Eliminar esta foto?</string>
+    <string name="camera_delete">Eliminar</string>
+    <string name="camera_sheet_cancel">Cancelar</string>
+
+    <string name="camera_level">Nivelado</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Hacer foto en %1$d segundo</item>
+        <item quantity="many">Hacer foto en %1$d de segundos</item>
+        <item quantity="other">Hacer foto en %1$d segundos</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Grabar vídeo en %1$d segundo</item>
+        <item quantity="many">Grabar vídeo en %1$d de segundos</item>
+        <item quantity="other">Grabar vídeo en %1$d segundos</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">%1$d grado de inclinación</item>
+        <item quantity="many">%1$d de grados de inclinación</item>
+        <item quantity="other">%1$d grados de inclinación</item>
+    </plurals>
+</resources>

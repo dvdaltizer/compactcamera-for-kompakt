@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Albums</string>
+    <string name="albums_all_photos">Toutes les photos</string>
+    <string name="albums_imported">Importées</string>
+    <string name="albums_empty">Vide</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d photo</item>
+        <item quantity="many">%d photos</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d vidéo</item>
+        <item quantity="many">%d vidéos</item>
+        <item quantity="other">%d vidéos</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s et %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d élément</item>
+        <item quantity="many">%d éléments</item>
+        <item quantity="other">%d éléments</item>
+    </plurals>
+    <string name="albums_open">Ouvrir %1$s</string>
+    <string name="albums_new">Nouvel album</string>
+    <string name="albums_create">Créer</string>
+    <string name="albums_name_label">Nom</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">Mettre %d dans…</item>
+        <item quantity="many">Mettre %d dans…</item>
+        <item quantity="other">Mettre %d dans…</item>
+    </plurals>
+    <string name="albums_new_detail">En créer un et les y mettre</string>
+    <string name="albums_take_out_of">Retirer de %1$s</string>
+    <string name="albums_take_out_of_this">Retirer de cet album</string>
+    <string name="albums_take_out_detail">Elles restent dans la Galerie</string>
+
+    <string name="locked_name">Verrouillé</string>
+    <string name="locked_row_empty">S’ouvre par PIN ou empreinte</string>
+    <string name="locked_pin_or_fingerprint">PIN ou empreinte</string>
+    <string name="locked_picker_detail">Masqué, par PIN ou empreinte</string>
+
+    <string name="locked_warning_title">Avant de verrouiller des photos</string>
+    <string name="locked_warning_line">Les photos verrouillées sont gardées uniquement dans cette appli. Désinstaller l’appli ou vider son stockage les supprime définitivement. Sortez-les donc d’abord.</string>
+    <string name="locked_choose_pin_button">Choisir un PIN</string>
+    <string name="locked_cancel">Annuler</string>
+
+    <string name="locked_choose_pin">Choisissez un PIN</string>
+    <string name="locked_enter_again">Confirmez le PIN</string>
+    <string name="locked_enter_pin">Saisissez le PIN</string>
+    <string name="locked_wrong_pin">PIN incorrect</string>
+    <string name="locked_no_match">Les PIN ne correspondent pas. Recommencez.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Trop d’essais. Réessayez dans %d seconde.</item>
+        <item quantity="many">Trop d’essais. Réessayez dans %d secondes.</item>
+        <item quantity="other">Trop d’essais. Réessayez dans %d secondes.</item>
+    </plurals>
+    <string name="locked_wait_until">Trop d’essais. Réessayez à %1$s.</string>
+    <string name="locked_pin_rule_phone_lock">4 à 8 chiffres. Si vous l’oubliez, le verrouillage du téléphone vous permettra d’en choisir un nouveau.</string>
+    <string name="locked_pin_rule_no_phone_lock">4 à 8 chiffres. Sans lui, impossible d’ouvrir l’album Verrouillé.</string>
+    <string name="locked_same_again">Saisissez le même PIN</string>
+    <string name="locked_or_fingerprint">Ou touchez le capteur d’empreintes</string>
+    <string name="locked_next">Suite</string>
+    <string name="locked_use_fingerprint">Utiliser l’empreinte</string>
+    <string name="locked_delete_digit">Effacer un chiffre</string>
+    <string name="locked_forgot">PIN oublié ?</string>
+    <string name="locked_forgot_no_phone_lock">Sans son PIN, impossible d’ouvrir l’album Verrouillé.</string>
+
+    <string name="locked_fingerprint_title">Album Verrouillé</string>
+    <string name="locked_fingerprint_subtitle">Touchez le capteur d’empreintes</string>
+    <string name="locked_use_pin">Utiliser le PIN</string>
+    <string name="locked_new_pin_title">Nouveau PIN pour Verrouillé</string>
+    <string name="locked_new_pin_subtitle">Utilisez le verrouillage du téléphone</string>
+</resources>

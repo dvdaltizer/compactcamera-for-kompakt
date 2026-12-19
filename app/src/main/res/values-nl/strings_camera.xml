@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Instellingen</string>
+
+    <string name="camera_off_title">Camera staat uit</string>
+    <string name="camera_off_line">CompactCamera heeft de camera nodig om foto’s en video’s te maken.</string>
+    <string name="camera_allow">Camera toestaan</string>
+
+    <string name="camera_smooth_unavailable">VLOEIEND WERKT NIET</string>
+    <string name="camera_could_not_start">De camera kon niet starten.</string>
+    <string name="camera_photo_saved">FOTO OPGESLAGEN</string>
+    <string name="camera_photo_not_saved">De foto kon niet worden opgeslagen.</string>
+    <string name="camera_photo_not_taken">De foto kon niet worden gemaakt.</string>
+    <string name="camera_getting_ready">EVEN GEDULD</string>
+    <string name="camera_video_not_saved">De video kon niet worden opgeslagen.</string>
+    <string name="camera_video_saved">VIDEO OPGESLAGEN</string>
+    <string name="camera_focusing">SCHERPSTELLEN</string>
+    <string name="camera_not_ready">De camera is niet klaar. Probeer het opnieuw.</string>
+    <string name="camera_not_handed_over">Dat kon niet worden doorgegeven.</string>
+
+    <string name="camera_video_just_taken">Zojuist opgenomen video</string>
+    <string name="camera_photo_just_taken">Zojuist gemaakte foto</string>
+    <string name="camera_recording_described">Opnemen, %1$s</string>
+
+    <string name="camera_pill_photo">FOTO</string>
+    <string name="camera_pill_video">VIDEO</string>
+    <string name="camera_mode_photo">Foto</string>
+    <string name="camera_mode_video">Video</string>
+
+    <string name="camera_unlock">Ontgrendelen</string>
+    <string name="camera_locked_described">Focus en belichting vastgezet. Tik om terug te gaan naar automatisch.</string>
+    <string name="camera_locked">VAST</string>
+    <string name="camera_viewfinder_paused">ZOEKER GEPAUZEERD</string>
+
+    <string name="camera_cancel">Annuleren</string>
+    <string name="camera_gallery">Galerij</string>
+    <string name="camera_done">Klaar</string>
+    <string name="camera_use_video">Video gebruiken</string>
+    <string name="camera_use_photo">Foto gebruiken</string>
+    <string name="camera_stop_timer">Timer stoppen</string>
+    <string name="camera_take_photo">Foto maken</string>
+    <string name="camera_stop_recording">Opname stoppen</string>
+    <string name="camera_record_video">Video opnemen</string>
+
+    <string name="camera_record_again">Opnieuw opnemen</string>
+    <string name="camera_take_again">Opnieuw maken</string>
+    <string name="camera_delete_video">Video verwijderen</string>
+    <string name="camera_delete_photo">Foto verwijderen</string>
+
+    <string name="camera_light_on">Lamp, aan</string>
+    <string name="camera_light_off">Lamp, uit</string>
+    <string name="camera_flash_off">Flitser, uit</string>
+    <string name="camera_flash_auto">Flitser, auto</string>
+    <string name="camera_flash_on">Flitser, aan</string>
+
+    <string name="camera_ask_record_again">Deze video opnieuw opnemen?</string>
+    <string name="camera_ask_take_again">Deze foto opnieuw maken?</string>
+    <string name="camera_ask_delete_video">Deze video verwijderen?</string>
+    <string name="camera_ask_delete_photo">Deze foto verwijderen?</string>
+    <string name="camera_delete">Verwijderen</string>
+    <string name="camera_sheet_cancel">Annuleren</string>
+
+    <string name="camera_level">Waterpas</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Foto maken over %1$d seconde</item>
+        <item quantity="other">Foto maken over %1$d seconden</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Video opnemen over %1$d seconde</item>
+        <item quantity="other">Video opnemen over %1$d seconden</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">%1$d graad scheef</item>
+        <item quantity="other">%1$d graden scheef</item>
+    </plurals>
+</resources>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Import</string>
+    <string name="import_title_count">Import: %1$d</string>
+    <string name="import_select_all">Wszystkie</string>
+    <string name="import_select_none">Żadne</string>
+
+    <string name="import_reading_title">Odczytywanie…</string>
+    <string name="import_reading_line">Aparat z pełną kartą może potrzebować minuty.</string>
+    <string name="import_allow_camera">Zezwól na aparat</string>
+    <string name="import_allow_reader">Zezwól na czytnik kart</string>
+    <string name="import_allow_line">Gdy Android zapyta, dotknij OK, aby CompactCamera mogła go odczytać.</string>
+    <string name="import_wrong_pick_title">Wybierz kartę, nie telefon</string>
+    <string name="import_one_step_title">Jeden krok dla tej karty</string>
+    <string name="import_wrong_pick_named">To była pamięć wewnętrzna telefonu. Dotknij ☰ w lewym górnym rogu, wybierz %1$s, a potem Użyj tego folderu.</string>
+    <string name="import_wrong_pick">To była pamięć wewnętrzna telefonu. Dotknij ☰ w lewym górnym rogu, wybierz kartę, a potem Użyj tego folderu.</string>
+    <string name="import_picker_opens_named">Android pokazuje swój ekran plików raz dla każdej karty. Otworzy się na karcie %1$s. Dotknij na dole Użyj tego folderu, a potem Zezwól.</string>
+    <string name="import_picker_opens">Android pokazuje swój ekran plików raz dla każdej karty. Otworzy się na karcie. Dotknij na dole Użyj tego folderu, a potem Zezwól.</string>
+    <string name="import_picker_choose">Android pokazuje swój ekran plików raz dla każdej karty. Dotknij ☰ w lewym górnym rogu, wybierz kartę, a potem Użyj tego folderu i Zezwól.</string>
+    <string name="import_open_named">Otwórz %1$s</string>
+    <string name="import_open_card">Otwórz kartę</string>
+    <string name="import_nothing_title">Nic do zaimportowania</string>
+    <string name="import_nothing_line">Podłącz czytnik kart albo aparat przez USB (w trybie PTP lub pamięci masowej). Zdjęcia i filmy z niego pojawią się tutaj.</string>
+
+    <string name="import_leave_out_action">Pomiń</string>
+    <string name="import_import_this_action">Importuj</string>
+    <string name="import_photo_desc">Zdjęcie %1$s</string>
+    <string name="import_video_desc">Film %1$s</string>
+    <string name="import_photo_already_desc">Zdjęcie %1$s, już w Galerii</string>
+    <string name="import_video_already_desc">Film %1$s, już w Galerii</string>
+    <string name="import_photo_state_ticked">Do importu</string>
+    <string name="import_photo_state_left_out">Pominięte</string>
+
+    <string name="import_day_today">Dzisiaj</string>
+    <string name="import_day_yesterday">Wczoraj</string>
+    <plurals name="import_day_ticked">
+        <item quantity="one">Zaznaczono %1$d z %2$d</item>
+        <item quantity="few">Zaznaczono %1$d z %2$d</item>
+        <item quantity="many">Zaznaczono %1$d z %2$d</item>
+        <item quantity="other">Zaznaczono %1$d z %2$d</item>
+    </plurals>
+    <plurals name="import_day_all_imported">
+        <item quantity="one">Zaimportowano: %1$d</item>
+        <item quantity="few">Zaimportowano wszystkie: %1$d</item>
+        <item quantity="many">Zaimportowano wszystkie: %1$d</item>
+        <item quantity="other">Zaimportowano wszystkie: %1$d</item>
+    </plurals>
+    <plurals name="import_day_some_imported">
+        <item quantity="one">Nowe: %1$d, zaimportowane: %2$d</item>
+        <item quantity="few">Nowe: %1$d, zaimportowane: %2$d</item>
+        <item quantity="many">Nowe: %1$d, zaimportowane: %2$d</item>
+        <item quantity="other">Nowe: %1$d, zaimportowane: %2$d</item>
+    </plurals>
+    <string name="import_day_leave_out_action">Pomiń ten dzień</string>
+    <string name="import_day_import_action">Importuj ten dzień</string>
+    <string name="import_day_open_action">Otwórz ten dzień</string>
+    <string name="import_day_state_ticked">Do importu</string>
+    <string name="import_day_state_partly">Częściowo zaznaczony</string>
+    <string name="import_day_state_left_out">Pominięty</string>
+
+    <plurals name="import_photos_count">
+        <item quantity="one">%d zdjęcie</item>
+        <item quantity="few">%d zdjęcia</item>
+        <item quantity="many">%d zdjęć</item>
+        <item quantity="other">%d zdjęcia</item>
+    </plurals>
+    <plurals name="import_videos_count">
+        <item quantity="one">%d film</item>
+        <item quantity="few">%d filmy</item>
+        <item quantity="many">%d filmów</item>
+        <item quantity="other">%d filmu</item>
+    </plurals>
+    <string name="import_photos_and_videos">%1$s i %2$s</string>
+
+    <string name="import_button">Importuj %1$s</string>
+    <string name="import_progress">Importowanie %1$d z %2$d…</string>
+    <string name="import_checking_videos">Sprawdzanie filmów…</string>
+    <string name="import_hint_days">Zaznacz dzień lub go otwórz</string>
+    <string name="import_hint_photos">Zaznacz, co zaimportować</string>
+
+    <plurals name="import_done">
+        <item quantity="one">ZAIMPORTOWANO %d</item>
+        <item quantity="few">ZAIMPORTOWANO %d</item>
+        <item quantity="many">ZAIMPORTOWANO %d</item>
+        <item quantity="other">ZAIMPORTOWANO %d</item>
+    </plurals>
+    <plurals name="import_done_stopped">
+        <item quantity="one">PRZERWANO PO %d</item>
+        <item quantity="few">PRZERWANO PO %d</item>
+        <item quantity="many">PRZERWANO PO %d</item>
+        <item quantity="other">PRZERWANO PO %d</item>
+    </plurals>
+    <plurals name="import_done_some_failed">
+        <item quantity="one">Zaimportowano %1$d, błędy: %2$d</item>
+        <item quantity="few">Zaimportowano %1$d, błędy: %2$d</item>
+        <item quantity="many">Zaimportowano %1$d, błędy: %2$d</item>
+        <item quantity="other">Zaimportowano %1$d, błędy: %2$d</item>
+    </plurals>
+
+    <string name="import_save_where">Gdzie zapisać?</string>
+    <string name="import_save_line">%1$s, %2$s</string>
+    <string name="import_place_phone">Telefon</string>
+    <string name="import_place_sd">Karta microSD</string>
+    <string name="import_free_space">wolne: %1$s</string>
+    <string name="import_not_enough_room">za mało miejsca</string>
+    <string name="import_cancel">Anuluj</string>
+
+    <string name="import_tile_4k_video">Wideo 4K</string>
+    <string name="import_tile_p_video">Wideo %1$dp</string>
+    <string name="import_tile_video">Wideo</string>
+
+</resources>

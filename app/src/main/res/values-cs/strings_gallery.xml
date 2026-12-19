@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery_title">Galerie</string>
+    <string name="gallery_locked_title">Zamčené</string>
+    <string name="gallery_album_fallback">Album</string>
+    <string name="gallery_new_pin_title">Nový PIN</string>
+    <string name="gallery_select_title">Výběr</string>
+    <plurals name="gallery_selected_count">
+        <item quantity="one">Vybráno: %d</item>
+        <item quantity="few">Vybráno: %d</item>
+        <item quantity="many">Vybráno: %d</item>
+        <item quantity="other">Vybráno: %d</item>
+    </plurals>
+    <string name="gallery_select_none">Žádné</string>
+    <string name="gallery_select_all">Vše</string>
+    <string name="gallery_import">Import</string>
+    <string name="gallery_albums">Alba</string>
+    <string name="gallery_edit">Upravit</string>
+    <string name="gallery_pin_button">PIN</string>
+    <string name="gallery_select_action">Vybrat</string>
+
+    <string name="gallery_empty_title">Zatím žádné fotky</string>
+    <string name="gallery_empty_line">Zde se zobrazí fotky a videa, která pořídíte.</string>
+    <string name="gallery_locked_empty_title">Nic není zamčeno</string>
+    <string name="gallery_locked_empty_line">V Galerii klepněte na tužku, vyberte fotky a pak Album a Zamčené. Jsou uložené jen v této aplikaci, takže se odinstalováním smažou.</string>
+    <string name="gallery_imported_empty_title">Zatím nic neimportováno</string>
+    <string name="gallery_imported_empty_line">Zde se zobrazí fotky importované z karty nebo fotoaparátu.</string>
+    <string name="gallery_album_empty_title">Zatím tu nejsou fotky</string>
+    <string name="gallery_album_empty_line">V Galerii klepněte na tužku, vyberte fotky a pak Album.</string>
+
+    <string name="gallery_next_page">Další stránka</string>
+    <string name="gallery_previous_page">Předchozí stránka</string>
+    <string name="gallery_tile_unselect">Zrušit výběr</string>
+    <string name="gallery_tile_select">Vybrat</string>
+    <string name="gallery_tile_open_video">Otevřít video</string>
+    <string name="gallery_tile_open_photo">Otevřít fotku</string>
+    <string name="gallery_tile_video">Video %1$d</string>
+    <string name="gallery_tile_photo">Fotka %1$d</string>
+    <string name="gallery_tile_selected">Vybráno</string>
+    <string name="gallery_tile_not_selected">Nevybráno</string>
+
+    <string name="gallery_move_out">Přesunout ven</string>
+    <string name="gallery_share">Sdílet</string>
+    <string name="gallery_album_button">Album</string>
+    <string name="gallery_delete">Smazat</string>
+
+    <string name="gallery_pill_locked">ZAMČENO</string>
+    <string name="gallery_pill_not_locked">Nezamčeno</string>
+    <string name="gallery_pill_taken_out">ODEBRÁNO</string>
+    <string name="gallery_pill_added_to">PŘIDÁNO DO ALBA %1$s</string>
+    <string name="gallery_pill_added_to_album">PŘIDÁNO DO ALBA</string>
+    <string name="gallery_pill_back_in_gallery">ZPĚT V GALERII</string>
+    <string name="gallery_error_lock">Všechny se nepodařilo zamknout.</string>
+    <string name="gallery_error_move">Všechny se nepodařilo přesunout.</string>
+    <string name="gallery_error_delete_all">Všechny se nepodařilo smazat.</string>
+
+    <string name="gallery_rename_album_title">Přejmenovat album</string>
+    <string name="gallery_rename_save">Uložit</string>
+    <string name="gallery_edit_sheet_line">Po smazání alba zůstanou jeho fotky v Galerii.</string>
+    <string name="gallery_rename">Přejmenovat</string>
+    <string name="gallery_delete_album">Smazat album</string>
+    <string name="gallery_cancel">Zrušit</string>
+    <string name="gallery_confirm_delete">Smazat</string>
+
+    <plurals name="gallery_delete_photos">
+        <item quantity="one">Smazat %d fotku?</item>
+        <item quantity="few">Smazat %d fotky?</item>
+        <item quantity="many">Smazat %d fotky?</item>
+        <item quantity="other">Smazat %d fotek?</item>
+    </plurals>
+    <plurals name="gallery_delete_videos">
+        <item quantity="one">Smazat %d video?</item>
+        <item quantity="few">Smazat %d videa?</item>
+        <item quantity="many">Smazat %d videa?</item>
+        <item quantity="other">Smazat %d videí?</item>
+    </plurals>
+    <string name="gallery_delete_both">Smazat %1$s a %2$s?</string>
+    <plurals name="gallery_delete_photos_forever">
+        <item quantity="one">Trvale smazat %d fotku?</item>
+        <item quantity="few">Trvale smazat %d fotky?</item>
+        <item quantity="many">Trvale smazat %d fotky?</item>
+        <item quantity="other">Trvale smazat %d fotek?</item>
+    </plurals>
+    <plurals name="gallery_delete_videos_forever">
+        <item quantity="one">Trvale smazat %d video?</item>
+        <item quantity="few">Trvale smazat %d videa?</item>
+        <item quantity="many">Trvale smazat %d videa?</item>
+        <item quantity="other">Trvale smazat %d videí?</item>
+    </plurals>
+    <string name="gallery_delete_both_forever">Trvale smazat %1$s a %2$s?</string>
+    <plurals name="gallery_photo_count">
+        <item quantity="one">%d fotku</item>
+        <item quantity="few">%d fotky</item>
+        <item quantity="many">%d fotky</item>
+        <item quantity="other">%d fotek</item>
+    </plurals>
+    <plurals name="gallery_video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="few">%d videa</item>
+        <item quantity="many">%d videa</item>
+        <item quantity="other">%d videí</item>
+    </plurals>
+
+    <string name="gallery_details">Podrobnosti</string>
+    <string name="gallery_share_video">Sdílet video</string>
+    <string name="gallery_share_photo">Sdílet fotku</string>
+    <string name="gallery_delete_video">Smazat video</string>
+    <string name="gallery_delete_photo">Smazat fotku</string>
+    <string name="gallery_next">Další</string>
+    <string name="gallery_previous">Předchozí</string>
+    <string name="gallery_error_video_play">Video se nepodařilo přehrát.</string>
+    <string name="gallery_viewer_photo">Fotka %1$d</string>
+    <string name="gallery_whole_video">Celé video</string>
+    <string name="gallery_whole_photo">Celá fotka</string>
+    <string name="gallery_delete_this_video">Smazat toto video?</string>
+    <string name="gallery_delete_this_photo">Smazat tuto fotku?</string>
+    <string name="gallery_error_delete">Nepodařilo se to smazat.</string>
+    <string name="gallery_video_still">Video</string>
+    <string name="gallery_play">Přehrát</string>
+    <string name="gallery_pause">Pozastavit</string>
+    <string name="gallery_close_video">Zavřít video</string>
+    <string name="gallery_timeline_position">%1$s z %2$s</string>
+    <string name="gallery_back_10">Zpět o 10 sekund</string>
+    <string name="gallery_forward_10">Vpřed o 10 sekund</string>
+    <string name="gallery_zoomed">Přiblíženo na %1$d %%</string>
+    <string name="gallery_zoom_in">Přiblížit</string>
+    <string name="gallery_zoom_out">Oddálit</string>
+    <string name="gallery_text_in_photo">Text ve fotce</string>
+    <string name="gallery_close">Zavřít</string>
+    <string name="gallery_taken_details">Pořízeno %1$s v %2$s. Podrobnosti</string>
+    <string name="gallery_details_title">Podrobnosti</string>
+
+    <string name="gallery_pin_missing_title">Chybí PIN</string>
+    <string name="gallery_pin_missing_unlock_line">Odemkněte zámkem telefonu a zvolte nový PIN.</string>
+    <string name="gallery_pin_missing_settings_line">V Nastavení telefonu nastavte zámek obrazovky. Pak se vraťte a zvolte nový PIN.</string>
+    <string name="gallery_unlock_with_phone_lock">Odemknout zámkem telefonu</string>
+
+</resources>

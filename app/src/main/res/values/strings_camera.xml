@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Camera screen: TalkBack name of the round Settings key over the viewfinder, and of the Settings icon in the header when the camera isn't allowed. -->
+    <string name="camera_settings">Settings</string>
+
+    <!-- Camera screen when the camera permission is off: title in the middle of the screen. Keep short. -->
+    <string name="camera_off_title">Camera is off</string>
+    <!-- Camera screen when the camera permission is off: the line under the title. CompactCamera is the app's name, never translated. -->
+    <string name="camera_off_line">CompactCamera needs the camera to take photos and videos.</string>
+    <!-- Camera screen when the camera permission is off: button that asks Android for the camera. Keep short, it's a button. -->
+    <string name="camera_allow">Allow camera</string>
+
+    <!-- Status pill over the viewfinder, in capitals: the app's own video stabilization (called Smooth in Settings) couldn't start. Keep short, shown over the viewfinder. -->
+    <string name="camera_smooth_unavailable">SMOOTH UNAVAILABLE</string>
+    <!-- Status pill over the viewfinder: the camera couldn't be opened at all. -->
+    <string name="camera_could_not_start">The camera couldn\'t start.</string>
+    <!-- Status pill over the viewfinder, in capitals, for two seconds after a photo is saved. Keep short, shown over the viewfinder. -->
+    <string name="camera_photo_saved">PHOTO SAVED</string>
+    <!-- Status pill over the viewfinder: the photo was taken but saving it failed. -->
+    <string name="camera_photo_not_saved">The photo couldn\'t be saved.</string>
+    <!-- Status pill over the viewfinder: taking the photo failed. -->
+    <string name="camera_photo_not_taken">The photo couldn\'t be taken.</string>
+    <!-- Status pill over the viewfinder, in capitals: the shutter was pressed before the camera could record; recording starts by itself once it can. Keep short, shown over the viewfinder. -->
+    <string name="camera_getting_ready">GETTING READY</string>
+    <!-- Status pill over the viewfinder: a recording failed and nothing was saved. -->
+    <string name="camera_video_not_saved">The video couldn\'t be saved.</string>
+    <!-- Status pill over the viewfinder, in capitals, for two seconds after a video is saved. Keep short, shown over the viewfinder. -->
+    <string name="camera_video_saved">VIDEO SAVED</string>
+    <!-- Status pill over the viewfinder, in capitals: focus and exposure are being set before a video starts recording. Keep short, shown over the viewfinder. -->
+    <string name="camera_focusing">FOCUSING</string>
+    <!-- Status pill over the viewfinder: the camera still wasn't ready to record after 10 seconds. -->
+    <string name="camera_not_ready">The camera isn\'t ready. Try again.</string>
+    <!-- Status pill over the viewfinder: the photo or video taken for another app couldn't be passed back to that app. -->
+    <string name="camera_not_handed_over">That couldn\'t be handed over.</string>
+
+    <!-- TalkBack description of the picture shown full screen right after a video is recorded. -->
+    <string name="camera_video_just_taken">Video just taken</string>
+    <!-- TalkBack description of the picture shown full screen right after a photo is taken. -->
+    <string name="camera_photo_just_taken">Photo just taken</string>
+    <!-- TalkBack description of the recording timer pill over the viewfinder. %1$s: time recorded so far, like 0:07 or 1:02:03. -->
+    <string name="camera_recording_described">Recording, %1$s</string>
+
+    <!-- Pill over the viewfinder, in capitals, when another app asked for a photo; also the Photo half of the Photo/Video switch. Keep very short (about 8 letters), shown over the viewfinder. -->
+    <string name="camera_pill_photo">PHOTO</string>
+    <!-- Pill over the viewfinder, in capitals, when another app asked for a video; also the Video half of the Photo/Video switch. Keep very short (about 8 letters), shown over the viewfinder. -->
+    <string name="camera_pill_video">VIDEO</string>
+    <!-- TalkBack name and tap action of the Photo half of the Photo/Video switch over the viewfinder. -->
+    <string name="camera_mode_photo">Photo</string>
+    <!-- TalkBack name and tap action of the Video half of the Photo/Video switch over the viewfinder. -->
+    <string name="camera_mode_video">Video</string>
+
+    <!-- TalkBack action of the LOCKED pill: tapping it goes back to automatic focus and exposure. -->
+    <string name="camera_unlock">Unlock</string>
+    <!-- TalkBack description of the LOCKED pill over the viewfinder. -->
+    <string name="camera_locked_described">Focus and exposure locked. Tap to go back to automatic.</string>
+    <!-- Pill over the viewfinder, in capitals, while focus and exposure are locked by a tap; an ✕ follows it. Keep very short, shown over the viewfinder. -->
+    <string name="camera_locked">LOCKED</string>
+    <!-- Pill over the viewfinder, in capitals, while a video records with the viewfinder paused (Settings, Video, Pause viewfinder). Keep short, shown over the viewfinder. -->
+    <string name="camera_viewfinder_paused">VIEWFINDER PAUSED</string>
+
+    <!-- TalkBack name of the round ✕ key under the viewfinder when another app asked for a photo or video: closes the camera without one. -->
+    <string name="camera_cancel">Cancel</string>
+    <!-- TalkBack name of the round key under the viewfinder that opens the Gallery. -->
+    <string name="camera_gallery">Gallery</string>
+    <!-- TalkBack name of the big ✓ key under a photo or video just taken: keep it and carry on. -->
+    <string name="camera_done">Done</string>
+    <!-- TalkBack name of the big ✓ key under a video just taken for another app: hand it over. -->
+    <string name="camera_use_video">Use video</string>
+    <!-- TalkBack name of the big ✓ key under a photo just taken for another app: hand it over. -->
+    <string name="camera_use_photo">Use photo</string>
+    <!-- TalkBack name of the big shutter key while the self-timer counts down: tapping it stops the timer. -->
+    <string name="camera_stop_timer">Stop the timer</string>
+    <!-- TalkBack name of the big shutter key in Photo with the self-timer off. -->
+    <string name="camera_take_photo">Take photo</string>
+    <!-- TalkBack name of the big shutter key while a video records. -->
+    <string name="camera_stop_recording">Stop recording</string>
+    <!-- TalkBack name of the big shutter key in Video with the self-timer off. -->
+    <string name="camera_record_video">Record video</string>
+
+    <!-- TalkBack name of the round bin key under a video just taken for another app, and the button in the sheet that asks first: record it again. Keep short, it's a button. -->
+    <string name="camera_record_again">Record again</string>
+    <!-- TalkBack name of the round bin key under a photo just taken for another app, and the button in the sheet that asks first: take it again. Keep short, it's a button. -->
+    <string name="camera_take_again">Take again</string>
+    <!-- TalkBack name of the round bin key under a video just taken. -->
+    <string name="camera_delete_video">Delete video</string>
+    <!-- TalkBack name of the round bin key under a photo just taken. -->
+    <string name="camera_delete_photo">Delete photo</string>
+
+    <!-- TalkBack name of the round light key under the viewfinder in Video, with what it's set to: the steady light is on. -->
+    <string name="camera_light_on">Light, On</string>
+    <!-- TalkBack name of the round light key under the viewfinder in Video, with what it's set to: the steady light is off. -->
+    <string name="camera_light_off">Light, Off</string>
+    <!-- TalkBack name of the round flash key under the viewfinder in Photo, with what it's set to: flash off. -->
+    <string name="camera_flash_off">Flash, Off</string>
+    <!-- TalkBack name of the round flash key under the viewfinder in Photo, with what it's set to: flash chosen by the camera. -->
+    <string name="camera_flash_auto">Flash, Auto</string>
+    <!-- TalkBack name of the round flash key under the viewfinder in Photo, with what it's set to: flash always on. -->
+    <string name="camera_flash_on">Flash, On</string>
+
+    <!-- Title of the sheet that asks before throwing away a video just taken for another app, to record it again. -->
+    <string name="camera_ask_record_again">Record this video again?</string>
+    <!-- Title of the sheet that asks before throwing away a photo just taken for another app, to take it again. -->
+    <string name="camera_ask_take_again">Take this photo again?</string>
+    <!-- Title of the sheet that asks before deleting a video just taken. -->
+    <string name="camera_ask_delete_video">Delete this video?</string>
+    <!-- Title of the sheet that asks before deleting a photo just taken. -->
+    <string name="camera_ask_delete_photo">Delete this photo?</string>
+    <!-- Button in the sheet that asks before deleting a photo or video just taken. Keep short, it's a button. -->
+    <string name="camera_delete">Delete</string>
+    <!-- Button in the sheet that asks before deleting (or retaking) a photo or video just taken: keeps it. Keep short, it's a button. -->
+    <string name="camera_sheet_cancel">Cancel</string>
+
+    <!-- TalkBack description of the level drawn over the viewfinder when the phone is held level. -->
+    <string name="camera_level">Level</string>
+
+    <!-- TalkBack name of the big shutter key in Photo with the self-timer on. %1$d: the timer's seconds (3 or 10). -->
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Take photo in %1$d second</item>
+        <item quantity="other">Take photo in %1$d seconds</item>
+    </plurals>
+    <!-- TalkBack name of the big shutter key in Video with the self-timer on. %1$d: the timer's seconds (3 or 10). -->
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Record video in %1$d second</item>
+        <item quantity="other">Record video in %1$d seconds</item>
+    </plurals>
+    <!-- TalkBack description of the level drawn over the viewfinder when the phone leans. %1$d: whole degrees off level (1 to 45). -->
+    <plurals name="camera_off_level">
+        <item quantity="one">%1$d degree off level</item>
+        <item quantity="other">%1$d degrees off level</item>
+    </plurals>
+</resources>

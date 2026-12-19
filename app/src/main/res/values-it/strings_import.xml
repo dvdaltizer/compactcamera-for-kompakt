@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Importa</string>
+    <string name="import_title_count">Importa %1$d</string>
+    <string name="import_select_all">Tutti</string>
+    <string name="import_select_none">Nessuno</string>
+
+    <string name="import_reading_title">Lettura…</string>
+    <string name="import_reading_line">Con una scheda piena, la fotocamera può metterci un minuto.</string>
+    <string name="import_allow_camera">Consenti la fotocamera</string>
+    <string name="import_allow_reader">Consenti il lettore di schede</string>
+    <string name="import_allow_line">Tocca OK quando Android lo chiede, così CompactCamera può leggerne il contenuto.</string>
+    <string name="import_wrong_pick_title">Scegli la scheda, non il telefono</string>
+    <string name="import_one_step_title">Un passaggio per questa scheda</string>
+    <string name="import_wrong_pick_named">Quella era la memoria del telefono. Tocca ☰ in alto a sinistra, scegli %1$s, poi Usa questa cartella.</string>
+    <string name="import_wrong_pick">Quella era la memoria del telefono. Tocca ☰ in alto a sinistra, scegli la scheda, poi Usa questa cartella.</string>
+    <string name="import_picker_opens_named">Android mostra la sua schermata dei file una volta per ogni scheda. Si apre su %1$s: tocca Usa questa cartella in basso, poi Consenti.</string>
+    <string name="import_picker_opens">Android mostra la sua schermata dei file una volta per ogni scheda. Si apre sulla scheda: tocca Usa questa cartella in basso, poi Consenti.</string>
+    <string name="import_picker_choose">Android mostra la sua schermata dei file una volta per ogni scheda. Tocca ☰ in alto a sinistra, scegli la scheda, poi Usa questa cartella e Consenti.</string>
+    <string name="import_open_named">Apri %1$s</string>
+    <string name="import_open_card">Apri la scheda</string>
+    <string name="import_nothing_title">Niente da importare</string>
+    <string name="import_nothing_line">Collega un lettore di schede, o una fotocamera via USB (in modalità PTP o archiviazione). Le foto e i video che contiene compaiono qui.</string>
+
+    <string name="import_leave_out_action">escludere</string>
+    <string name="import_import_this_action">importare</string>
+    <string name="import_photo_desc">Foto %1$s</string>
+    <string name="import_video_desc">Video %1$s</string>
+    <string name="import_photo_already_desc">Foto %1$s, già nella Galleria</string>
+    <string name="import_video_already_desc">Video %1$s, già nella Galleria</string>
+    <string name="import_photo_state_ticked">Da importare</string>
+    <string name="import_photo_state_left_out">Escluso</string>
+
+    <string name="import_day_today">Oggi</string>
+    <string name="import_day_yesterday">Ieri</string>
+    <plurals name="import_day_ticked">
+        <item quantity="one">Selezionati: %1$d di %2$d</item>
+        <item quantity="many">Selezionati: %1$d di %2$d</item>
+        <item quantity="other">Selezionati: %1$d di %2$d</item>
+    </plurals>
+    <plurals name="import_day_all_imported">
+        <item quantity="one">Già importato: %1$d</item>
+        <item quantity="many">Già importati tutti e %1$d</item>
+        <item quantity="other">Già importati tutti e %1$d</item>
+    </plurals>
+    <plurals name="import_day_some_imported">
+        <item quantity="one">Nuovi: %1$d, già importati: %2$d</item>
+        <item quantity="many">Nuovi: %1$d, già importati: %2$d</item>
+        <item quantity="other">Nuovi: %1$d, già importati: %2$d</item>
+    </plurals>
+    <string name="import_day_leave_out_action">escludere questo giorno</string>
+    <string name="import_day_import_action">importare questo giorno</string>
+    <string name="import_day_open_action">aprire questo giorno</string>
+    <string name="import_day_state_ticked">Da importare</string>
+    <string name="import_day_state_partly">Selezionato in parte</string>
+    <string name="import_day_state_left_out">Escluso</string>
+
+    <plurals name="import_photos_count">
+        <item quantity="one">%d foto</item>
+        <item quantity="many">%d foto</item>
+        <item quantity="other">%d foto</item>
+    </plurals>
+    <plurals name="import_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="many">%d video</item>
+        <item quantity="other">%d video</item>
+    </plurals>
+    <string name="import_photos_and_videos">%1$s e %2$s</string>
+
+    <string name="import_button">Importa %1$s</string>
+    <string name="import_progress">Importazione %1$d di %2$d…</string>
+    <string name="import_checking_videos">Controllo dei video…</string>
+    <string name="import_hint_days">Scegli un giorno o aprilo</string>
+    <string name="import_hint_photos">Scegli cosa importare</string>
+
+    <plurals name="import_done">
+        <item quantity="one">%d IMPORTATO</item>
+        <item quantity="many">%d IMPORTATI</item>
+        <item quantity="other">%d IMPORTATI</item>
+    </plurals>
+    <plurals name="import_done_stopped">
+        <item quantity="one">%d IMPORTATO, INTERROTTO</item>
+        <item quantity="many">%d IMPORTATI, INTERROTTO</item>
+        <item quantity="other">%d IMPORTATI, INTERROTTO</item>
+    </plurals>
+    <plurals name="import_done_some_failed">
+        <item quantity="one">Importati: %1$d, non riuscito: %2$d</item>
+        <item quantity="many">Importati: %1$d, non riusciti: %2$d</item>
+        <item quantity="other">Importati: %1$d, non riusciti: %2$d</item>
+    </plurals>
+
+    <string name="import_save_where">Dove salvare?</string>
+    <string name="import_save_line">%1$s, %2$s</string>
+    <string name="import_place_phone">Telefono</string>
+    <string name="import_place_sd">Scheda microSD</string>
+    <string name="import_free_space">%1$s liberi</string>
+    <string name="import_not_enough_room">non c’è spazio</string>
+    <string name="import_cancel">Annulla</string>
+
+    <string name="import_tile_4k_video">Video 4K</string>
+    <string name="import_tile_p_video">Video %1$dp</string>
+    <string name="import_tile_video">Video</string>
+
+</resources>

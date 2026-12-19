@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Import</string>
+    <string name="import_title_count">Import (%1$d)</string>
+    <string name="import_select_all">Vše</string>
+    <string name="import_select_none">Žádné</string>
+
+    <string name="import_reading_title">Načítání…</string>
+    <string name="import_reading_line">U fotoaparátu s plnou kartou to může trvat minutu.</string>
+    <string name="import_allow_camera">Povolit fotoaparát</string>
+    <string name="import_allow_reader">Povolit čtečku karet</string>
+    <string name="import_allow_line">Až se Android zeptá, klepněte na OK. CompactCamera pak bude moci číst obsah.</string>
+    <string name="import_wrong_pick_title">Vyberte kartu, ne telefon</string>
+    <string name="import_one_step_title">Jeden krok pro tuto kartu</string>
+    <string name="import_wrong_pick_named">To bylo vlastní úložiště telefonu. Klepněte vlevo nahoře na ☰, vyberte %1$s a pak „Použít tuto složku“.</string>
+    <string name="import_wrong_pick">To bylo vlastní úložiště telefonu. Klepněte vlevo nahoře na ☰, vyberte kartu a pak „Použít tuto složku“.</string>
+    <string name="import_picker_opens_named">Android u každé karty jednou ukáže svou obrazovku se soubory. Otevře se na kartě %1$s. Klepněte dole na „Použít tuto složku“ a pak na „Povolit“.</string>
+    <string name="import_picker_opens">Android u každé karty jednou ukáže svou obrazovku se soubory. Otevře se na kartě. Klepněte dole na „Použít tuto složku“ a pak na „Povolit“.</string>
+    <string name="import_picker_choose">Android u každé karty jednou ukáže svou obrazovku se soubory. Klepněte vlevo nahoře na ☰, vyberte kartu a pak „Použít tuto složku“ a „Povolit“.</string>
+    <string name="import_open_named">Otevřít %1$s</string>
+    <string name="import_open_card">Otevřít kartu</string>
+    <string name="import_nothing_title">Nic k importu</string>
+    <string name="import_nothing_line">Připojte čtečku karet nebo fotoaparát přes USB (v režimu PTP nebo úložiště). Fotky a videa na nich se zobrazí zde.</string>
+
+    <string name="import_leave_out_action">Vynechat</string>
+    <string name="import_import_this_action">Importovat</string>
+    <string name="import_photo_desc">Fotka %1$s</string>
+    <string name="import_video_desc">Video %1$s</string>
+    <string name="import_photo_already_desc">Fotka %1$s, už je v Galerii</string>
+    <string name="import_video_already_desc">Video %1$s, už je v Galerii</string>
+    <string name="import_photo_state_ticked">Bude importováno</string>
+    <string name="import_photo_state_left_out">Vynecháno</string>
+
+    <string name="import_day_today">Dnes</string>
+    <string name="import_day_yesterday">Včera</string>
+    <plurals name="import_day_ticked">
+        <item quantity="one">Označeno %1$d z %2$d</item>
+        <item quantity="few">Označeno %1$d z %2$d</item>
+        <item quantity="many">Označeno %1$d z %2$d</item>
+        <item quantity="other">Označeno %1$d z %2$d</item>
+    </plurals>
+    <plurals name="import_day_all_imported">
+        <item quantity="one">Vše importováno (%1$d)</item>
+        <item quantity="few">Vše importováno (%1$d)</item>
+        <item quantity="many">Vše importováno (%1$d)</item>
+        <item quantity="other">Vše importováno (%1$d)</item>
+    </plurals>
+    <plurals name="import_day_some_imported">
+        <item quantity="one">Nové: %1$d, importováno: %2$d</item>
+        <item quantity="few">Nové: %1$d, importováno: %2$d</item>
+        <item quantity="many">Nové: %1$d, importováno: %2$d</item>
+        <item quantity="other">Nové: %1$d, importováno: %2$d</item>
+    </plurals>
+    <string name="import_day_leave_out_action">Vynechat tento den</string>
+    <string name="import_day_import_action">Importovat tento den</string>
+    <string name="import_day_open_action">Otevřít tento den</string>
+    <string name="import_day_state_ticked">Bude importováno</string>
+    <string name="import_day_state_partly">Označeno zčásti</string>
+    <string name="import_day_state_left_out">Vynecháno</string>
+
+    <plurals name="import_photos_count">
+        <item quantity="one">%d fotka</item>
+        <item quantity="few">%d fotky</item>
+        <item quantity="many">%d fotky</item>
+        <item quantity="other">%d fotek</item>
+    </plurals>
+    <plurals name="import_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="few">%d videa</item>
+        <item quantity="many">%d videa</item>
+        <item quantity="other">%d videí</item>
+    </plurals>
+    <string name="import_photos_and_videos">%1$s a %2$s</string>
+
+    <string name="import_button">Importovat: %1$s</string>
+    <string name="import_progress">Import %1$d z %2$d…</string>
+    <string name="import_checking_videos">Kontrola videí…</string>
+    <string name="import_hint_days">Označte nebo otevřete den</string>
+    <string name="import_hint_photos">Označte, co importovat</string>
+
+    <plurals name="import_done">
+        <item quantity="one">IMPORTOVÁNO: %d</item>
+        <item quantity="few">IMPORTOVÁNO: %d</item>
+        <item quantity="many">IMPORTOVÁNO: %d</item>
+        <item quantity="other">IMPORTOVÁNO: %d</item>
+    </plurals>
+    <plurals name="import_done_stopped">
+        <item quantity="one">ZASTAVENO PO %d</item>
+        <item quantity="few">ZASTAVENO PO %d</item>
+        <item quantity="many">ZASTAVENO PO %d</item>
+        <item quantity="other">ZASTAVENO PO %d</item>
+    </plurals>
+    <plurals name="import_done_some_failed">
+        <item quantity="one">Importováno %1$d, chyba u %2$d</item>
+        <item quantity="few">Importováno %1$d, chyba u %2$d</item>
+        <item quantity="many">Importováno %1$d, chyba u %2$d</item>
+        <item quantity="other">Importováno %1$d, chyba u %2$d</item>
+    </plurals>
+
+    <string name="import_save_where">Kam uložit?</string>
+    <string name="import_save_line">%1$s, %2$s</string>
+    <string name="import_place_phone">Telefon</string>
+    <string name="import_place_sd">Karta microSD</string>
+    <string name="import_free_space">volno %1$s</string>
+    <string name="import_not_enough_room">málo místa</string>
+    <string name="import_cancel">Zrušit</string>
+
+    <string name="import_tile_4k_video">Video 4K</string>
+    <string name="import_tile_p_video">Video %1$dp</string>
+    <string name="import_tile_video">Video</string>
+
+</resources>

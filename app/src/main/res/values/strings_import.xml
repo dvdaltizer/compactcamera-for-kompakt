@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Import screen: header ===== -->
+
+    <!-- Import screen header title when nothing is ticked yet. Header title, keep short (about 12 characters). -->
+    <string name="import_title">Import</string>
+    <!-- Import screen header title while photos and videos are ticked. %1$d is how many are ticked (a bare number, no noun). Header title, keep short (about 12 characters). -->
+    <string name="import_title_count">Import %1$d</string>
+    <!-- Header button on the Import screen that ticks every new photo and video shown. Button, keep very short (about 6 characters). -->
+    <string name="import_select_all">All</string>
+    <!-- Header button on the Import screen that unticks every photo and video shown. Button, keep very short (about 6 characters). -->
+    <string name="import_select_none">None</string>
+
+    <!-- ===== Import screen: messages in the middle of the screen ===== -->
+
+    <!-- Title in the middle of the Import screen while the card or camera is being read. Title, keep short. -->
+    <string name="import_reading_title">Reading…</string>
+    <!-- Line under "Reading…" on the Import screen. -->
+    <string name="import_reading_line">A camera with a full card can take a minute.</string>
+    <!-- Title in the middle of the Import screen, and the button under it, when a camera plugged in by USB needs Android's permission. Title and button, keep short (about 24 characters). -->
+    <string name="import_allow_camera">Allow the camera</string>
+    <!-- Title in the middle of the Import screen, and the button under it, when a USB card reader needs Android's permission. Title and button, keep short (about 24 characters). -->
+    <string name="import_allow_reader">Allow the card reader</string>
+    <!-- Line under "Allow the camera" or "Allow the card reader". "OK" is the button in Android's own permission box: use the word Android shows in this language. CompactCamera is the app's name, never translated. -->
+    <string name="import_allow_line">Tap OK when Android asks, so CompactCamera can read it.</string>
+    <!-- Title in the middle of the Import screen after the user picked a folder on the phone instead of the card in Android's folder picker. Title, keep short. -->
+    <string name="import_wrong_pick_title">Choose the card, not the phone</string>
+    <!-- Title in the middle of the Import screen when Android's folder picker must be used once for this card. Title, keep short. -->
+    <string name="import_one_step_title">One step for this card</string>
+    <!-- Instructions after the user picked the phone's own storage in Android's folder picker, when the card's name is known. %1$s is the card's name as the camera set it, such as LUMIX. "Use this folder" is the button in Android's folder picker: use the words Android shows in this language. ☰ is the menu icon; keep it. -->
+    <string name="import_wrong_pick_named">That was the phone\'s own storage. Tap ☰ at the top left, choose %1$s, then Use this folder.</string>
+    <!-- The same instructions as import_wrong_pick_named, when the card has no name. "Use this folder" is the button in Android's folder picker: use the words Android shows in this language. ☰ is the menu icon; keep it. -->
+    <string name="import_wrong_pick">That was the phone\'s own storage. Tap ☰ at the top left, choose the card, then Use this folder.</string>
+    <!-- Instructions before opening Android's folder picker, which opens on the card. %1$s is the card's name as the camera set it, such as LUMIX. "Use this folder" and "Allow" are buttons in Android's folder picker: use the words Android shows in this language. -->
+    <string name="import_picker_opens_named">Android shows its file screen once for each card. It opens on %1$s: tap Use this folder at the bottom, then Allow.</string>
+    <!-- The same instructions as import_picker_opens_named, when the card has no name. "Use this folder" and "Allow" are buttons in Android's folder picker: use the words Android shows in this language. -->
+    <string name="import_picker_opens">Android shows its file screen once for each card. It opens on the card: tap Use this folder at the bottom, then Allow.</string>
+    <!-- Instructions before opening Android's folder picker, when it can't open on the card by itself. "Use this folder" and "Allow" are buttons in Android's folder picker: use the words Android shows in this language. ☰ is the menu icon; keep it. -->
+    <string name="import_picker_choose">Android shows its file screen once for each card. Tap ☰ at the top left, choose the card, then Use this folder and Allow.</string>
+    <!-- Button that opens Android's folder picker on the card. %1$s is the card's name as the camera set it, such as LUMIX. Button, keep short (about 24 characters with the name). -->
+    <string name="import_open_named">Open %1$s</string>
+    <!-- Button that opens Android's folder picker, when the card has no name. Button, keep short (about 24 characters). -->
+    <string name="import_open_card">Open the card</string>
+    <!-- Title in the middle of the Import screen when no card or camera holds anything to import. Title, keep short. -->
+    <string name="import_nothing_title">Nothing to import</string>
+    <!-- Line under "Nothing to import". PTP is a camera's USB mode as cameras name it in their menus; keep it as is. -->
+    <string name="import_nothing_line">Plug in a card reader, or a camera by USB (in its PTP or storage mode). Photos and videos on it show here.</string>
+
+    <!-- ===== Import screen: the grid of photos ===== -->
+
+    <!-- TalkBack action name for tapping a ticked photo or video on the Import screen (it will be left out). Read aloud as "Double-tap to …". -->
+    <string name="import_leave_out_action">Leave out</string>
+    <!-- TalkBack action name for tapping an unticked photo or video on the Import screen (it will be imported). Read aloud as "Double-tap to …". -->
+    <string name="import_import_this_action">Import this</string>
+    <!-- TalkBack description of a photo on the Import screen. %1$s is the photo's file name, such as P1000123.JPG. -->
+    <string name="import_photo_desc">Photo %1$s</string>
+    <!-- TalkBack description of a video on the Import screen. %1$s is the video's file name, such as P1000124.MP4. -->
+    <string name="import_video_desc">Video %1$s</string>
+    <!-- TalkBack description of a photo on the Import screen that is already in the app's Gallery. %1$s is the photo's file name, such as P1000123.JPG. "Gallery" is the name of the app's Gallery screen. -->
+    <string name="import_photo_already_desc">Photo %1$s, already in the Gallery</string>
+    <!-- TalkBack description of a video on the Import screen that is already in the app's Gallery. %1$s is the video's file name, such as P1000124.MP4. "Gallery" is the name of the app's Gallery screen. -->
+    <string name="import_video_already_desc">Video %1$s, already in the Gallery</string>
+    <!-- TalkBack state of a ticked photo or video on the Import screen. -->
+    <string name="import_photo_state_ticked">Will be imported</string>
+    <!-- TalkBack state of an unticked photo or video on the Import screen. -->
+    <string name="import_photo_state_left_out">Left out</string>
+
+    <!-- ===== Import screen: the list of days ===== -->
+
+    <!-- Day row on the Import screen, bold first line: the day the photos were taken, when it is today. Keep short. -->
+    <string name="import_day_today">Today</string>
+    <!-- Day row on the Import screen, bold first line: the day the photos were taken, when it was yesterday. Keep short. -->
+    <string name="import_day_yesterday">Yesterday</string>
+    <!-- Day row on the Import screen, second line, when some of the day's photos and videos are ticked. %1$d is how many are ticked, %2$d is how many the day holds (the count this plural follows). One line, keep short (about 30 characters). -->
+    <plurals name="import_day_ticked">
+        <item quantity="one">%1$d of %2$d ticked</item>
+        <item quantity="other">%1$d of %2$d ticked</item>
+    </plurals>
+    <!-- Day row on the Import screen, second line, when everything from that day is already in the Gallery. %1$d is how many photos and videos the day holds. One line, keep short (about 30 characters). -->
+    <plurals name="import_day_all_imported">
+        <item quantity="one">All %1$d imported</item>
+        <item quantity="other">All %1$d imported</item>
+    </plurals>
+    <!-- Day row on the Import screen, second line, when some of the day is already in the Gallery. %1$d is how many are new, %2$d is how many are already imported (the count this plural follows). One line, keep short (about 30 characters). -->
+    <plurals name="import_day_some_imported">
+        <item quantity="one">%1$d new, %2$d imported</item>
+        <item quantity="other">%1$d new, %2$d imported</item>
+    </plurals>
+    <!-- TalkBack action name for the tick at the left of a ticked day row (it will leave the whole day out). Read aloud as "Double-tap to …". -->
+    <string name="import_day_leave_out_action">Leave this day out</string>
+    <!-- TalkBack action name for the tick at the left of an unticked day row (it will tick the whole day). Read aloud as "Double-tap to …". -->
+    <string name="import_day_import_action">Import this day</string>
+    <!-- TalkBack action name for the rest of a day row, which opens the day to tick its photos one by one. Read aloud as "Double-tap to …". -->
+    <string name="import_day_open_action">Open this day</string>
+    <!-- TalkBack state of a day row's tick when all the day's new photos and videos are ticked. -->
+    <string name="import_day_state_ticked">Will be imported</string>
+    <!-- TalkBack state of a day row's tick when some of the day's photos and videos are ticked. -->
+    <string name="import_day_state_partly">Partly ticked</string>
+    <!-- TalkBack state of a day row's tick when none of the day's photos and videos are ticked. -->
+    <string name="import_day_state_left_out">Left out</string>
+
+    <!-- ===== Counts of photos and videos ===== -->
+
+    <!-- A count of photos, used alone or in import_photos_and_videos: on a day row, on the Import button and in the "Save where?" sheet. %d is the number of photos. -->
+    <plurals name="import_photos_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <!-- A count of videos, used alone or in import_photos_and_videos: on a day row, on the Import button and in the "Save where?" sheet. %d is the number of videos. -->
+    <plurals name="import_videos_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <!-- Photos and videos together, such as "48 photos and 3 videos". %1$s is import_photos_count, %2$s is import_videos_count. -->
+    <string name="import_photos_and_videos">%1$s and %2$s</string>
+
+    <!-- ===== Import screen: the bottom of the screen ===== -->
+
+    <!-- The big button at the bottom of the Import screen. %1$s is what's ticked, such as "48 photos and 3 videos" (import_photos_count, import_videos_count, import_photos_and_videos). Button, keep short (about 28 characters with the count). -->
+    <string name="import_button">Import %1$s</string>
+    <!-- Line at the bottom of the Import screen while copying. %1$d is the number of the photo or video being copied, %2$d is how many in all. One line, keep short (about 24 characters). -->
+    <string name="import_progress">Importing %1$d of %2$d…</string>
+    <!-- Line at the bottom of the Import screen while the videos are checked to see whether the phone can play them. One line, keep short (about 26 characters). -->
+    <string name="import_checking_videos">Checking the videos…</string>
+    <!-- Line at the bottom of the Import screen when the card's photos are shown as a list of days. One line, keep short (about 26 characters). -->
+    <string name="import_hint_days">Tick a day, or open one</string>
+    <!-- Line at the bottom of the Import screen when one day's photos are shown. One line, keep short (about 26 characters). -->
+    <string name="import_hint_photos">Tick what to import</string>
+
+    <!-- ===== Import: when copying ends (a short pill at the bottom, in capitals in English) ===== -->
+
+    <!-- Pill after importing, when every one was copied. %d is how many were imported. Capitals as in English if the language uses them. Keep short (about 22 characters). -->
+    <plurals name="import_done">
+        <item quantity="one">%d IMPORTED</item>
+        <item quantity="other">%d IMPORTED</item>
+    </plurals>
+    <!-- Pill after importing, when Back stopped it part way. %d is how many were imported before it stopped. Capitals as in English if the language uses them. Keep short (about 22 characters). -->
+    <plurals name="import_done_stopped">
+        <item quantity="one">%d IMPORTED, STOPPED</item>
+        <item quantity="other">%d IMPORTED, STOPPED</item>
+    </plurals>
+    <!-- Pill after importing, when some couldn't be copied. %1$d is how many were imported, %2$d is how many couldn't be (the count this plural follows). Keep short (about 30 characters). -->
+    <plurals name="import_done_some_failed">
+        <item quantity="one">%1$d imported, %2$d couldn\'t be</item>
+        <item quantity="other">%1$d imported, %2$d couldn\'t be</item>
+    </plurals>
+
+    <!-- ===== Import: "Save where?" sheet (shown when a microSD card is in the phone) ===== -->
+
+    <!-- Title of the sheet asking where to save the imported photos. Title, keep short. -->
+    <string name="import_save_where">Save where?</string>
+    <!-- Line under "Save where?". %1$s is what's ticked, such as "48 photos and 3 videos"; %2$s is their size, such as "1.2 GB". -->
+    <string name="import_save_line">%1$s, %2$s</string>
+    <!-- Name of the phone's own storage, on a button in the "Save where?" sheet. Keep short (about 14 characters). -->
+    <string name="import_place_phone">Phone</string>
+    <!-- Name of the microSD card in the phone, on a button in the "Save where?" sheet. Keep short (about 14 characters). -->
+    <string name="import_place_sd">microSD card</string>
+    <!-- After a place's name on a button in the "Save where?" sheet, after " · ". %1$s is the free space, such as "12 GB". Keep short (about 14 characters with the size). -->
+    <string name="import_free_space">%1$s free</string>
+    <!-- After a place's name on a button in the "Save where?" sheet, after " · ", when the ticked photos won't fit there. Keep short (about 16 characters). -->
+    <string name="import_not_enough_room">not enough room</string>
+    <!-- Button closing the "Save where?" sheet without importing. Button, keep short. -->
+    <string name="import_cancel">Cancel</string>
+
+    <!-- ===== Small pictures of videos from a card reader ===== -->
+
+    <!-- Words drawn on a small grey tile in place of a picture, for a 4K video the phone can't play. Keep very short (about 10 characters). -->
+    <string name="import_tile_4k_video">4K video</string>
+    <!-- Words drawn on a small grey tile in place of a picture, for a video the phone can't play. %1$d is the video's height in pixels, such as 1080 (read as "1080p video"). Keep very short (about 12 characters). -->
+    <string name="import_tile_p_video">%1$dp video</string>
+    <!-- Words drawn on a small grey tile in place of a picture, for a video the phone can't play and whose size is unknown. Keep very short (about 10 characters). -->
+    <string name="import_tile_video">Video</string>
+
+</resources>

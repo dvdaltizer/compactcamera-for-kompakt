@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_taken">Date</string>
+    <string name="details_length">Durée</string>
+    <string name="details_size">Dimensions</string>
+    <string name="details_bitrate">Débit</string>
+    <string name="details_place">Lieu</string>
+    <string name="details_video">Vidéo</string>
+    <string name="details_sound">Son</string>
+    <string name="details_camera">Appareil</string>
+    <string name="details_lens">Objectif</string>
+    <string name="details_focal_length">Focale</string>
+    <string name="details_exposure">Exposition</string>
+    <string name="details_flash">Flash</string>
+    <string name="details_flash_fired">Déclenché</string>
+    <string name="details_flash_off">Non déclenché</string>
+    <string name="details_by">Auteur</string>
+    <string name="details_copyright">Copyright</string>
+    <string name="details_software">Logiciel</string>
+    <string name="details_file">Fichier</string>
+
+    <string name="details_sound_mono">mono</string>
+    <string name="details_sound_stereo">stéréo</string>
+    <plurals name="details_sound_channels">
+        <item quantity="one">%1$d canal</item>
+        <item quantity="many">%1$d canaux</item>
+        <item quantity="other">%1$d canaux</item>
+    </plurals>
+
+    <plurals name="details_bytes">
+        <item quantity="one">%1$d octet</item>
+        <item quantity="many">%1$d octets</item>
+        <item quantity="other">%1$d octets</item>
+    </plurals>
+
+    <string name="details_lens_equivalent">%1$s mm (équivalent %2$d mm)</string>
+
+    <string name="details_mode">Mode</string>
+    <string name="details_mode_manual">Manuel</string>
+    <string name="details_mode_program">Programme</string>
+    <string name="details_mode_aperture">Priorité ouverture</string>
+    <string name="details_mode_shutter">Priorité vitesse</string>
+    <string name="details_mode_creative">Créatif</string>
+    <string name="details_mode_action">Action</string>
+    <string name="details_mode_portrait">Portrait</string>
+    <string name="details_mode_landscape">Paysage</string>
+
+    <string name="details_compensation">Correction</string>
+
+    <string name="details_metering">Mesure</string>
+    <string name="details_metering_average">Moyenne</string>
+    <string name="details_metering_centre">Pondérée centrale</string>
+    <string name="details_metering_spot">Spot</string>
+    <string name="details_metering_multi_spot">Multi-spot</string>
+    <string name="details_metering_multi_zone">Multizone</string>
+    <string name="details_metering_partial">Partielle</string>
+
+    <string name="details_white_balance">Balance blancs</string>
+    <string name="details_white_balance_auto">Auto</string>
+    <string name="details_white_balance_by_hand">Manuelle</string>
+    <string name="details_light_daylight">Lumière du jour</string>
+    <string name="details_light_fluorescent">Fluorescent</string>
+    <string name="details_light_tungsten">Tungstène</string>
+    <string name="details_light_flash">Flash</string>
+    <string name="details_light_fine_weather">Beau temps</string>
+    <string name="details_light_cloudy">Nuageux</string>
+    <string name="details_light_shade">Ombre</string>
+
+    <string name="details_folder_screenshots">Captures d’écran</string>
+    <string name="details_folder_downloads">Téléchargements</string>
+    <string name="details_folder_phone">Téléphone</string>
+
+    <string name="finds_kind_phone">Numéro de téléphone</string>
+    <string name="finds_kind_address">Adresse</string>
+    <string name="finds_kind_link">Lien</string>
+    <string name="finds_kind_email">E-mail</string>
+
+    <string name="finds_action_call">Appeler</string>
+    <string name="finds_action_message">Envoyer un SMS</string>
+    <string name="finds_action_add_contact">Ajouter aux contacts</string>
+    <string name="finds_action_map">Voir sur la carte</string>
+    <string name="finds_action_open">Ouvrir</string>
+
+    <string name="qr_kind_website">Site web</string>
+    <string name="qr_kind_wifi">Wi-Fi</string>
+    <string name="qr_kind_phone">Numéro de téléphone</string>
+    <string name="qr_kind_message">Message</string>
+    <string name="qr_kind_place">Lieu</string>
+    <string name="qr_kind_contact">Contact</string>
+    <string name="qr_kind_text">Texte</string>
+    <string name="qr_contact_unnamed">Contact</string>
+
+    <string name="qr_action_open">Ouvrir</string>
+    <string name="qr_action_call">Appeler</string>
+    <string name="qr_action_message">Envoyer un SMS</string>
+    <string name="qr_action_map">Voir sur la carte</string>
+    <string name="qr_action_add_contact">Ajouter le contact</string>
+    <string name="qr_action_join">Se connecter</string>
+    <string name="qr_copy">Copier</string>
+    <string name="qr_copy_password">Copier le mot de passe</string>
+    <string name="qr_cancel">Annuler</string>
+    <string name="qr_wifi_password">Mot de passe : %1$s</string>
+    <string name="qr_copied">COPIÉ</string>
+    <string name="qr_cant_open">Impossible de l’ouvrir.</string>
+    <string name="qr_open_action">Ouvrir le code QR</string>
+    <string name="qr_pill_description">Code QR, %1$s : %2$s</string>
+    <string name="qr_clip_label">Code QR</string>
+
+    <string name="text_title">Texte</string>
+    <string name="text_title_in_view">Texte visible</string>
+    <string name="text_copy_all">Tout copier</string>
+    <string name="text_copied">Copié</string>
+    <string name="text_copied_note">COPIÉ</string>
+    <string name="text_reading">Lecture du texte…</string>
+    <string name="text_none">Aucun texte trouvé</string>
+    <string name="text_none_zoomed_hint">Dézoomez pour lire toute la photo.</string>
+    <string name="text_none_hint">Zoomez sur le petit texte, puis réessayez.</string>
+    <string name="text_all">Tout le texte</string>
+    <string name="text_cant_open">Impossible de l’ouvrir.</string>
+    <string name="text_copy">Copier</string>
+    <string name="text_cancel">Annuler</string>
+    <string name="text_clip_label">Texte</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Polish: informal singular (ty), buttons in the imperative, as in MuditaOS. -->
+    <string name="common_back">Wstecz</string>
+    <string name="common_done_selecting">Zakończ zaznaczanie</string>
+    <string name="common_close">Zamknij</string>
+    <string name="common_previous_page">Poprzednia strona</string>
+    <string name="common_next_page">Następna strona</string>
+    <string name="common_timer_off">Samowyzwalacz, wyłączony</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Samowyzwalacz, %d sekunda</item>
+        <item quantity="few">Samowyzwalacz, %d sekundy</item>
+        <item quantity="many">Samowyzwalacz, %d sekund</item>
+        <item quantity="other">Samowyzwalacz, %d sekundy</item>
+    </plurals>
+</resources>

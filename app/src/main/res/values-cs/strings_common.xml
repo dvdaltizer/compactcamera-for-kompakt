@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech: formal "vy", buttons as infinitives, as in Mudita's own software. -->
+<resources>
+    <string name="common_back">Zpět</string>
+    <string name="common_done_selecting">Ukončit výběr</string>
+    <string name="common_close">Zavřít</string>
+    <string name="common_previous_page">Předchozí stránka</string>
+    <string name="common_next_page">Další stránka</string>
+    <string name="common_timer_off">Časovač, vypnuto</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Časovač, %d sekunda</item>
+        <item quantity="few">Časovač, %d sekundy</item>
+        <item quantity="many">Časovač, %d sekundy</item>
+        <item quantity="other">Časovač, %d sekund</item>
+    </plurals>
+</resources>

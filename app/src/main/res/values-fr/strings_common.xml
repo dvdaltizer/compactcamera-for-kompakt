@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Français : vouvoiement (« vous »), boutons à l’infinitif, comme le logiciel de Mudita. -->
+    <string name="common_back">Retour</string>
+    <string name="common_done_selecting">Fin de la sélection</string>
+    <string name="common_close">Fermer</string>
+    <string name="common_previous_page">Page précédente</string>
+    <string name="common_next_page">Page suivante</string>
+    <string name="common_timer_off">Retardateur, désactivé</string>
+    <plurals name="common_timer_seconds">
+        <item quantity="one">Retardateur, %d seconde</item>
+        <item quantity="many">Retardateur, %d secondes</item>
+        <item quantity="other">Retardateur, %d secondes</item>
+    </plurals>
+</resources>

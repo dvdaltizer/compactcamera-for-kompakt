@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_grid">Mřížka</string>
+    <string name="settings_level">Vodováha</string>
+    <string name="settings_show_each_shot">Ukázat každý snímek</string>
+    <string name="settings_scan_qr">Skenovat QR kódy</string>
+    <string name="settings_location">Poloha</string>
+    <string name="settings_location_on_detail">Uloží se do každé fotky a videa a při sdílení putuje s nimi</string>
+    <string name="settings_location_off_detail">Ukládá, kde byla fotka nebo video pořízeno</string>
+    <string name="settings_video">Video</string>
+    <string name="settings_coffee">Kupte mi kávu</string>
+    <string name="settings_coffee_detail">Malé poděkování</string>
+    <string name="settings_about">O aplikaci</string>
+
+    <string name="settings_video_title">Video</string>
+    <string name="settings_fps">%d fps</string>
+    <string name="settings_stabilization">Stabilizace</string>
+    <string name="settings_steady_smooth">Plynulá</string>
+    <string name="settings_steady_smooth_detail">Nejstabilnější, obraz se ořízne o trochu víc</string>
+    <string name="settings_steady_standard">Standardní</string>
+    <string name="settings_steady_standard_detail">Vlastní stabilizace fotoaparátu, slabší</string>
+    <string name="settings_steady_off">Vypnutá</string>
+    <string name="settings_steady_off_detail">Bez stabilizace, nejširší záběr</string>
+    <string name="settings_pause_viewfinder">Pozastavit hledáček</string>
+    <string name="settings_pause_viewfinder_detail">Při nahrávání: méně ztracených snímků, ale obrazovka zůstane na posledním obraze</string>
+    <string name="settings_focus_exposure">Zaostření a expozice</string>
+    <string name="settings_focus_locked">Zamknout při začátku natáčení</string>
+    <string name="settings_focus_locked_detail">Nastaví se na střed a pak se drží</string>
+    <string name="settings_focus_continuous">Sledovat scénu</string>
+    <string name="settings_focus_continuous_detail">Průběžně se upravuje při natáčení</string>
+
+    <string name="about_title">O aplikaci</string>
+    <string name="about_app">Aplikace</string>
+    <string name="about_version">Verze</string>
+    <string name="about_made_by">Autor</string>
+    <string name="about_questions">Dotazy</string>
+    <string name="about_photos">Fotky</string>
+    <string name="about_photos_value">3264 × 2448 (8 MP), vlastní JPEG fotoaparátu s úplnými údaji EXIF</string>
+    <string name="about_privacy">Soukromí</string>
+    <string name="about_privacy_value">Žádný internet, žádné účty. Fotky a videa zůstávají v tomto telefonu. Poloha se zjišťuje jen při otevřeném fotoaparátu, a to jen když je zapnutá.</string>
+    <string name="about_privacy_policy">Zásady ochrany soukromí</string>
+    <string name="about_privacy_policy_header">Ochrana soukromí</string>
+    <string name="about_terms">Podmínky použití</string>
+    <string name="about_terms_header">Podmínky použití</string>
+    <string name="about_licences">Licence open source</string>
+    <string name="about_licences_header">Licence open source</string>
+    <string name="about_made_with_love">S láskou pro Mudita Kompakt vytvořilo\nSlow Pixels</string>
+    <string name="about_bible_verse">Lukáš 11,9</string>
+    <string name="about_document_in_english">Tento dokument je v angličtině.</string>
+
+    <string name="coffee_title">Kupte mi kávu</string>
+    <string name="coffee_body">CompactCamera je zdarma a zdarma zůstane. Pokud vám je užitečná a chcete poděkovat, můžete mi koupit kávu. Naskenujte kód jiným telefonem.</string>
+    <string name="coffee_qr_description">QR kód pro slowpixels.com/coffee</string>
+
+    <string name="share_photo">Sdílet fotku</string>
+    <string name="share_video">Sdílet video</string>
+    <plurals name="share_photos">
+        <item quantity="one">Sdílet %d fotku</item>
+        <item quantity="few">Sdílet %d fotky</item>
+        <item quantity="many">Sdílet %d fotky</item>
+        <item quantity="other">Sdílet %d fotek</item>
+    </plurals>
+    <plurals name="share_videos">
+        <item quantity="one">Sdílet %d video</item>
+        <item quantity="few">Sdílet %d videa</item>
+        <item quantity="many">Sdílet %d videa</item>
+        <item quantity="other">Sdílet %d videí</item>
+    </plurals>
+    <plurals name="share_items">
+        <item quantity="one">Sdílet %d položku</item>
+        <item quantity="few">Sdílet %d položky</item>
+        <item quantity="many">Sdílet %d položky</item>
+        <item quantity="other">Sdílet %d položek</item>
+    </plurals>
+    <string name="share_none_title">Žádná aplikace je nepřijme</string>
+    <string name="share_none_line">Ke sdílení fotek a videí si nainstalujte aplikaci na zprávy.</string>
+</resources>

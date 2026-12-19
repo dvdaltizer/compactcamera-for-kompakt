@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Álbuns</string>
+    <string name="albums_all_photos">Todas as fotografias</string>
+    <string name="albums_imported">Importados</string>
+    <string name="albums_empty">Vazio</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d fotografia</item>
+        <item quantity="many">%d fotografias</item>
+        <item quantity="other">%d fotografias</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d vídeo</item>
+        <item quantity="many">%d vídeos</item>
+        <item quantity="other">%d vídeos</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s e %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d elemento</item>
+        <item quantity="many">%d elementos</item>
+        <item quantity="other">%d elementos</item>
+    </plurals>
+    <string name="albums_open">Abrir %1$s</string>
+    <string name="albums_new">Novo álbum</string>
+    <string name="albums_create">Criar</string>
+    <string name="albums_name_label">Nome</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">Pôr %d em…</item>
+        <item quantity="many">Pôr %d em…</item>
+        <item quantity="other">Pôr %d em…</item>
+    </plurals>
+    <string name="albums_new_detail">Cria um com o que escolheste</string>
+    <string name="albums_take_out_of">Retirar de %1$s</string>
+    <string name="albums_take_out_of_this">Retirar deste álbum</string>
+    <string name="albums_take_out_detail">Continuam na Galeria</string>
+
+    <string name="locked_name">Bloqueado</string>
+    <string name="locked_row_empty">PIN ou impressão digital</string>
+    <string name="locked_pin_or_fingerprint">PIN ou impressão digital</string>
+    <string name="locked_picker_detail">Oculto, com PIN ou impressão digital</string>
+
+    <string name="locked_warning_title">Antes de bloquear fotografias</string>
+    <string name="locked_warning_line">As fotografias bloqueadas ficam guardadas só dentro desta app. Se a desinstalares ou limpares o armazenamento dela, são eliminadas para sempre. Por isso, retira-as antes.</string>
+    <string name="locked_choose_pin_button">Escolher um PIN</string>
+    <string name="locked_cancel">Cancelar</string>
+
+    <string name="locked_choose_pin">Escolhe um PIN</string>
+    <string name="locked_enter_again">Introduz de novo</string>
+    <string name="locked_enter_pin">Introduz o PIN</string>
+    <string name="locked_wrong_pin">PIN errado</string>
+    <string name="locked_no_match">Não coincidem. Escolhe de novo.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Demasiadas tentativas. Tenta de novo daqui a %d segundo.</item>
+        <item quantity="many">Demasiadas tentativas. Tenta de novo daqui a %d segundos.</item>
+        <item quantity="other">Demasiadas tentativas. Tenta de novo daqui a %d segundos.</item>
+    </plurals>
+    <string name="locked_wait_until">Demasiadas tentativas. Tenta de novo às %1$s.</string>
+    <string name="locked_pin_rule_phone_lock">4 a 8 dígitos. Se o esqueceres, o bloqueio do telemóvel deixa-te escolher um novo.</string>
+    <string name="locked_pin_rule_no_phone_lock">4 a 8 dígitos. Sem ele, o álbum Bloqueado não pode ser aberto.</string>
+    <string name="locked_same_again">O mesmo PIN outra vez</string>
+    <string name="locked_or_fingerprint">Ou toca no sensor de impressões digitais</string>
+    <string name="locked_next">Seguinte</string>
+    <string name="locked_use_fingerprint">Usar impressão digital</string>
+    <string name="locked_delete_digit">Apagar dígito</string>
+    <string name="locked_forgot">Esqueceste o PIN?</string>
+    <string name="locked_forgot_no_phone_lock">Sem o PIN, o álbum Bloqueado não pode ser aberto.</string>
+
+    <string name="locked_fingerprint_title">Álbum Bloqueado</string>
+    <string name="locked_fingerprint_subtitle">Toca no sensor de impressões digitais</string>
+    <string name="locked_use_pin">Usar PIN</string>
+    <string name="locked_new_pin_title">Definir um novo PIN para o Bloqueado</string>
+    <string name="locked_new_pin_subtitle">Desbloqueia com o bloqueio do telemóvel</string>
+</resources>

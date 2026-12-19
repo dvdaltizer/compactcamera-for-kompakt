@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Albums ===== -->
+
+    <!-- Albums screen: header title, about 20 letters at most. -->
+    <string name="albums_title">Albums</string>
+    <!-- Albums: the first album row, every photo the camera took. Bold row name, one line, about 25 letters at most. -->
+    <string name="albums_all_photos">All photos</string>
+    <!-- Albums: the album that photos imported from a memory card or a camera go into. Bold row name and the album's header title, about 20 letters at most. -->
+    <string name="albums_imported">Imported</string>
+    <!-- Albums: line under an album's name when it holds nothing. One line. -->
+    <string name="albums_empty">Empty</string>
+    <!-- Albums: line under an album's name when it holds only photos. %d is how many. One line. -->
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <!-- Albums: line under an album's name when it holds only videos. %d is how many. One line. -->
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <!-- Albums: line under an album's name when it holds photos and videos. %1$s is albums_count_photos ("12 photos"), %2$s is albums_count_videos ("3 videos"). One line. -->
+    <string name="albums_count_photos_and_videos">%1$s and %2$s</string>
+    <!-- Albums: how many photos and videos an album holds, in the list of albums to put photos in, and before " · PIN or fingerprint" in the Locked row. %d is how many. One line. -->
+    <plurals name="albums_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <!-- Albums: screen reader action for tapping an album row (spoken, never shown). %1$s is the album's name. -->
+    <string name="albums_open">Open %1$s</string>
+    <!-- Albums: screen reader name of the + key in the header (spoken); also the header title of the screen that names a new album (about 20 letters at most), and the first row of the list of albums to put photos in. -->
+    <string name="albums_new">New album</string>
+    <!-- Naming a new album: full-width button that makes the album. About 20 letters at most. -->
+    <string name="albums_create">Create</string>
+    <!-- Naming or renaming an album: small bold label over the box the name is typed into. -->
+    <string name="albums_name_label">Name</string>
+    <!-- Putting photos in an album: header title. %d is how many photos and videos are being put in. About 20 letters at most. -->
+    <plurals name="albums_put_in">
+        <item quantity="one">Put %d in…</item>
+        <item quantity="other">Put %d in…</item>
+    </plurals>
+    <!-- Putting photos in an album: line under "New album". One line. -->
+    <string name="albums_new_detail">Make one and put them in it</string>
+    <!-- Putting photos in an album, inside an album: row that takes the chosen photos out of it. %1$s is the album's name, as its owner typed it. Bold, one line. -->
+    <string name="albums_take_out_of">Take out of %1$s</string>
+    <!-- Putting photos in an album, inside an album whose name can't be found: row that takes the chosen photos out of it. Bold, one line. -->
+    <string name="albums_take_out_of_this">Take out of this album</string>
+    <!-- Putting photos in an album: line under "Take out of …": the photos aren't deleted. One line. -->
+    <string name="albums_take_out_detail">They stay in the Gallery</string>
+
+    <!-- ===== Locked album ===== -->
+
+    <!-- The Locked album's name (a hidden album that opens with its own PIN or a fingerprint): bold row name in Albums and in the list of albums to put photos in. One line, about 20 letters at most. -->
+    <string name="locked_name">Locked</string>
+    <!-- Albums: line under "Locked" while it holds nothing. One line. -->
+    <string name="locked_row_empty">Opens with PIN or fingerprint</string>
+    <!-- Albums: after the count in the line under "Locked" ("3 items · PIN or fingerprint"). Short. -->
+    <string name="locked_pin_or_fingerprint">PIN or fingerprint</string>
+    <!-- Putting photos in an album: line under "Locked". One line. -->
+    <string name="locked_picker_detail">Hidden, opens with PIN or fingerprint</string>
+
+    <!-- Before the very first PIN is chosen: bold headline. -->
+    <string name="locked_warning_title">Before you lock photos</string>
+    <!-- Before the very first PIN is chosen: the line under the headline. -->
+    <string name="locked_warning_line">Locked photos are kept only inside this app. Uninstalling it or clearing its storage deletes them for good, so move them out first.</string>
+    <!-- Before the very first PIN is chosen: full-width button that goes on to choosing a PIN. About 25 letters at most. -->
+    <string name="locked_choose_pin_button">Choose a PIN</string>
+    <!-- Before the very first PIN is chosen: full-width button that goes back without locking anything. About 25 letters at most. -->
+    <string name="locked_cancel">Cancel</string>
+
+    <!-- PIN pad: big bold heading while a new PIN is being typed the first time. About 20 letters at most. -->
+    <string name="locked_choose_pin">Choose a PIN</string>
+    <!-- PIN pad: big bold heading while the new PIN is typed a second time, to be sure. About 20 letters at most. -->
+    <string name="locked_enter_again">Enter it again</string>
+    <!-- PIN pad: big bold heading when the PIN opens the Locked album. About 20 letters at most. -->
+    <string name="locked_enter_pin">Enter the PIN</string>
+    <!-- PIN pad: line under the heading after a wrong PIN. -->
+    <string name="locked_wrong_pin">Wrong PIN</string>
+    <!-- PIN pad: line under the heading when the second new PIN wasn't the same as the first. -->
+    <string name="locked_no_match">They didn\'t match. Choose again.</string>
+    <!-- PIN pad: line under the heading after too many wrong PINs, for a short wait. Said once, not counted down. %d is the seconds to wait (up to 60). -->
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Too many tries. Try again in %d second.</item>
+        <item quantity="other">Too many tries. Try again in %d seconds.</item>
+    </plurals>
+    <!-- PIN pad: line under the heading after too many wrong PINs, for a long wait. %1$s is the time of day in the phone's format ("4:35 PM", "16:35"). -->
+    <string name="locked_wait_until">Too many tries. Try again at %1$s.</string>
+    <!-- PIN pad: line under "Choose a PIN" when the phone has a screen lock of its own. -->
+    <string name="locked_pin_rule_phone_lock">4 to 8 digits. If you forget it, the phone\'s own lock lets you choose a new one.</string>
+    <!-- PIN pad: line under "Choose a PIN" when the phone has no screen lock of its own. -->
+    <string name="locked_pin_rule_no_phone_lock">4 to 8 digits. Without it, Locked can\'t be opened.</string>
+    <!-- PIN pad: line under "Enter it again". -->
+    <string name="locked_same_again">The same PIN again</string>
+    <!-- PIN pad: line under "Enter the PIN" when a fingerprint is set up on the phone. -->
+    <string name="locked_or_fingerprint">Or touch the fingerprint sensor</string>
+    <!-- PIN pad: the key bottom left that accepts the first PIN and asks for it again. Inside a small key: about 6 letters at most. -->
+    <string name="locked_next">Next</string>
+    <!-- PIN pad: screen reader name of the fingerprint key bottom left (spoken, never shown). -->
+    <string name="locked_use_fingerprint">Use fingerprint</string>
+    <!-- PIN pad: screen reader name of the ⌫ key bottom right (spoken, never shown). -->
+    <string name="locked_delete_digit">Delete digit</string>
+    <!-- PIN pad: bold link under the keys, for a forgotten PIN. About 25 letters at most. -->
+    <string name="locked_forgot">Forgot the PIN?</string>
+    <!-- PIN pad: shown under the heading after "Forgot the PIN?" when the phone has no screen lock of its own to set a new one with. -->
+    <string name="locked_forgot_no_phone_lock">Without its PIN, Locked can\'t be opened.</string>
+
+    <!-- The phone's fingerprint sheet, opening the Locked album: its title. -->
+    <string name="locked_fingerprint_title">Locked album</string>
+    <!-- The phone's fingerprint sheet, opening the Locked album: the line under its title. -->
+    <string name="locked_fingerprint_subtitle">Touch the fingerprint sensor</string>
+    <!-- The phone's fingerprint sheet, opening the Locked album: button that goes back to typing the album's PIN. Short, about 15 letters. -->
+    <string name="locked_use_pin">Use PIN</string>
+    <!-- The phone's own lock sheet, after "Forgot the PIN?": its title. -->
+    <string name="locked_new_pin_title">Set a new PIN for Locked</string>
+    <!-- The phone's own lock sheet, after "Forgot the PIN?": the line under its title. -->
+    <string name="locked_new_pin_subtitle">Unlock with the phone\'s own lock</string>
+</resources>

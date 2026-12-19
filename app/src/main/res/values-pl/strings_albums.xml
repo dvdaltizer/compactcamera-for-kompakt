@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="albums_title">Albumy</string>
+    <string name="albums_all_photos">Wszystkie zdjęcia</string>
+    <string name="albums_imported">Zaimportowane</string>
+    <string name="albums_empty">Pusty</string>
+    <plurals name="albums_count_photos">
+        <item quantity="one">%d zdjęcie</item>
+        <item quantity="few">%d zdjęcia</item>
+        <item quantity="many">%d zdjęć</item>
+        <item quantity="other">%d zdjęcia</item>
+    </plurals>
+    <plurals name="albums_count_videos">
+        <item quantity="one">%d film</item>
+        <item quantity="few">%d filmy</item>
+        <item quantity="many">%d filmów</item>
+        <item quantity="other">%d filmu</item>
+    </plurals>
+    <string name="albums_count_photos_and_videos">%1$s i %2$s</string>
+    <plurals name="albums_items">
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elementy</item>
+        <item quantity="many">%d elementów</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <string name="albums_open">Otwórz %1$s</string>
+    <string name="albums_new">Nowy album</string>
+    <string name="albums_create">Utwórz</string>
+    <string name="albums_name_label">Nazwa</string>
+    <plurals name="albums_put_in">
+        <item quantity="one">Dodaj %d do…</item>
+        <item quantity="few">Dodaj %d do…</item>
+        <item quantity="many">Dodaj %d do…</item>
+        <item quantity="other">Dodaj %d do…</item>
+    </plurals>
+    <string name="albums_new_detail">Utwórz nowy i dodaj je do niego</string>
+    <string name="albums_take_out_of">Wyjmij z albumu %1$s</string>
+    <string name="albums_take_out_of_this">Wyjmij z tego albumu</string>
+    <string name="albums_take_out_detail">Zostaną w Galerii</string>
+
+    <string name="locked_name">Zablokowane</string>
+    <string name="locked_row_empty">Na PIN lub odcisk palca</string>
+    <string name="locked_pin_or_fingerprint">PIN lub odcisk palca</string>
+    <string name="locked_picker_detail">Ukryte, na PIN lub odcisk palca</string>
+
+    <string name="locked_warning_title">Zanim zablokujesz zdjęcia</string>
+    <string name="locked_warning_line">Zablokowane zdjęcia są przechowywane tylko w tej aplikacji. Jej odinstalowanie lub wyczyszczenie jej pamięci usunie je na zawsze, więc najpierw je przenieś.</string>
+    <string name="locked_choose_pin_button">Ustaw PIN</string>
+    <string name="locked_cancel">Anuluj</string>
+
+    <string name="locked_choose_pin">Ustaw PIN</string>
+    <string name="locked_enter_again">Wpisz go ponownie</string>
+    <string name="locked_enter_pin">Wpisz PIN</string>
+    <string name="locked_wrong_pin">Nieprawidłowy PIN</string>
+    <string name="locked_no_match">PIN-y się różnią. Ustaw go jeszcze raz.</string>
+    <plurals name="locked_wait_seconds">
+        <item quantity="one">Zbyt wiele prób. Spróbuj ponownie za %d sekundę.</item>
+        <item quantity="few">Zbyt wiele prób. Spróbuj ponownie za %d sekundy.</item>
+        <item quantity="many">Zbyt wiele prób. Spróbuj ponownie za %d sekund.</item>
+        <item quantity="other">Zbyt wiele prób. Spróbuj ponownie za %d sekundy.</item>
+    </plurals>
+    <string name="locked_wait_until">Zbyt wiele prób. Spróbuj ponownie o %1$s.</string>
+    <string name="locked_pin_rule_phone_lock">Od 4 do 8 cyfr. Jeśli go zapomnisz, ustawisz nowy dzięki blokadzie ekranu telefonu.</string>
+    <string name="locked_pin_rule_no_phone_lock">Od 4 do 8 cyfr. Bez niego nie otworzysz albumu Zablokowane.</string>
+    <string name="locked_same_again">Ten sam PIN jeszcze raz</string>
+    <string name="locked_or_fingerprint">Lub dotknij czytnika linii papilarnych</string>
+    <string name="locked_next">Dalej</string>
+    <string name="locked_use_fingerprint">Użyj odcisku palca</string>
+    <string name="locked_delete_digit">Usuń cyfrę</string>
+    <string name="locked_forgot">Nie pamiętasz PIN-u?</string>
+    <string name="locked_forgot_no_phone_lock">Bez PIN-u nie da się otworzyć albumu Zablokowane.</string>
+
+    <string name="locked_fingerprint_title">Album Zablokowane</string>
+    <string name="locked_fingerprint_subtitle">Dotknij czytnika linii papilarnych</string>
+    <string name="locked_use_pin">Użyj PIN-u</string>
+    <string name="locked_new_pin_title">Nowy PIN albumu Zablokowane</string>
+    <string name="locked_new_pin_subtitle">Odblokuj blokadą ekranu telefonu</string>
+</resources>

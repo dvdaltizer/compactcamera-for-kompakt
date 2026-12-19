@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_settings">Definições</string>
+
+    <string name="camera_off_title">Câmara desligada</string>
+    <string name="camera_off_line">A CompactCamera precisa da câmara para tirar fotografias e gravar vídeos.</string>
+    <string name="camera_allow">Permitir a câmara</string>
+
+    <string name="camera_smooth_unavailable">SUAVE INDISPONÍVEL</string>
+    <string name="camera_could_not_start">Não foi possível iniciar a câmara.</string>
+    <string name="camera_photo_saved">FOTO GUARDADA</string>
+    <string name="camera_photo_not_saved">Não foi possível guardar a fotografia.</string>
+    <string name="camera_photo_not_taken">Não foi possível tirar a fotografia.</string>
+    <string name="camera_getting_ready">A PREPARAR</string>
+    <string name="camera_video_not_saved">Não foi possível guardar o vídeo.</string>
+    <string name="camera_video_saved">VÍDEO GUARDADO</string>
+    <string name="camera_focusing">A FOCAR</string>
+    <string name="camera_not_ready">A câmara não está pronta. Tenta de novo.</string>
+    <string name="camera_not_handed_over">Não foi possível passar isto à outra app.</string>
+
+    <string name="camera_video_just_taken">Vídeo acabado de gravar</string>
+    <string name="camera_photo_just_taken">Fotografia acabada de tirar</string>
+    <string name="camera_recording_described">A gravar, %1$s</string>
+
+    <string name="camera_pill_photo">FOTO</string>
+    <string name="camera_pill_video">VÍDEO</string>
+    <string name="camera_mode_photo">Fotografia</string>
+    <string name="camera_mode_video">Vídeo</string>
+
+    <string name="camera_unlock">Desbloquear</string>
+    <string name="camera_locked_described">Focagem e exposição bloqueadas. Toca para voltar ao automático.</string>
+    <string name="camera_locked">BLOQUEADO</string>
+    <string name="camera_viewfinder_paused">VISOR EM PAUSA</string>
+
+    <string name="camera_cancel">Cancelar</string>
+    <string name="camera_gallery">Galeria</string>
+    <string name="camera_done">Concluído</string>
+    <string name="camera_use_video">Usar vídeo</string>
+    <string name="camera_use_photo">Usar fotografia</string>
+    <string name="camera_stop_timer">Parar o temporizador</string>
+    <string name="camera_take_photo">Tirar fotografia</string>
+    <string name="camera_stop_recording">Parar a gravação</string>
+    <string name="camera_record_video">Gravar vídeo</string>
+
+    <string name="camera_record_again">Gravar de novo</string>
+    <string name="camera_take_again">Tirar de novo</string>
+    <string name="camera_delete_video">Eliminar vídeo</string>
+    <string name="camera_delete_photo">Eliminar fotografia</string>
+
+    <string name="camera_light_on">Luz, ligada</string>
+    <string name="camera_light_off">Luz, desligada</string>
+    <string name="camera_flash_off">Flash, desligado</string>
+    <string name="camera_flash_auto">Flash, automático</string>
+    <string name="camera_flash_on">Flash, ligado</string>
+
+    <string name="camera_ask_record_again">Gravar este vídeo de novo?</string>
+    <string name="camera_ask_take_again">Tirar esta fotografia de novo?</string>
+    <string name="camera_ask_delete_video">Eliminar este vídeo?</string>
+    <string name="camera_ask_delete_photo">Eliminar esta fotografia?</string>
+    <string name="camera_delete">Eliminar</string>
+    <string name="camera_sheet_cancel">Cancelar</string>
+
+    <string name="camera_level">Nivelado</string>
+
+    <plurals name="camera_take_photo_in">
+        <item quantity="one">Tirar fotografia daqui a %1$d segundo</item>
+        <item quantity="many">Tirar fotografia daqui a %1$d segundos</item>
+        <item quantity="other">Tirar fotografia daqui a %1$d segundos</item>
+    </plurals>
+    <plurals name="camera_record_video_in">
+        <item quantity="one">Gravar vídeo daqui a %1$d segundo</item>
+        <item quantity="many">Gravar vídeo daqui a %1$d segundos</item>
+        <item quantity="other">Gravar vídeo daqui a %1$d segundos</item>
+    </plurals>
+    <plurals name="camera_off_level">
+        <item quantity="one">Inclinado %1$d grau</item>
+        <item quantity="many">Inclinado %1$d graus</item>
+        <item quantity="other">Inclinado %1$d graus</item>
+    </plurals>
+</resources>

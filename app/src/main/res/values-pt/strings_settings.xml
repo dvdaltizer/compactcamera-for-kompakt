@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Definições</string>
+    <string name="settings_grid">Grelha</string>
+    <string name="settings_level">Nível</string>
+    <string name="settings_show_each_shot">Mostrar cada captura</string>
+    <string name="settings_scan_qr">Ler códigos QR</string>
+    <string name="settings_location">Localização</string>
+    <string name="settings_location_on_detail">Guardada em cada fotografia e vídeo, e vai com eles quando os partilhas</string>
+    <string name="settings_location_off_detail">Guarda onde cada fotografia e vídeo foi feito</string>
+    <string name="settings_video">Vídeo</string>
+    <string name="settings_coffee">Paga-me um café</string>
+    <string name="settings_coffee_detail">Uma forma de dizer obrigado</string>
+    <string name="settings_about">Acerca de</string>
+
+    <string name="settings_video_title">Vídeo</string>
+    <string name="settings_fps">%d fps</string>
+    <string name="settings_stabilization">Estabilização</string>
+    <string name="settings_steady_smooth">Suave</string>
+    <string name="settings_steady_smooth_detail">A mais estável. Corta um pouco mais a imagem</string>
+    <string name="settings_steady_standard">Padrão</string>
+    <string name="settings_steady_standard_detail">A da própria câmara, mais leve</string>
+    <string name="settings_steady_off">Desligada</string>
+    <string name="settings_steady_off_detail">Sem estabilização. A imagem mais larga</string>
+    <string name="settings_pause_viewfinder">Pausar o visor</string>
+    <string name="settings_pause_viewfinder_detail">Durante a gravação: perdem-se menos fotogramas, mas o ecrã fica com a última imagem</string>
+    <string name="settings_focus_exposure">Focagem e exposição</string>
+    <string name="settings_focus_locked">Bloquear ao começar a gravar</string>
+    <string name="settings_focus_locked_detail">Acertadas para o centro e depois mantidas</string>
+    <string name="settings_focus_continuous">Seguir a cena</string>
+    <string name="settings_focus_continuous_detail">Vão-se ajustando enquanto filmas</string>
+
+    <string name="about_title">Acerca de</string>
+    <string name="about_app">App</string>
+    <string name="about_version">Versão</string>
+    <string name="about_made_by">Feito por</string>
+    <string name="about_questions">Perguntas</string>
+    <string name="about_photos">Fotografias</string>
+    <string name="about_photos_value">3264 × 2448 (8 MP), o JPEG da própria câmara, com EXIF completo</string>
+    <string name="about_privacy">Privacidade</string>
+    <string name="about_privacy_value">Sem internet, sem contas. As fotografias e os vídeos ficam neste telemóvel. A localização só é lida com a câmara aberta, e só se estiver ativada.</string>
+    <string name="about_privacy_policy">Política de privacidade</string>
+    <string name="about_privacy_policy_header">Política de privacidade</string>
+    <string name="about_terms">Termos de utilização</string>
+    <string name="about_terms_header">Termos de utilização</string>
+    <string name="about_licences">Licenças de código aberto</string>
+    <string name="about_licences_header">Licenças de código aberto</string>
+    <string name="about_made_with_love">Feito com amor para o Mudita Kompakt\npor Slow Pixels</string>
+    <string name="about_bible_verse">Lucas 11:9</string>
+    <string name="about_document_in_english">Este documento está em inglês.</string>
+
+    <string name="coffee_title">Paga-me um café</string>
+    <string name="coffee_body">A CompactCamera é gratuita e vai continuar a ser. Se te é útil e queres agradecer, podes pagar-me um café. Lê o código com outro telemóvel.</string>
+    <string name="coffee_qr_description">Código QR para slowpixels.com/coffee</string>
+
+    <string name="share_photo">Partilhar fotografia</string>
+    <string name="share_video">Partilhar vídeo</string>
+    <plurals name="share_photos">
+        <item quantity="one">Partilhar %d fotografia</item>
+        <item quantity="many">Partilhar %d fotografias</item>
+        <item quantity="other">Partilhar %d fotografias</item>
+    </plurals>
+    <plurals name="share_videos">
+        <item quantity="one">Partilhar %d vídeo</item>
+        <item quantity="many">Partilhar %d vídeos</item>
+        <item quantity="other">Partilhar %d vídeos</item>
+    </plurals>
+    <plurals name="share_items">
+        <item quantity="one">Partilhar %d elemento</item>
+        <item quantity="many">Partilhar %d elementos</item>
+        <item quantity="other">Partilhar %d elementos</item>
+    </plurals>
+    <string name="share_none_title">Nenhuma app aceita isto</string>
+    <string name="share_none_line">Instala uma app de mensagens para partilhar fotografias e vídeos.</string>
+</resources>
