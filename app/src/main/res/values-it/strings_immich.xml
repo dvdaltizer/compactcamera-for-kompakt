@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Immich (sending to the user's own server; the name is never translated) ===== -->
+
+    <string name="immich_off">Invia ogni scatto al tuo server</string>
+    <string name="immich_all_sent">Tutto inviato</string>
+    <string name="immich_unreachable">Immich non è raggiungibile</string>
+    <string name="immich_key_refused">Immich non accetta questa chiave API</string>
+    <string name="immich_key_permission">La chiave richiede asset.upload, asset.update e asset.delete</string>
+    <string name="immich_refused">Immich ha rifiutato una foto o un video</string>
+    <string name="immich_trying">Verifica in corso…</string>
+    <string name="immich_server">Server</string>
+    <string name="immich_server_detail">Ad esempio photos.example.com</string>
+    <string name="immich_server_label">Indirizzo (inizia con http:// se non ha https)</string>
+    <string name="immich_key">Chiave API</string>
+    <string name="immich_key_detail">Si crea in Immich, nelle impostazioni dell’account</string>
+    <string name="immich_key_label">Permessi: asset.upload, asset.update, asset.delete</string>
+    <string name="immich_state">Stato</string>
+    <string name="immich_photos_mobile">Foto con dati mobili</string>
+    <string name="immich_videos_mobile">Video con dati mobili</string>
+    <string name="immich_mobile_on">Invio immediato</string>
+    <string name="immich_mobile_off">Attende il Wi-Fi</string>
+    <string name="immich_delete_after">Elimina dopo l’invio</string>
+    <string name="immich_delete_after_detail">Solo da questo telefono, all’apertura dell’app, se Immich li ha ancora</string>
+    <string name="immich_days">Elimina dopo</string>
+    <string name="immich_days_label">Giorni dall’invio</string>
+    <string name="immich_deleting">Quando elimino qualcosa</string>
+    <string name="immich_deleting_ask">Chiedi ogni volta</string>
+    <string name="immich_deleting_phone">Solo dal telefono</string>
+    <string name="immich_deleting_both">Dal telefono e da Immich</string>
+    <string name="immich_delete_phone">Elimina dal telefono</string>
+    <string name="immich_delete_both">Elimina qui e su Immich</string>
+    <string name="immich_stays_locked">Ciò che è nella cartella protetta di Immich resta lì. Eliminalo in Immich.</string>
+    <string name="immich_pill_still_locked">ANCORA PROTETTO SU IMMICH</string>
+    <plurals name="immich_waiting">
+        <item quantity="one">%d in attesa</item>
+        <item quantity="many">%d in attesa</item>
+        <item quantity="other">%d in attesa</item>
+    </plurals>
+    <plurals name="immich_days_count">
+        <item quantity="one">%d giorno</item>
+        <item quantity="many">%d giorni</item>
+        <item quantity="other">%d giorni</item>
+    </plurals>
+</resources>

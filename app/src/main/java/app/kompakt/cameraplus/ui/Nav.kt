@@ -2,7 +2,7 @@ package app.kompakt.cameraplus.ui
 
 import androidx.compose.runtime.mutableStateListOf
 
-enum class Screen { Camera, Gallery, Settings, Video, About, Import, Albums, Album, Privacy, Terms, Licences, Coffee }
+enum class Screen { Camera, Gallery, Settings, Video, Immich, About, Import, Albums, Album, Privacy, Terms, Licences, Coffee }
 
 /** A plain back stack: ← and the phone's back key go back one step. */
 class Nav(start: Screen = Screen.Camera) {

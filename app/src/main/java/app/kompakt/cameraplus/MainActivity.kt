@@ -43,10 +43,18 @@ class MainActivity : ComponentActivity() {
         if (intent?.action == android.hardware.usb.UsbManager.ACTION_USB_DEVICE_ATTACHED) openImport.value = true
     }
 
+    // Photos and videos for the user's Immich server, if there's one: what's left to send, and old copies to delete.
+    override fun onStart() {
+        super.onStart()
+        Immich.opened()
+    }
+
     // The Locked album closes when Kamera+ goes to the background.
     override fun onStop() {
         super.onStop()
         Locked.open.value = false
+        // Left while a shot was still shown: it's kept, so it's sent.
+        Immich.release(null)
         // Location is read only while the camera is on screen (the camera also stops it itself).
         Where.stop(this)
     }
@@ -81,6 +89,7 @@ fun App(nav: Nav) {
             Screen.Gallery -> GalleryScreen(nav)
             Screen.Settings -> SettingsScreen(nav)
             Screen.Video -> VideoScreen(nav)
+            Screen.Immich -> app.kompakt.cameraplus.ui.ImmichScreen(nav)
             Screen.About -> AboutScreen(nav)
             Screen.Coffee -> app.kompakt.cameraplus.ui.CoffeeScreen(nav)
             Screen.Import -> app.kompakt.cameraplus.ui.ImportScreen(nav)

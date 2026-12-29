@@ -93,6 +93,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import app.kompakt.cameraplus.Immich
 import app.kompakt.cameraplus.KameraPlusApp
 import app.kompakt.cameraplus.CaptureActivity
 import app.kompakt.cameraplus.Facts
@@ -684,6 +685,7 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
                             if (request != null) review = Review(file, taken, video = false, uri = null)
                             else {
                                 val uri = Shots.keepPhoto(file, taken)
+                                Immich.add(uri, video = false, taken = taken, held = reviewOn)
                                 if (reviewOn) review = Review(null, taken, video = false, uri = uri)
                                 status = sayPhotoSaved
                             }
@@ -787,6 +789,7 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
                         !ok -> status = sayVideoNotSaved
                         request != null -> review = Review(null, taken, video = true, uri = saved)
                         else -> {
+                            saved?.let { Immich.add(it, video = true, taken = taken, held = reviewOn) }
                             if (reviewOn) review = Review(null, taken, video = true, uri = saved)
                             status = sayVideoSaved
                         }
@@ -895,6 +898,7 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
     // The bin: throw away what was just taken (it's this app's own, so no need to ask Android).
     fun retake(r: Review) {
         r.file?.delete()
+        r.uri?.let { Immich.forget(listOf(it)) }
         if (request?.output == null) r.uri?.let { u -> KameraPlusApp.scope.launch { runCatching { context.contentResolver.delete(u, null, null) } } }
         review = null
         status = null
@@ -905,6 +909,9 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
     BackHandler(qrOpen) { qrOpen = false; qr = null }
 
     val shown = review
+    // However the review closes (✓, the Gallery, leaving the camera), the shot may now go to Immich; the bin has already
+    // taken it off the list.
+    androidx.compose.runtime.DisposableEffect(shown) { onDispose { shown?.uri?.let { Immich.release(it) } } }
     // Video fills the whole screen, with the keys over the picture; Photo keeps Mudita's white bar under it.
     val full = mode == Mode.Video
     // Held sideways, the keys' glyphs and the pills turn to read upright (see LocalTurn).

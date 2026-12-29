@@ -81,7 +81,7 @@
     <!-- About: small bold label over the privacy summary. -->
     <string name="about_privacy">Privacy</string>
     <!-- About: the value under "Privacy". -->
-    <string name="about_privacy_value">No internet, no accounts. Photos and videos stay on this phone. Location is read only while the camera is open, if it\'s on.</string>
+    <string name="about_privacy_value">No accounts, no tracking. Photos and videos stay on this phone, unless you have them sent to your own Immich server. Location is read only while the camera is open, if it\'s on.</string>
     <!-- About: row that opens the privacy policy. Row title, one line, about 25 letters at most. -->
     <string name="about_privacy_policy">Privacy policy</string>
     <!-- Privacy policy screen: header title, about 20 letters at most. -->

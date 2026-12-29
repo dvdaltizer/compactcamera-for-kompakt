@@ -38,7 +38,7 @@
     <string name="about_photos">Fotografias</string>
     <string name="about_photos_value">3264 × 2448 (8 MP), o JPEG da própria câmara, com EXIF completo</string>
     <string name="about_privacy">Privacidade</string>
-    <string name="about_privacy_value">Sem internet, sem contas. As fotografias e os vídeos ficam neste telemóvel. A localização só é lida com a câmara aberta, e só se estiver ativada.</string>
+    <string name="about_privacy_value">Sem contas, sem rastreio. As fotografias e os vídeos ficam neste telemóvel, a não ser que os envie para o seu servidor Immich. A localização só é lida com a câmara aberta, e só se estiver ativada.</string>
     <string name="about_privacy_policy">Política de privacidade</string>
     <string name="about_privacy_policy_header">Política de privacidade</string>
     <string name="about_terms">Termos de utilização</string>

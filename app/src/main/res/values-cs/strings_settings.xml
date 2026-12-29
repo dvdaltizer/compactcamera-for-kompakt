@@ -38,7 +38,7 @@
     <string name="about_photos">Fotky</string>
     <string name="about_photos_value">3264 × 2448 (8 MP), vlastní JPEG fotoaparátu s úplnými údaji EXIF</string>
     <string name="about_privacy">Soukromí</string>
-    <string name="about_privacy_value">Žádný internet, žádné účty. Fotky a videa zůstávají v tomto telefonu. Poloha se zjišťuje jen při otevřeném fotoaparátu, a to jen když je zapnutá.</string>
+    <string name="about_privacy_value">Žádné účty, žádné sledování. Fotky a videa zůstávají v tomto telefonu, pokud je neposíláte na vlastní server Immich. Poloha se zjišťuje jen při otevřeném fotoaparátu, a to jen když je zapnutá.</string>
     <string name="about_privacy_policy">Zásady ochrany soukromí</string>
     <string name="about_privacy_policy_header">Ochrana soukromí</string>
     <string name="about_terms">Podmínky použití</string>

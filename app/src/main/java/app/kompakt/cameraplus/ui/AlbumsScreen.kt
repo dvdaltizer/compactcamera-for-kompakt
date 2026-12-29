@@ -207,21 +207,26 @@ internal fun AlbumPicker(count: Int, current: String?, onCancel: () -> Unit, onP
     }
 }
 
-/** A name to type, for a new album or a renamed one: the keyboard opens, and Done (or the button) keeps it. */
+/**
+ * A name to type, for a new album or a renamed one: the keyboard opens, and Done (or the button) keeps it. Settings use it
+ * for other things too, with their own [label], [limit] and [keyboard], and [blank] where nothing is an answer.
+ */
 @Composable
-internal fun NameEntry(title: String, initial: String, action: String, onCancel: () -> Unit, onDone: (String) -> Unit) {
+internal fun NameEntry(title: String, initial: String, action: String, onCancel: () -> Unit, label: String = stringResource(R.string.albums_name_label),
+                       limit: Int = 40, keyboard: KeyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
+                       blank: Boolean = false, onDone: (String) -> Unit) {
     var text by remember { mutableStateOf(initial) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
     BackHandler { onCancel() }
-    fun done() { if (text.isNotBlank()) onDone(text.trim()) }
+    fun done() { if (blank || text.isNotBlank()) onDone(text.trim()) }
     Column(Modifier.fillMaxSize().background(Color.White)) {
         Header(title, onBack = onCancel)
         Column(Modifier.fillMaxWidth().padding(start = Space.Margin, end = Space.Margin, top = 24.dp)) {
-            TextMMD(stringResource(R.string.albums_name_label), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold)
-            BasicTextField(text, { text = it.take(40) }, singleLine = true,
+            TextMMD(label, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold)
+            BasicTextField(text, { text = it.take(limit) }, singleLine = true,
                 textStyle = TextStyle(fontSize = 24.sp, color = Color.Black),
-                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Done),
+                keyboardOptions = keyboard.copy(imeAction = ImeAction.Done),
                 keyboardActions = KeyboardActions(onDone = { done() }),
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp).focusRequester(focus))
             Box(Modifier.fillMaxWidth().padding(top = 6.dp).height(2.dp).background(Color.Black))

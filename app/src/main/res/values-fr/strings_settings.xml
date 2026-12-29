@@ -38,7 +38,7 @@
     <string name="about_photos">Photos</string>
     <string name="about_photos_value">3264 × 2448 (8 MP), le JPEG de l’appareil photo, avec EXIF complet</string>
     <string name="about_privacy">Confidentialité</string>
-    <string name="about_privacy_value">Pas d’internet, pas de compte. Les photos et vidéos restent sur ce téléphone. La localisation n’est lue que lorsque l’appareil photo est ouvert, si elle est activée.</string>
+    <string name="about_privacy_value">Pas de compte, pas de suivi. Les photos et vidéos restent sur ce téléphone, sauf si vous les envoyez sur votre serveur Immich. La localisation n’est lue que lorsque l’appareil photo est ouvert, si elle est activée.</string>
     <string name="about_privacy_policy">Politique de confidentialité</string>
     <string name="about_privacy_policy_header">Confidentialité</string>
     <string name="about_terms">Conditions d’usage</string>
