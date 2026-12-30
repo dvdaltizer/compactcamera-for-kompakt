@@ -66,6 +66,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
+import app.kompakt.cameraplus.Immich
 import app.kompakt.cameraplus.KameraPlusApp
 import app.kompakt.cameraplus.Shot
 import app.kompakt.cameraplus.Shots
@@ -165,6 +166,7 @@ fun GalleryScreen(nav: Nav, album: String? = null) {
     val pillTakenOut = stringResource(R.string.gallery_pill_taken_out)
     val pillAddedToAlbum = stringResource(R.string.gallery_pill_added_to_album)
     val pillBackInGallery = stringResource(R.string.gallery_pill_back_in_gallery)
+    val pillStillLocked = stringResource(R.string.immich_pill_still_locked)
     val errorMove = stringResource(R.string.gallery_error_move)
     val errorDeleteAll = stringResource(R.string.gallery_error_delete_all)
     val lockedTitle = stringResource(R.string.gallery_locked_title)
@@ -182,6 +184,11 @@ fun GalleryScreen(nav: Nav, album: String? = null) {
         problem = if (it.resultCode == Activity.RESULT_OK) pillLocked else pillNotLocked
         stopSelecting(); version++
     }
+    // Copies were just deleted because of Immich (deleted there, or sent long enough ago): look again, once no photo is
+    // open or being selected.
+    val cleared by Immich.cleared.collectAsState()
+    var seen by remember { mutableIntStateOf(cleared) }
+    LaunchedEffect(cleared, open == null, selecting) { if (open == null && !selecting && cleared != seen) { seen = cleared; version++ } }
     BackHandler(selecting && open == null) { if (asking) asking = false else stopSelecting() }
     var sharing by remember { mutableStateOf<List<Shot>?>(null) }
     sharing?.let { chosen -> ShareScreen(chosen, onDone = { sharing = null; stopSelecting() }); return }
@@ -321,9 +328,11 @@ fun GalleryScreen(nav: Nav, album: String? = null) {
                         if (album == LOCKED) {
                             add(Triple(moveOut, any) {
                                 val chosen = list.filter { it.uri in picked }
+                                // Immich keeps them in its locked folder: only its own PIN takes them out.
+                                val locked = Immich.staysLocked(chosen)
                                 KameraPlusApp.scope.launch {
                                     val moved = runCatching { Locked.unlock(chosen) }.getOrDefault(0)
-                                    problem = if (moved == chosen.size) pillBackInGallery else errorMove
+                                    problem = if (moved != chosen.size) errorMove else if (locked) pillStillLocked else pillBackInGallery
                                     stopSelecting(); version++
                                 }
                             })
@@ -357,11 +366,11 @@ fun GalleryScreen(nav: Nav, album: String? = null) {
                 videos > 0 -> pluralStringResource(if (forGood) R.plurals.gallery_delete_videos_forever else R.plurals.gallery_delete_videos, videos, videos)
                 else -> pluralStringResource(if (forGood) R.plurals.gallery_delete_photos_forever else R.plurals.gallery_delete_photos, photos, photos)
             }
-            BottomSheet(title, onDismiss = { asking = false }) {
-                SheetButton(stringResource(R.string.gallery_confirm_delete), filled = false) {
+            BottomSheet(title, onDismiss = { asking = false }, line = deleteLine(chosen)) {
+                DeleteButtons(chosen) { everywhere ->
                     asking = false
                     KameraPlusApp.scope.launch {
-                        runCatching { Shots.deleteAll(chosen) }
+                        runCatching { Shots.deleteAll(chosen, everywhere) }
                             .onSuccess { ask -> if (ask == null) deleted(chosen) else confirm.launch(IntentSenderRequest.Builder(ask).build()) }
                             .onFailure { problem = errorDeleteAll; version++ }
                     }
@@ -371,6 +380,22 @@ fun GalleryScreen(nav: Nav, album: String? = null) {
         }
     }
 }
+
+/**
+ * The button that deletes [shots]. When some are on the user's Immich server too, there's one for the phone alone and
+ * one for both, or only the one chosen in Settings.
+ */
+@Composable
+private fun DeleteButtons(shots: List<Shot>, onDelete: (everywhere: Boolean) -> Unit) {
+    val choice = if (Immich.canDelete(shots)) Immich.deleting.value else null
+    if (choice == null) SheetButton(stringResource(R.string.gallery_confirm_delete), filled = false) { onDelete(false) }
+    if (choice == Immich.Deleting.Ask || choice == Immich.Deleting.Phone) SheetButton(stringResource(R.string.immich_delete_phone), filled = false) { onDelete(false) }
+    if (choice == Immich.Deleting.Ask || choice == Immich.Deleting.Both) SheetButton(stringResource(R.string.immich_delete_both), filled = false) { onDelete(true) }
+}
+
+/** Said over those buttons when Immich keeps some whatever is chosen: they're in its locked folder. */
+@Composable
+private fun deleteLine(shots: List<Shot>): String? = if (Immich.staysLocked(shots)) stringResource(R.string.immich_stays_locked) else null
 
 /** Mudita's square checkbox, in a tile's corner while selecting: white with a black edge, black with ✓ when ticked. */
 @Composable
@@ -494,11 +519,11 @@ private fun Viewer(list: List<Shot>, at: Int, onMove: (Int) -> Unit, onClose: ()
             }
             else ZoomBar(zoom, onText = { reading = zoomPart[0]?.invoke() != null })
         }
-        if (asking) BottomSheet(if (shot.video) stringResource(R.string.gallery_delete_this_video) else stringResource(R.string.gallery_delete_this_photo), onDismiss = { asking = false }) {
-            SheetButton(stringResource(R.string.gallery_confirm_delete), filled = false) {
+        if (asking) BottomSheet(if (shot.video) stringResource(R.string.gallery_delete_this_video) else stringResource(R.string.gallery_delete_this_photo), onDismiss = { asking = false }, line = deleteLine(listOf(shot))) {
+            DeleteButtons(listOf(shot)) { everywhere ->
                 asking = false
                 KameraPlusApp.scope.launch {
-                    runCatching { Shots.delete(shot) }
+                    runCatching { Shots.delete(shot, everywhere) }
                         .onSuccess { ask -> if (ask == null) { Thumbs.forget(shot); onDeleted() } else confirm.launch(IntentSenderRequest.Builder(ask).build()) }
                         .onFailure { problem = errorDelete }
                 }

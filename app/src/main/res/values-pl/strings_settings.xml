@@ -38,7 +38,7 @@
     <string name="about_photos">Zdjęcia</string>
     <string name="about_photos_value">3264 × 2448 (8 MP), JPEG prosto z aparatu z pełnymi danymi EXIF</string>
     <string name="about_privacy">Prywatność</string>
-    <string name="about_privacy_value">Bez internetu i bez kont. Zdjęcia i filmy zostają w tym telefonie. Lokalizacja, jeśli jest włączona, jest odczytywana tylko przy otwartym aparacie.</string>
+    <string name="about_privacy_value">Bez kont i bez śledzenia. Zdjęcia i filmy zostają w tym telefonie, chyba że wysyłasz je na własny serwer Immich. Lokalizacja, jeśli jest włączona, jest odczytywana tylko przy otwartym aparacie.</string>
     <string name="about_privacy_policy">Polityka prywatności</string>
     <string name="about_privacy_policy_header">Polityka prywatności</string>
     <string name="about_terms">Warunki korzystania</string>

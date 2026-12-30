@@ -38,7 +38,7 @@
     <string name="about_photos">Fotos</string>
     <string name="about_photos_value">3264 × 2448 (8 MP), das JPEG der Kamera selbst mit allen EXIF-Daten</string>
     <string name="about_privacy">Datenschutz</string>
-    <string name="about_privacy_value">Kein Internet, keine Konten. Fotos und Videos bleiben auf diesem Telefon. Der Standort wird nur gelesen, während die Kamera geöffnet ist, und nur wenn er eingeschaltet ist.</string>
+    <string name="about_privacy_value">Keine Konten, kein Tracking. Fotos und Videos bleiben auf diesem Telefon, außer du lässt sie an deinen eigenen Immich-Server senden. Der Standort wird nur gelesen, während die Kamera geöffnet ist, und nur wenn er eingeschaltet ist.</string>
     <string name="about_privacy_policy">Datenschutzerklärung</string>
     <string name="about_privacy_policy_header">Datenschutzerklärung</string>
     <string name="about_terms">Nutzungsbedingungen</string>

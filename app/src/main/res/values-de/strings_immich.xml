@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Immich (sending to the user's own server; the name is never translated) ===== -->
+
+    <string name="immich_off">Sendet Aufnahmen an deinen Server</string>
+    <string name="immich_all_sent">Alles gesendet</string>
+    <string name="immich_unreachable">Immich ist nicht erreichbar</string>
+    <string name="immich_key_refused">Immich akzeptiert diesen API-Schlüssel nicht</string>
+    <string name="immich_key_permission">Der Schlüssel braucht asset.upload, asset.update und asset.delete</string>
+    <string name="immich_refused">Immich hat ein Foto oder Video abgelehnt</string>
+    <string name="immich_trying">Wird geprüft …</string>
+    <string name="immich_server">Server</string>
+    <string name="immich_server_detail">Zum Beispiel photos.example.com</string>
+    <string name="immich_server_label">Adresse (ohne https mit http:// beginnen)</string>
+    <string name="immich_key">API-Schlüssel</string>
+    <string name="immich_key_detail">In Immich in den Kontoeinstellungen erstellen</string>
+    <string name="immich_key_label">Berechtigungen: asset.upload, asset.update, asset.delete</string>
+    <string name="immich_state">Status</string>
+    <string name="immich_photos_mobile">Fotos über mobile Daten</string>
+    <string name="immich_videos_mobile">Videos über mobile Daten</string>
+    <string name="immich_mobile_on">Werden sofort gesendet</string>
+    <string name="immich_mobile_off">Wartet auf WLAN</string>
+    <string name="immich_delete_after">Nach dem Senden löschen</string>
+    <string name="immich_delete_after_detail">Nur von diesem Telefon, beim Öffnen der App, wenn Immich sie noch hat</string>
+    <string name="immich_days">Löschen nach</string>
+    <string name="immich_days_label">Tage seit dem Senden</string>
+    <string name="immich_deleting">Wenn ich etwas lösche</string>
+    <string name="immich_deleting_ask">Jedes Mal fragen</string>
+    <string name="immich_deleting_phone">Nur vom Telefon</string>
+    <string name="immich_deleting_both">Vom Telefon und aus Immich</string>
+    <string name="immich_delete_phone">Vom Telefon löschen</string>
+    <string name="immich_delete_both">Hier und in Immich löschen</string>
+    <string name="immich_stays_locked">Was in Immichs gesperrtem Ordner liegt, bleibt dort. Lösche es in Immich.</string>
+    <string name="immich_pill_still_locked">IN IMMICH NOCH GESPERRT</string>
+    <plurals name="immich_waiting">
+        <item quantity="one">%d wartet</item>
+        <item quantity="other">%d warten</item>
+    </plurals>
+    <plurals name="immich_days_count">
+        <item quantity="one">%d Tag</item>
+        <item quantity="other">%d Tagen</item>
+    </plurals>
+</resources>

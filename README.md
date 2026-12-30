@@ -8,6 +8,15 @@ Made by Slow Pixels, not by Mudita.
 
 It's in InkApps, Mudita's app store on the Kompakt, and at [slowpixels.com/compactcamera](https://www.slowpixels.com/compactcamera/). It's free.
 
+## Send your shots to Immich (optional)
+
+CompactCamera can send each photo and video you take to your own [Immich](https://immich.app) server. It's off until you set it up, and the app goes online for nothing else.
+
+1. In Immich, open your account settings and make an API key with only these permissions: `asset.upload`, `asset.update` and `asset.delete`.
+2. In CompactCamera, open Settings › Immich and type your server's address and the key.
+
+Shots wait for Wi-Fi unless you allow mobile data, for photos and videos separately. Photos in the Locked album go to Immich's locked folder. What you delete in Immich is deleted from the phone too, and what you move into its locked folder or out of it moves into the Locked album or out of it, the next time CompactCamera is open. The phone's copies can also be deleted some days after they're sent, if Immich still has them.
+
 ## Build it
 
 It's written in Kotlin with Jetpack Compose. You need JDK 17 and the Android SDK. Then run:

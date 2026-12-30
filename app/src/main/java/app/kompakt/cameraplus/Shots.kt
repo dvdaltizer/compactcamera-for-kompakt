@@ -204,14 +204,15 @@ object Shots {
 
     /**
      * Deletes a photo or video. The app may delete its own; for another camera's, Android asks first, so this
-     * returns the request to show (or null when it's gone).
+     * returns the request to show (or null when it's gone). [everywhere]: from the user's Immich server too.
      */
-    suspend fun delete(shot: Shot): IntentSender? = withContext(Dispatchers.IO) {
+    suspend fun delete(shot: Shot, everywhere: Boolean = false): IntentSender? = withContext(Dispatchers.IO) {
         val resolver = KameraPlusApp.ctx.contentResolver
-        if (Locked.isLocked(shot)) { Locked.delete(listOf(shot)); return@withContext null }
+        if (Locked.isLocked(shot)) { Locked.delete(listOf(shot), everywhere); return@withContext null }
         Albums.idOf(shot)?.let { Albums.forget(listOf(it)) }
         try {
             resolver.delete(shot.uri, null, null)
+            Immich.forget(listOf(shot.uri), everywhere)
             null
         } catch (e: SecurityException) {
             when {
@@ -226,15 +227,17 @@ object Shots {
      * Deletes several at once: this app's own straight away, and for other cameras' a single request for Android to
      * confirm (returned; null when there's nothing left to ask about).
      */
-    suspend fun deleteAll(shots: List<Shot>): IntentSender? = withContext(Dispatchers.IO) {
+    suspend fun deleteAll(shots: List<Shot>, everywhere: Boolean = false): IntentSender? = withContext(Dispatchers.IO) {
         val resolver = KameraPlusApp.ctx.contentResolver
         val ask = mutableListOf<Uri>()
-        Locked.delete(shots.filter { Locked.isLocked(it) })
+        Locked.delete(shots.filter { Locked.isLocked(it) }, everywhere)
         Albums.forget(shots.mapNotNull { Albums.idOf(it) })
+        val gone = mutableListOf<Uri>()
         for (s in shots) {
             if (Locked.isLocked(s)) continue
-            try { resolver.delete(s.uri, null, null) } catch (_: SecurityException) { ask += s.uri }
+            try { resolver.delete(s.uri, null, null); gone += s.uri } catch (_: SecurityException) { ask += s.uri }
         }
+        Immich.forget(gone, everywhere)
         if (ask.isEmpty() || Build.VERSION.SDK_INT < 30) null else MediaStore.createDeleteRequest(resolver, ask).intentSender
     }
 

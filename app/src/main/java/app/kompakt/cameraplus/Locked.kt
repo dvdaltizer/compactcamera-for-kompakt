@@ -244,6 +244,8 @@ object Locked {
             synchronized(this@Locked) { items += item; save() }
             Albums.idOf(s)?.let { Albums.forget(listOf(it)) }
             Thumbs.forget(s)
+            // Before the original goes, so that it's never looked for where it no longer is.
+            Immich.moved(s.uri, Uri.fromFile(File(dir, file)), locked = true)
             try { resolver.delete(s.uri, null, null) } catch (_: SecurityException) { ask += s.uri; asked += item }
         }
         waiting = asked
@@ -280,6 +282,7 @@ object Locked {
                 resolver.update(uri, ContentValues().apply { put(MediaStore.MediaColumns.IS_PENDING, 0) }, null, null)
             } catch (e: Exception) { resolver.delete(uri, null, null); continue }
             Thumbs.forget(s)
+            Immich.moved(s.uri, uri, locked = false)
             f.delete()
             synchronized(this@Locked) { items.remove(item); save() }
             moved++
@@ -288,7 +291,7 @@ object Locked {
     }
 
     /** Deletes locked photos for good. */
-    @Synchronized fun delete(shots: List<Shot>) {
+    @Synchronized fun delete(shots: List<Shot>, everywhere: Boolean = false) {
         for (s in shots) {
             val item = items.firstOrNull { File(dir, it.file).path == s.uri.path } ?: continue
             File(dir, item.file).delete()
@@ -296,6 +299,7 @@ object Locked {
             items.remove(item)
         }
         save()
+        Immich.forget(shots.map { it.uri }, everywhere)
     }
 
     @Synchronized private fun unique(name: String): String {

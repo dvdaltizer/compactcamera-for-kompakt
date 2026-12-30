@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Asked together the first time the app opens. Nothing leaves the phone: the app has no internet access. -->
+    <!-- Asked together the first time the app opens. -->
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
     <!-- Sound for videos; without it videos are silent. -->
@@ -17,9 +17,12 @@
     <!-- The Locked album opens with the fingerprint. -->
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
 
-    <!-- The text reader's libraries ask for the network to report usage to Google; Kamera+ never goes online. -->
-    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+    <!-- Only for the user's own Immich server, once its address and key are typed in Settings (Immich.kt): sending, telling
+         Wi-Fi from mobile data, and going on with what's left to send after a restart. The text reader's libraries would
+         use the network to report usage to Google: the service that finds their way there is removed below. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <!-- Apps this one hands things to. Android 11 and later hide other apps unless they're named here, which would
          hide the Share list and the Open, Call, Message, Map, Join and Add contact buttons. -->
@@ -49,7 +52,14 @@
         android:icon="@mipmap/ic_launcher"
         android:label="CompactCamera"
         android:supportsRtl="true"
-        android:theme="@style/Theme.KameraPlus">
+        android:theme="@style/Theme.KameraPlus"
+        android:usesCleartextTraffic="true">
+        <!-- Cleartext is for an Immich server at home without a certificate, and only if http:// is typed. -->
+
+        <!-- Sends photos and videos to the user's Immich server, when Android says there's a network for it. -->
+        <service android:name=".ImmichJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false" />
+        <!-- Without this, the usage reports of Google's text reader have nowhere to go, and are thrown away unsent. -->
+        <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" tools:node="remove" />
 
         <!-- The camera itself, and what other apps open as "the camera" or "the video camera". -->
         <activity

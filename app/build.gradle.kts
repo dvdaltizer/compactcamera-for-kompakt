@@ -83,8 +83,8 @@ dependencies {
     implementation("androidx.camera:camera-video:1.4.0")
     // Reading QR codes on the phone itself (no Google services, nothing sent anywhere).
     implementation("com.google.zxing:core:3.5.3")
-    // Reading text in photos, on the phone: the model ships inside the app and needs no Google services. Its network
-    // permission is removed in the manifest, so nothing can leave the phone.
+    // Reading text in photos, on the phone: the model ships inside the app and needs no Google services. Its usage
+    // reports are cut off in the manifest, so nothing it reads leaves the phone.
     implementation("com.google.mlkit:text-recognition:16.0.1")
     // The same on-phone engine reads QR codes in saved photos, where codes are often small, soft or at an angle.
     implementation("com.google.mlkit:barcode-scanning:17.3.0")

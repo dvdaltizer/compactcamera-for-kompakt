@@ -38,7 +38,7 @@
     <string name="about_photos">Foto’s</string>
     <string name="about_photos_value">3264 × 2448 (8 MP), de eigen JPEG van de camera met volledige EXIF</string>
     <string name="about_privacy">Privacy</string>
-    <string name="about_privacy_value">Geen internet, geen accounts. Foto’s en video’s blijven op deze telefoon. De locatie wordt alleen gelezen als de camera open is en Locatie aan staat.</string>
+    <string name="about_privacy_value">Geen accounts, geen tracking. Foto’s en video’s blijven op deze telefoon, tenzij je ze naar je eigen Immich-server laat sturen. De locatie wordt alleen gelezen als de camera open is en Locatie aan staat.</string>
     <string name="about_privacy_policy">Privacybeleid</string>
     <string name="about_privacy_policy_header">Privacybeleid</string>
     <string name="about_terms">Gebruiksvoorwaarden</string>

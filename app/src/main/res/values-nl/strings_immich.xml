@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Immich (sending to the user's own server; the name is never translated) ===== -->
+
+    <string name="immich_off">Stuurt elke opname naar je eigen server</string>
+    <string name="immich_all_sent">Alles is verstuurd</string>
+    <string name="immich_unreachable">Immich is niet bereikbaar</string>
+    <string name="immich_key_refused">Immich accepteert deze API-sleutel niet</string>
+    <string name="immich_key_permission">De sleutel heeft asset.upload, asset.update en asset.delete nodig</string>
+    <string name="immich_refused">Immich heeft een foto of video geweigerd</string>
+    <string name="immich_trying">Controleren…</string>
+    <string name="immich_server">Server</string>
+    <string name="immich_server_detail">Bijvoorbeeld photos.example.com</string>
+    <string name="immich_server_label">Adres (begin met http:// als het geen https heeft)</string>
+    <string name="immich_key">API-sleutel</string>
+    <string name="immich_key_detail">Maak je in Immich, bij de accountinstellingen</string>
+    <string name="immich_key_label">Rechten: asset.upload, asset.update, asset.delete</string>
+    <string name="immich_state">Status</string>
+    <string name="immich_photos_mobile">Foto’s via mobiele data</string>
+    <string name="immich_videos_mobile">Video’s via mobiele data</string>
+    <string name="immich_mobile_on">Worden meteen verstuurd</string>
+    <string name="immich_mobile_off">Wacht op wifi</string>
+    <string name="immich_delete_after">Verwijderen na versturen</string>
+    <string name="immich_delete_after_detail">Alleen van deze telefoon, bij het openen van de app, als Immich ze nog heeft</string>
+    <string name="immich_days">Verwijderen na</string>
+    <string name="immich_days_label">Dagen sinds het versturen</string>
+    <string name="immich_deleting">Als ik iets verwijder</string>
+    <string name="immich_deleting_ask">Elke keer vragen</string>
+    <string name="immich_deleting_phone">Alleen van de telefoon</string>
+    <string name="immich_deleting_both">Van de telefoon en uit Immich</string>
+    <string name="immich_delete_phone">Van telefoon verwijderen</string>
+    <string name="immich_delete_both">Hier en in Immich wissen</string>
+    <string name="immich_stays_locked">Wat in de vergrendelde map van Immich staat, blijft daar. Verwijder het in Immich.</string>
+    <string name="immich_pill_still_locked">NOG VERGRENDELD IN IMMICH</string>
+    <plurals name="immich_waiting">
+        <item quantity="one">%d wacht</item>
+        <item quantity="other">%d wachten</item>
+    </plurals>
+    <plurals name="immich_days_count">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagen</item>
+    </plurals>
+</resources>

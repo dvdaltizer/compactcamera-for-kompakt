@@ -21,7 +21,7 @@ import app.kompakt.cameraplus.ui.SettingsScreen
 import app.kompakt.cameraplus.ui.VideoScreen
 import com.mudita.mmd.ThemeMMD
 
-class MainActivity : ComponentActivity() {
+class MainActivity : ShutterKeysActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // No status bar anywhere in the app, as on Mudita's Camera. Hiding it only on the camera made the whole
@@ -43,10 +43,17 @@ class MainActivity : ComponentActivity() {
         if (intent?.action == android.hardware.usb.UsbManager.ACTION_USB_DEVICE_ATTACHED) openImport.value = true
     }
 
+    // Photos and videos for the user's Immich server, if there's one: what's left to send, and what to delete here.
+    override fun onStart() {
+        super.onStart()
+        Immich.opened()
+    }
+
     // The Locked album closes when Kamera+ goes to the background.
     override fun onStop() {
         super.onStop()
         Locked.open.value = false
+        Immich.closed()
         // Location is read only while the camera is on screen (the camera also stops it itself).
         Where.stop(this)
     }
@@ -81,6 +88,7 @@ fun App(nav: Nav) {
             Screen.Gallery -> GalleryScreen(nav)
             Screen.Settings -> SettingsScreen(nav)
             Screen.Video -> VideoScreen(nav)
+            Screen.Immich -> app.kompakt.cameraplus.ui.ImmichScreen(nav)
             Screen.About -> AboutScreen(nav)
             Screen.Coffee -> app.kompakt.cameraplus.ui.CoffeeScreen(nav)
             Screen.Import -> app.kompakt.cameraplus.ui.ImportScreen(nav)

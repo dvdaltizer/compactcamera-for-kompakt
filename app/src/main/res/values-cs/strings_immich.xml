@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Immich (sending to the user's own server; the name is never translated) ===== -->
+
+    <string name="immich_off">Posílá snímky na vlastní server</string>
+    <string name="immich_all_sent">Vše odesláno</string>
+    <string name="immich_unreachable">Immich není dostupný</string>
+    <string name="immich_key_refused">Immich tento klíč API nepřijímá</string>
+    <string name="immich_key_permission">Klíč potřebuje asset.upload, asset.update a asset.delete</string>
+    <string name="immich_refused">Immich odmítl fotku nebo video</string>
+    <string name="immich_trying">Ověřování…</string>
+    <string name="immich_server">Server</string>
+    <string name="immich_server_detail">Například photos.example.com</string>
+    <string name="immich_server_label">Adresa (bez https začněte http://)</string>
+    <string name="immich_key">Klíč API</string>
+    <string name="immich_key_detail">Vytvoříte ho v Immich v nastavení účtu</string>
+    <string name="immich_key_label">Oprávnění: asset.upload, asset.update, asset.delete</string>
+    <string name="immich_state">Stav</string>
+    <string name="immich_photos_mobile">Fotky přes mobilní data</string>
+    <string name="immich_videos_mobile">Videa přes mobilní data</string>
+    <string name="immich_mobile_on">Odesílají se hned</string>
+    <string name="immich_mobile_off">Čeká na Wi-Fi</string>
+    <string name="immich_delete_after">Smazat po odeslání</string>
+    <string name="immich_delete_after_detail">Jen z tohoto telefonu, při otevření aplikace, pokud je Immich stále má</string>
+    <string name="immich_days">Smazat po</string>
+    <string name="immich_days_label">Dny od odeslání</string>
+    <string name="immich_deleting">Když něco smažu</string>
+    <string name="immich_deleting_ask">Pokaždé se zeptat</string>
+    <string name="immich_deleting_phone">Jen z telefonu</string>
+    <string name="immich_deleting_both">Z telefonu i z Immich</string>
+    <string name="immich_delete_phone">Smazat z telefonu</string>
+    <string name="immich_delete_both">Smazat zde i v Immich</string>
+    <string name="immich_stays_locked">Co je v zamčené složce Immich, tam zůstane. Smažte to v Immich.</string>
+    <string name="immich_pill_still_locked">V IMMICH STÁLE ZAMČENO</string>
+    <plurals name="immich_waiting">
+        <item quantity="one">%d čeká</item>
+        <item quantity="few">%d čekají</item>
+        <item quantity="many">%d čeká</item>
+        <item quantity="other">%d čeká</item>
+    </plurals>
+    <plurals name="immich_days_count">
+        <item quantity="one">%d dni</item>
+        <item quantity="few">%d dnech</item>
+        <item quantity="many">%d dne</item>
+        <item quantity="other">%d dnech</item>
+    </plurals>
+</resources>

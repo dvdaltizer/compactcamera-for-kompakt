@@ -43,7 +43,7 @@ import com.mudita.mmd.components.switcher.SwitchMMD
 import com.mudita.mmd.components.text.TextMMD
 
 @Composable
-private fun Page(title: String, nav: Nav, content: PagedScope.() -> Unit) {
+internal fun Page(title: String, nav: Nav, content: PagedScope.() -> Unit) {
     Column(Modifier.fillMaxSize().background(Color.White)) {
         Header(title, onBack = { nav.back() })
         PagedColumn(Modifier.fillMaxSize(), content = content)
@@ -55,7 +55,7 @@ private fun Page(title: String, nav: Nav, content: PagedScope.() -> Unit) {
  * screen reader reads the label with On or Off; Mudita's switch is only its picture and takes no taps of its own.
  */
 @Composable
-private fun SwitchRow(label: String, checked: Boolean, detail: String? = null, onChange: (Boolean) -> Unit) {
+internal fun SwitchRow(label: String, checked: Boolean, detail: String? = null, onChange: (Boolean) -> Unit) {
     Row(Modifier.fillMaxWidth().heightIn(min = Space.Row)
         .toggleable(checked, remember { MutableInteractionSource() }, indication = null, role = Role.Switch, onValueChange = onChange)
         .semantics(mergeDescendants = true) {}
@@ -105,6 +105,8 @@ fun SettingsScreen(nav: Nav) {
             SettingsLink(stringResource(R.string.settings_video),
                 videoSize.title + " · " + stringResource(R.string.settings_fps, 30) + " · " + stringResource(steady.title)) { nav.open(Screen.Video) }
         }
+        // "Immich" is the server software's name, the same in every language.
+        item { SettingsLink("Immich", immichState()) { nav.open(Screen.Immich) } }
         item { SettingsLink(stringResource(R.string.settings_coffee), stringResource(R.string.settings_coffee_detail)) { nav.open(Screen.Coffee) } }
         item { SettingsLink(stringResource(R.string.settings_about), appVersion()) { nav.open(Screen.About) } }
     }
@@ -139,7 +141,7 @@ fun VideoScreen(nav: Nav) {
 }
 
 @Composable
-private fun SectionTitle(text: String) {
+internal fun SectionTitle(text: String) {
     TextMMD(text, style = MaterialTheme.typography.titleMedium, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
         fontSize = 22.sp, modifier = Modifier.padding(start = Space.Margin, top = Space.Section, bottom = 4.dp))
 }

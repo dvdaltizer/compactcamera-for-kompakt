@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Immich (sending to the user's own server; the name is never translated) ===== -->
+
+    <!-- Settings, line under Immich, before the server and key are typed in. One line, about 40 letters. -->
+    <string name="immich_off">Sends each shot to your own server</string>
+    <!-- State of sending to Immich: nothing is waiting. One line. -->
+    <string name="immich_all_sent">Everything is sent</string>
+    <!-- State of sending to Immich: no answer, or not from an Immich server. It tries again by itself. Up to 2 lines. -->
+    <string name="immich_unreachable">Immich can\'t be reached</string>
+    <!-- State of sending to Immich: the server doesn't know the API key. Up to 2 lines. -->
+    <string name="immich_key_refused">Immich doesn\'t accept this API key</string>
+    <!-- State of sending to Immich: the API key works but lacks a permission. The three asset… names are Immich's own and stay as they are. Up to 2 lines. -->
+    <string name="immich_key_permission">The key needs asset.upload, asset.update and asset.delete</string>
+    <!-- State of sending to Immich: the server turned one down (too big for it, or the account is full). Up to 2 lines. -->
+    <string name="immich_refused">Immich refused a photo or video</string>
+    <!-- State of sending to Immich, while the address and key are tried. One line. -->
+    <string name="immich_trying">Checking…</string>
+    <!-- Immich settings: row for the server's address, and the title of the screen to type it on. About 20 letters. -->
+    <string name="immich_server">Server</string>
+    <!-- Immich settings: line under Server while it's empty. The address is an example. -->
+    <string name="immich_server_detail">Such as photos.example.com</string>
+    <!-- Typing the server's address: small bold label over the field. Without http:// typed first, https is used. Up to 3 lines. -->
+    <string name="immich_server_label">Address (start with http:// if it has no https)</string>
+    <!-- Immich settings: row for the API key, and the title of the screen to type it on. About 20 letters. -->
+    <string name="immich_key">API key</string>
+    <!-- Immich settings: line under API key while it's empty: where in Immich a key is made. Up to 2 lines. -->
+    <string name="immich_key_detail">Made in Immich, in your account settings</string>
+    <!-- Typing the API key: small bold label over the field. The three asset… names are Immich's own and stay as they are. Up to 3 lines. -->
+    <string name="immich_key_label">Permissions: asset.upload, asset.update, asset.delete</string>
+    <!-- Immich settings: row that says how sending is going; tapping it checks the connection. About 25 letters. -->
+    <string name="immich_state">Status</string>
+    <!-- Immich settings: switch row: photos may be sent over mobile data. About 30 letters. -->
+    <string name="immich_photos_mobile">Photos on mobile data</string>
+    <!-- Immich settings: switch row: videos may be sent over mobile data. About 30 letters. -->
+    <string name="immich_videos_mobile">Videos on mobile data</string>
+    <!-- Immich settings: line under either mobile data switch while it's on. -->
+    <string name="immich_mobile_on">Sent straight away</string>
+    <!-- Immich settings: line under either mobile data switch while it's off. -->
+    <string name="immich_mobile_off">Waits for Wi-Fi</string>
+    <!-- Immich settings: switch row: the phone's copies are deleted some days after they were sent. About 30 letters. -->
+    <string name="immich_delete_after">Delete once sent</string>
+    <!-- Immich settings: line under that switch. The check is made when the app is opened. Up to 5 lines. -->
+    <string name="immich_delete_after_detail">From this phone only, when the app is opened, if Immich still has them</string>
+    <!-- Immich settings: row for how many days after sending, and the title of the screen to type it on. About 20 letters. -->
+    <string name="immich_days">Delete after</string>
+    <!-- Typing the number of days: small bold label over the field. -->
+    <string name="immich_days_label">Days since it was sent</string>
+    <!-- Immich settings: bold section title over what deleting a photo by hand does when Immich has it too. About 30 letters. -->
+    <string name="immich_deleting">When I delete a photo</string>
+    <!-- Immich settings, choice: ask each time. About 30 letters. -->
+    <string name="immich_deleting_ask">Ask each time</string>
+    <!-- Immich settings, choice: only the phone's copy is deleted. About 30 letters. -->
+    <string name="immich_deleting_phone">From the phone only</string>
+    <!-- Immich settings, choice: deleted from the phone and from Immich. About 30 letters. -->
+    <string name="immich_deleting_both">From the phone and Immich</string>
+    <!-- Delete sheet: button that deletes only the phone's copy. One line, about 26 letters. -->
+    <string name="immich_delete_phone">Delete from phone</string>
+    <!-- Delete sheet: button that deletes it from the phone and from Immich (where it goes to the bin). One line, about 26 letters. -->
+    <string name="immich_delete_both">Delete here and on Immich</string>
+    <!-- Delete sheet: line under the question when some are in Immich's locked folder, which the app can't delete from. Up to 3 lines. -->
+    <string name="immich_stays_locked">What\'s in Immich\'s locked folder stays there. Delete it in Immich.</string>
+    <!-- Message after moving photos out of the Locked album: they're back in the Gallery, but still in Immich's locked folder. One line in capitals, about 28 letters. -->
+    <string name="immich_pill_still_locked">STILL LOCKED ON IMMICH</string>
+    <!-- State of sending to Immich: how many photos and videos are still to be sent. One line. -->
+    <plurals name="immich_waiting">
+        <item quantity="one">%d waiting</item>
+        <item quantity="other">%d waiting</item>
+    </plurals>
+    <!-- Immich settings: line under "Delete after": how many days. -->
+    <plurals name="immich_days_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+</resources>

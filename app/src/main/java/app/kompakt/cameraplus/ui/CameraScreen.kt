@@ -93,6 +93,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import app.kompakt.cameraplus.Immich
 import app.kompakt.cameraplus.KameraPlusApp
 import app.kompakt.cameraplus.CaptureActivity
 import app.kompakt.cameraplus.Facts
@@ -684,6 +685,7 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
                             if (request != null) review = Review(file, taken, video = false, uri = null)
                             else {
                                 val uri = Shots.keepPhoto(file, taken)
+                                Immich.add(uri, video = false, taken = taken, held = reviewOn)
                                 if (reviewOn) review = Review(null, taken, video = false, uri = uri)
                                 status = sayPhotoSaved
                             }
@@ -787,6 +789,7 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
                         !ok -> status = sayVideoNotSaved
                         request != null -> review = Review(null, taken, video = true, uri = saved)
                         else -> {
+                            saved?.let { Immich.add(it, video = true, taken = taken, held = reviewOn) }
                             if (reviewOn) review = Review(null, taken, video = true, uri = saved)
                             status = sayVideoSaved
                         }
@@ -895,6 +898,7 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
     // The bin: throw away what was just taken (it's this app's own, so no need to ask Android).
     fun retake(r: Review) {
         r.file?.delete()
+        r.uri?.let { Immich.forget(listOf(it)) }
         if (request?.output == null) r.uri?.let { u -> KameraPlusApp.scope.launch { runCatching { context.contentResolver.delete(u, null, null) } } }
         review = null
         status = null
@@ -905,6 +909,40 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
     BackHandler(qrOpen) { qrOpen = false; qr = null }
 
     val shown = review
+    // The shutter, pressed on screen or with a volume key: ✓ while a shot is shown, else take, start or stop.
+    val canPress = when {
+        shown != null -> !busy
+        countdown > 0 -> true
+        mode == Mode.Photo -> !busy
+        recording != null -> true
+        else -> !busy && !recordWaiting
+    }
+    fun press() {
+        when {
+            shown != null -> accept(shown)
+            countdown > 0 -> cancelCountdown()
+            // Pressed before the camera is running (just after opening), the photo is taken the moment it is.
+            mode == Mode.Photo -> afterCountdown { if (ready) shoot() else shotWaiting = true }
+            recording != null -> stop()
+            // Pressed while the camera is still getting ready, "GETTING READY" shows and recording starts the moment
+            // it can.
+            !granted(context, Manifest.permission.RECORD_AUDIO) && !KameraPlusApp.prefs.micAsked -> {
+                KameraPlusApp.prefs.setMicAsked()
+                askMic.launch(Manifest.permission.RECORD_AUDIO)
+            }
+            else -> afterCountdown { recordWhenReady() }
+        }
+    }
+    // Under an open sheet the shutter is covered, so the keys do nothing.
+    val pressKey by androidx.compose.runtime.rememberUpdatedState { if (canPress && !askDelete && !qrOpen) press() }
+    DisposableEffect(context) {
+        val keys = context as? app.kompakt.cameraplus.ShutterKeysActivity
+        keys?.shutterKey = { pressKey() }
+        onDispose { keys?.shutterKey = null }
+    }
+    // However the review closes (✓, the Gallery, leaving the camera), the shot may now go to Immich; the bin has already
+    // taken it off the list.
+    androidx.compose.runtime.DisposableEffect(shown) { onDispose { shown?.uri?.let { Immich.release(it) } } }
     // Video fills the whole screen, with the keys over the picture; Photo keeps Mudita's white bar under it.
     val full = mode == Mode.Video
     // Held sideways, the keys' glyphs and the pills turn to read upright (see LocalTurn).
@@ -999,21 +1037,11 @@ private fun Camera(nav: Nav?, request: Request?, done: (CaptureActivity.Result?)
                         request == null -> R.string.camera_done
                         shown.video -> R.string.camera_use_video
                         else -> R.string.camera_use_photo
-                    }), enabled = !busy) { accept(shown) }
-                    // Pressed before the camera is running (just after opening), the photo is taken the moment it is.
-                    countdown > 0 -> Shutter(ShutterKind.Stop, stringResource(R.string.camera_stop_timer), enabled = true) { cancelCountdown() }
-                    mode == Mode.Photo -> Shutter(ShutterKind.Photo, if (timer > 0) pluralStringResource(R.plurals.camera_take_photo_in, timer, timer) else stringResource(R.string.camera_take_photo), enabled = !busy) {
-                        afterCountdown { if (ready) shoot() else shotWaiting = true }
-                    }
-                    recording != null -> Shutter(ShutterKind.Stop, stringResource(R.string.camera_stop_recording), enabled = true) { stop() }
-                    // Tapped while the camera is still getting ready, "GETTING READY" shows and recording starts the
-                    // moment it can.
-                    else -> Shutter(ShutterKind.Record, if (timer > 0) pluralStringResource(R.plurals.camera_record_video_in, timer, timer) else stringResource(R.string.camera_record_video), enabled = !busy && !recordWaiting) {
-                        if (!granted(context, Manifest.permission.RECORD_AUDIO) && !KameraPlusApp.prefs.micAsked) {
-                            KameraPlusApp.prefs.setMicAsked()
-                            askMic.launch(Manifest.permission.RECORD_AUDIO)
-                        } else afterCountdown { recordWhenReady() }
-                    }
+                    }), enabled = canPress) { press() }
+                    countdown > 0 -> Shutter(ShutterKind.Stop, stringResource(R.string.camera_stop_timer), enabled = canPress) { press() }
+                    mode == Mode.Photo -> Shutter(ShutterKind.Photo, if (timer > 0) pluralStringResource(R.plurals.camera_take_photo_in, timer, timer) else stringResource(R.string.camera_take_photo), enabled = canPress) { press() }
+                    recording != null -> Shutter(ShutterKind.Stop, stringResource(R.string.camera_stop_recording), enabled = canPress) { press() }
+                    else -> Shutter(ShutterKind.Record, if (timer > 0) pluralStringResource(R.plurals.camera_record_video_in, timer, timer) else stringResource(R.string.camera_record_video), enabled = canPress) { press() }
                 }
             }
             Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
