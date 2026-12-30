@@ -33,9 +33,9 @@ import java.io.FileNotFoundException
  *
  * Each photo and video taken from then on is listed in immich.json and sent by a job of Android's, which waits for the
  * network the settings allow and goes on after the app is closed. What's in the Locked album goes to Immich's locked
- * folder. What's deleted on the server is deleted here too, and what's moved to its locked folder moves to the Locked
- * album: the app asks as it opens and every few seconds while it's on screen. With Delete after sending, copies the
- * server has are deleted when the app is next opened. Nothing wakes the app for any of it.
+ * folder. What's deleted on the server is deleted here too, and what's moved into its locked folder or out of it moves
+ * into the Locked album or out of it: the app asks as it opens and every few seconds while it's on screen. With Delete
+ * after sending, copies the server has are deleted when the app is next opened. Nothing wakes the app for any of it.
  */
 object Immich {
     /**
@@ -71,7 +71,7 @@ object Immich {
     /** How many are waiting to be sent. */
     val waiting = MutableStateFlow(items.count { it.waiting })
     val trouble = MutableStateFlow<Trouble?>(null)
-    /** Counts up when copies have been deleted or locked here by themselves, for the Gallery to look again. */
+    /** Counts up when copies have been deleted, locked or unlocked here by themselves, for the Gallery to look again. */
     val cleared = MutableStateFlow(0)
 
     // The settings.
@@ -376,15 +376,19 @@ object Immich {
         }
     }
 
-    /** Moves to the Locked album what was moved to the server's locked folder. */
+    /**
+     * Moves to the Locked album what was moved to the server's locked folder, and back to the Gallery what was moved out
+     * of it. What was locked or unlocked on the phone alone is left as it is.
+     */
     internal suspend fun followLocked() = withContext(Dispatchers.IO) {
         val asked = server.value to key.value
         val api = api().over((network() ?: return@withContext).first)
-        for (some in listed().filter { it.sent > 0L && !it.removing && !it.locked && !it.sentLocked }.chunked(100)) {
+        for (some in listed().filter { it.sent > 0L && !it.removing && it.locked == it.sentLocked }.chunked(100)) {
             val there = api.look(some.map { it.sha1 }).filterValues { it.id != null && !it.binned }.mapValues { it.value.id!! }
             val locked = api.locked(there.values.distinct())
             if (asked != (server.value to key.value)) return@withContext
-            lockHere(some.filter { there[it.sha1] in locked })
+            lockHere(some.filter { !it.locked && there[it.sha1] in locked })
+            unlockHere(some.filter { it.locked && it.sha1 in there && there[it.sha1] !in locked })
         }
     }
 
@@ -403,6 +407,20 @@ object Immich {
             // Android would want to ask, which nobody is waiting for: it stays where it was.
             if (ask.getOrNull() != null) Locked.confirmed(false)
             if (find(item.id)?.locked == true) moved++ else there(false)
+        }
+        if (moved > 0) cleared.value++
+    }
+
+    /** Moves these back to the Gallery. Once begun, it's finished. */
+    private suspend fun unlockHere(some: List<Item>) = withContext(NonCancellable) {
+        var moved = 0
+        for (item in some) {
+            // Moved or deleted since the list was read: left alone.
+            if (find(item.id) != item) continue
+            runCatching { Locked.unlock(listOf(Shot(Uri.parse(item.uri), item.video, item.taken, item.taken, mine = true))) }
+            if (find(item.id)?.locked != false) continue
+            change { list -> list.map { if (it.id == item.id) it.copy(sentLocked = false) else it } }
+            moved++
         }
         if (moved > 0) cleared.value++
     }

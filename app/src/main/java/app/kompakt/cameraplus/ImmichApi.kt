@@ -96,7 +96,14 @@ class ImmichApi(private val server: String, private val key: String, private val
         val items = JSONArray()
         for (id in ids + ids.first()) items.put(JSONObject().put("assetId", id).put("key", "compactcamera").put("value", JSONObject()))
         val refused = try { json("PUT", "/assets/metadata", JSONObject().put("items", items)) { _, _ -> false } }
-        catch (e: Refusal) { if (e.code == 400) "asset.update access" in e.words else throw e }
+        catch (e: Refusal) {
+            when {
+                e.code == 400 && "asset.update access" in e.words -> true
+                // Turned down for being asked twice: each may be changed, so none is locked. Anything else says neither.
+                e.code == 400 && "Duplicate items" in e.words -> false
+                else -> throw e
+            }
+        }
         if (!refused) return emptySet()
         if (ids.size == 1) return ids.toSet()
         return locked(ids.take(ids.size / 2)) + locked(ids.drop(ids.size / 2))
