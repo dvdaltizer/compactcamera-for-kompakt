@@ -10,7 +10,6 @@ import android.graphics.Bitmap
 import android.net.Uri
 import android.os.Bundle
 import android.provider.MediaStore
-import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import app.kompakt.cameraplus.ui.CameraScreen
 import com.mudita.mmd.ThemeMMD
@@ -29,7 +28,7 @@ sealed interface Request {
  * Takes one photo or video for another app ("Take photo" in Messages, a contact's picture). Mudita's Camera
  * doesn't answer these requests, so with Camera Plus installed they come here.
  */
-class CaptureActivity : ComponentActivity() {
+class CaptureActivity : ShutterKeysActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         hideStatusBar()

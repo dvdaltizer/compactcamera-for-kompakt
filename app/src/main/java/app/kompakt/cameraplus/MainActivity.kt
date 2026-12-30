@@ -21,7 +21,7 @@ import app.kompakt.cameraplus.ui.SettingsScreen
 import app.kompakt.cameraplus.ui.VideoScreen
 import com.mudita.mmd.ThemeMMD
 
-class MainActivity : ComponentActivity() {
+class MainActivity : ShutterKeysActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // No status bar anywhere in the app, as on Mudita's Camera. Hiding it only on the camera made the whole
