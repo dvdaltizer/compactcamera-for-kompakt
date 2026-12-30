@@ -1110,9 +1110,9 @@ internal fun SideBar(page: Int, pages: Int, onBack: () -> Unit, onNext: () -> Un
 }
 
 @Composable
-private fun SideArrow(left: Boolean, enabled: Boolean, onClick: () -> Unit) {
+private fun SideArrow(left: Boolean, enabled: Boolean, onClick: () -> Unit, width: androidx.compose.ui.unit.Dp = 48.dp) {
     val label = if (left) stringResource(R.string.gallery_previous) else stringResource(R.string.gallery_next)
-    Box(Modifier.size(48.dp).tap(label, enabled = enabled, onClick = onClick)
+    Box(Modifier.size(width = width, height = 48.dp).tap(label, enabled = enabled, onClick = onClick)
         .semantics { contentDescription = label }, contentAlignment = Alignment.Center) {
         Canvas(Modifier.size(width = 11.dp, height = 18.dp)) {
             val p = Path().apply {
@@ -1133,12 +1133,24 @@ private fun SideArrow(left: Boolean, enabled: Boolean, onClick: () -> Unit) {
 /** The bar under the grid while selecting: ◀, what to do with the selected ones, ▶. Each key is (word, enabled, action). */
 @Composable
 private fun SelectBar(page: Int, pages: Int, onBack: () -> Unit, onNext: () -> Unit, keys: List<Triple<String, Boolean, () -> Unit>>) {
-    Row(Modifier.fillMaxWidth().height(53.dp).padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-        if (pages > 1) SideArrow(left = true, enabled = page > 0, onBack)
-        Row(Modifier.weight(1f), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
+    // With several pages the arrows are narrower and closer to the edges, to leave room for three words.
+    Row(Modifier.fillMaxWidth().height(53.dp).padding(horizontal = if (pages > 1) 4.dp else 8.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (pages > 1) SideArrow(left = true, enabled = page > 0, onBack, width = 40.dp)
+        Row(Modifier.weight(1f).shrinkToFit(), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
             for ((word, on, act) in keys) Box(Modifier.alpha(if (on) 1f else 0.35f)) { HeaderButton(word, enabled = on) { act() } }
         }
-        if (pages > 1) SideArrow(left = false, enabled = page < pages - 1, onNext)
+        if (pages > 1) SideArrow(left = false, enabled = page < pages - 1, onNext, width = 40.dp)
+    }
+}
+
+/** Draws a row smaller when it's wider than its room (long words, large text), rather than breaking its last word. */
+private fun Modifier.shrinkToFit() = layout { row, room ->
+    // A few pixels more than it asks for, so rounding never wraps a word.
+    val width = maxOf(row.maxIntrinsicWidth(room.maxHeight) + 4, room.maxWidth)
+    val placed = row.measure(room.copy(minWidth = width, maxWidth = width))
+    val scale = room.maxWidth / width.toFloat()
+    layout(room.maxWidth, placed.height) {
+        placed.placeWithLayer((room.maxWidth - width) / 2, 0) { scaleX = scale; scaleY = scale }
     }
 }
 
