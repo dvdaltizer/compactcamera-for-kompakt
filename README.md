@@ -15,7 +15,7 @@ CompactCamera can send each photo and video you take to your own [Immich](https:
 1. In Immich, open your account settings and make an API key with only these permissions: `asset.upload`, `asset.update` and `asset.delete`.
 2. In CompactCamera, open Settings › Immich and type your server's address and the key.
 
-Shots wait for Wi-Fi unless you allow mobile data, for photos and videos separately. Photos in the Locked album go to Immich's locked folder. The phone's copies can also be deleted some days after they're sent, if Immich still has them.
+Shots wait for Wi-Fi unless you allow mobile data, for photos and videos separately. Photos in the Locked album go to Immich's locked folder. What you delete in Immich is deleted from the phone too, the next time CompactCamera is open. The phone's copies can also be deleted some days after they're sent, if Immich still has them.
 
 ## Build it
 

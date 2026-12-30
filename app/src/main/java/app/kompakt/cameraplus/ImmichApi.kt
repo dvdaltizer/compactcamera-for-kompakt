@@ -52,15 +52,28 @@ class ImmichApi(private val server: String, private val key: String, private val
         }
     }
 
+    /** What the server says of a checksum: its [id] there (null: it doesn't have it), and whether it's in the bin. */
+    class Found(val id: String?, val binned: Boolean)
+
     /** Which of these checksums the server has, in its bin included, each with its id there. */
-    suspend fun check(sha1s: List<String>): Map<String, String> {
+    suspend fun check(sha1s: List<String>): Map<String, String> =
+        look(sha1s).mapNotNull { (sha1, found) -> found.id?.let { sha1 to it } }.toMap()
+
+    /** The server's answer for each of these checksums. One it says nothing clear about is left out. */
+    suspend fun look(sha1s: List<String>): Map<String, Found> {
         val assets = JSONArray()
         for (s in sha1s) assets.put(JSONObject().put("id", s).put("checksum", s))
         return json("POST", "/assets/bulk-upload-check", JSONObject().put("assets", assets)) { _, body ->
             val results = JSONObject(body).getJSONArray("results")
-            (0 until results.length()).map { results.getJSONObject(it) }
-                .filter { it.getString("action") == "reject" && it.optString("reason") == "duplicate" && it.optString("assetId").isNotEmpty() }
-                .associate { it.getString("id") to it.getString("assetId") }
+            (0 until results.length()).map { results.getJSONObject(it) }.mapNotNull {
+                val id = it.optString("assetId")
+                val found = when (it.getString("action")) {
+                    "accept" -> Found(null, false)
+                    "reject" -> if (it.optString("reason") == "duplicate" && id.isNotEmpty()) Found(id, it.optBoolean("isTrashed")) else null
+                    else -> null
+                }
+                found?.let { f -> it.getString("id") to f }
+            }.toMap()
         }
     }
 

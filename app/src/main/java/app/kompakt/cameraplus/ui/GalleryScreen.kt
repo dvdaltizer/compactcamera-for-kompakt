@@ -184,10 +184,11 @@ fun GalleryScreen(nav: Nav, album: String? = null) {
         problem = if (it.resultCode == Activity.RESULT_OK) pillLocked else pillNotLocked
         stopSelecting(); version++
     }
-    // Copies already on Immich were just deleted (as the app opened): look again, once no photo is open.
+    // Copies were just deleted because of Immich (deleted there, or sent long enough ago): look again, once no photo is
+    // open or being selected.
     val cleared by Immich.cleared.collectAsState()
     var seen by remember { mutableIntStateOf(cleared) }
-    LaunchedEffect(cleared, open == null) { if (open == null && cleared != seen) { seen = cleared; version++ } }
+    LaunchedEffect(cleared, open == null, selecting) { if (open == null && !selecting && cleared != seen) { seen = cleared; version++ } }
     BackHandler(selecting && open == null) { if (asking) asking = false else stopSelecting() }
     var sharing by remember { mutableStateOf<List<Shot>?>(null) }
     sharing?.let { chosen -> ShareScreen(chosen, onDone = { sharing = null; stopSelecting() }); return }

@@ -43,7 +43,7 @@ class MainActivity : ComponentActivity() {
         if (intent?.action == android.hardware.usb.UsbManager.ACTION_USB_DEVICE_ATTACHED) openImport.value = true
     }
 
-    // Photos and videos for the user's Immich server, if there's one: what's left to send, and old copies to delete.
+    // Photos and videos for the user's Immich server, if there's one: what's left to send, and what to delete here.
     override fun onStart() {
         super.onStart()
         Immich.opened()
@@ -53,8 +53,7 @@ class MainActivity : ComponentActivity() {
     override fun onStop() {
         super.onStop()
         Locked.open.value = false
-        // Left while a shot was still shown: it's kept, so it's sent.
-        Immich.release(null)
+        Immich.closed()
         // Location is read only while the camera is on screen (the camera also stops it itself).
         Where.stop(this)
     }

@@ -14,6 +14,7 @@ import android.net.Uri
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -32,18 +33,21 @@ import java.io.FileNotFoundException
  *
  * Each photo and video taken from then on is listed in immich.json and sent by a job of Android's, which waits for the
  * network the settings allow and goes on after the app is closed. What's in the Locked album goes to Immich's locked
- * folder. With Delete after sending, copies the server has are deleted when the app is next opened; nothing wakes it
- * for that.
+ * folder. What's deleted on the server is deleted here too: the app asks as it opens and every few seconds while it's on
+ * screen. With Delete after sending, copies the server has are deleted when the app is next opened. Nothing wakes the
+ * app for either.
  */
 object Immich {
     /**
      * One photo or video taken here. [held] while it's still being reviewed; [sent] is when the server took it (0: not
      * yet), with its [sha1] and [size] as sent; [sentLocked] is whether it went to the server's locked folder. [removing]:
-     * deleted here, and to be deleted from the server too.
+     * deleted here, and to be deleted from the server too. [seen]: the server and key in Settings now are known to have it,
+     * so if it's missing there later, it was deleted.
      */
     internal data class Item(
         val id: Long, val uri: String, val video: Boolean, val taken: Long, val locked: Boolean = false, val held: Boolean = false,
         val sent: Long = 0L, val sentLocked: Boolean = false, val sha1: String = "", val size: Long = 0L, val removing: Boolean = false,
+        val seen: Boolean = false,
     ) {
         /** Still to send, to delete from the server, or (locked after it was sent) to move to the server's locked folder. */
         val waiting get() = !held && (sent == 0L || removing || (locked && !sentLocked))
@@ -67,7 +71,7 @@ object Immich {
     /** How many are waiting to be sent. */
     val waiting = MutableStateFlow(items.count { it.waiting })
     val trouble = MutableStateFlow<Trouble?>(null)
-    /** Counts up when old copies have been deleted, for the Gallery to look again. */
+    /** Counts up when copies have been deleted here by themselves, for the Gallery to look again. */
     val cleared = MutableStateFlow(0)
 
     // The settings.
@@ -80,8 +84,8 @@ object Immich {
 
     val deleting = MutableStateFlow(runCatching { Deleting.valueOf(stored.getString("deleting", "") ?: "") }.getOrDefault(Deleting.Ask))
 
-    fun setServer(typed: String) { server.value = address(typed); stored.edit().putString("server", server.value).apply(); changed() }
-    fun setKey(typed: String) { key.value = typed.filterNot { it.isWhitespace() }; stored.edit().putString("key", key.value).apply(); changed() }
+    fun setServer(typed: String) { val t = address(typed); if (t != server.value) unseen(); server.value = t; stored.edit().putString("server", server.value).apply(); changed() }
+    fun setKey(typed: String) { val t = typed.filterNot { it.isWhitespace() }; if (t != key.value) unseen(); key.value = t; stored.edit().putString("key", key.value).apply(); changed() }
     fun setPhotosOnMobile(on: Boolean) { photosOnMobile.value = on; stored.edit().putBoolean("photosOnMobile", on).apply(); schedule() }
     fun setVideosOnMobile(on: Boolean) { videosOnMobile.value = on; stored.edit().putBoolean("videosOnMobile", on).apply(); schedule() }
     fun setDeleteAfter(on: Boolean) { deleteAfter.value = on; stored.edit().putBoolean("deleteAfter", on).apply() }
@@ -91,7 +95,9 @@ object Immich {
 
     fun on() = server.value.isNotEmpty() && key.value.isNotEmpty()
     private fun api() = ImmichApi(server.value, key.value)
-    private fun changed() { trouble.value = null; schedule() }
+    private fun changed() { trouble.value = null; schedule(); watch() }
+    /** Another server or account may never have had them, which mustn't look like they were deleted there. */
+    private fun unseen() = change { list -> list.map { it.copy(seen = false) } }
 
     /**
      * The server's address as typed, made whole: https unless http:// is typed (a server at home without a certificate),
@@ -111,7 +117,7 @@ object Immich {
         (0 until a.length()).map { i ->
             val o = a.getJSONObject(i)
             Item(o.getLong("id"), o.getString("uri"), o.getBoolean("video"), o.getLong("taken"), o.optBoolean("locked"), o.optBoolean("held"),
-                o.optLong("sent"), o.optBoolean("sentLocked"), o.optString("sha1"), o.optLong("size"), o.optBoolean("removing"))
+                o.optLong("sent"), o.optBoolean("sentLocked"), o.optString("sha1"), o.optLong("size"), o.optBoolean("removing"), o.optBoolean("seen"))
         }
     }.getOrDefault(emptyList())
 
@@ -123,7 +129,7 @@ object Immich {
         val a = JSONArray()
         for (it in next) a.put(JSONObject().put("id", it.id).put("uri", it.uri).put("video", it.video).put("taken", it.taken)
             .put("locked", it.locked).put("held", it.held).put("sent", it.sent).put("sentLocked", it.sentLocked)
-            .put("sha1", it.sha1).put("size", it.size).put("removing", it.removing))
+            .put("sha1", it.sha1).put("size", it.size).put("removing", it.removing).put("seen", it.seen))
         runCatching {
             val tmp = File(file.path + ".tmp")
             tmp.writeText(a.toString())
@@ -278,10 +284,12 @@ object Immich {
         if (item.sent == 0L) {
             val media = Media(Uri.parse(item.uri))
             val sha1 = media.sha1()
+            val to = server.value to key.value
             val name = media.name() ?: if (item.video) "video.mp4" else "photo.jpg"
             val new = api.upload(name, item.video, item.taken, sha1, media.size, item.locked) { media.open() }
             // Already there (sent by another app, say): it's in the library, not the locked folder, unless it's moved.
-            change { list -> list.map { if (it.id == item.id) it.copy(sent = System.currentTimeMillis(), sentLocked = item.locked && new, sha1 = sha1, size = media.size) else it } }
+            change { list -> list.map { if (it.id == item.id) it.copy(sent = System.currentTimeMillis(), sentLocked = item.locked && new, sha1 = sha1, size = media.size,
+                seen = to == (server.value to key.value)) else it } }
         }
         // Locked since it was sent, or while it was being sent.
         val now = find(item.id) ?: return
@@ -307,17 +315,63 @@ object Immich {
         if (trouble.value == null) schedule()
     }
 
-    // Opening the app.
-    private var clearing: Job? = null
+    // While the app is open.
+    private var visible = false
+    private var watching: Job? = null
 
-    /** The app was opened: whatever is left goes, and old copies are deleted a moment later, once the camera is up. */
+    /** The app came on screen: whatever is left goes, and the server is asked what was deleted there. */
     fun opened() {
+        visible = true
         release(null)
-        if (!on()) return
-        schedule()
-        if (deleteAfter.value && clearing?.isActive != true) clearing = KameraPlusApp.scope.launch {
-            delay(5000)
-            runCatching { clear() }
+        if (on()) schedule()
+        watch()
+    }
+
+    /** The app left the screen: a shot still shown is kept, so it's sent, and the server isn't asked anything more. */
+    fun closed() {
+        visible = false
+        watching?.cancel()
+        release(null)
+    }
+
+    /**
+     * Asks the server what was deleted there, now and every few seconds until the app leaves the screen. (Immich can also
+     * say so by itself, but only to a key that's allowed everything.) Old copies are deleted once, when the camera is up.
+     */
+    private fun watch() {
+        if (!visible || !on() || watching?.isActive == true) return
+        watching = KameraPlusApp.scope.launch {
+            delay(1000)
+            var first = true
+            while (on()) {
+                runCatching { follow() }
+                if (first) {
+                    first = false
+                    delay(4000)
+                    if (deleteAfter.value) runCatching { clear() }
+                }
+                delay(pace(listed().count { it.sent > 0L }, network()?.second == true))
+            }
+        }
+    }
+
+    /** How long to wait between two questions: longer over mobile data, and the more there is to ask about. */
+    internal fun pace(count: Int, wifi: Boolean) = (if (wifi) 10_000L else 60_000L) * (1 + count / 100)
+
+    /**
+     * Deletes here what was deleted on the server: what's in its bin, and what it had and no longer has (the locked folder
+     * has no bin). Without a clear answer nothing is deleted.
+     */
+    internal suspend fun follow() = withContext(Dispatchers.IO) {
+        val asked = server.value to key.value
+        val api = api().over((network() ?: return@withContext).first)
+        for (some in listed().filter { it.sent > 0L && !it.removing }.chunked(100)) {
+            val answers = api.look(some.map { it.sha1 })
+            if (asked != (server.value to key.value)) return@withContext
+            val gone = some.filter { item -> answers[item.sha1]?.let { if (it.id == null) item.seen else it.binned } == true }
+            val there = some.filter { !it.seen && answers[it.sha1]?.id != null }.map { it.id }.toSet() - gone.map { it.id }.toSet()
+            if (there.isNotEmpty()) change { list -> list.map { if (it.id in there) it.copy(seen = true) else it } }
+            deleteHere(gone)
         }
     }
 
@@ -330,20 +384,24 @@ object Immich {
      * counts) and the phone's is still the size it was when sent. Without an answer nothing is deleted.
      */
     internal suspend fun clear() = withContext(Dispatchers.IO) {
-        var gone = 0
         for (some in due(listed(), days.value, System.currentTimeMillis()).chunked(100)) {
             val there = api().check(some.map { it.sha1 })
-            for (item in some) {
-                if (item.sha1 !in there || !deleteAfter.value) continue
-                // Moved or deleted since the list was read: left alone.
-                if (find(item.id) != item) continue
-                val uri = Uri.parse(item.uri)
-                val size = try { Media(uri).size } catch (_: FileNotFoundException) { forget(listOf(uri)); continue } catch (_: Exception) { continue }
-                if (size != item.size) continue
-                val shot = Shot(uri, item.video, item.taken, item.taken, mine = true)
-                // Null: deleted. Otherwise Android would want to ask, which nobody is waiting for.
-                if (runCatching { Shots.delete(shot) == null }.getOrDefault(false)) { Thumbs.forget(shot); gone++ }
-            }
+            if (deleteAfter.value) deleteHere(some.filter { it.sha1 in there })
+        }
+    }
+
+    /** Deletes the phone's copies of these, each only if it's still the size it was when sent. Once begun, it's finished. */
+    private suspend fun deleteHere(some: List<Item>) = withContext(NonCancellable) {
+        var gone = 0
+        for (item in some) {
+            // Moved or deleted since the list was read: left alone.
+            if (find(item.id) != item) continue
+            val uri = Uri.parse(item.uri)
+            val size = try { Media(uri).size } catch (_: FileNotFoundException) { forget(listOf(uri)); continue } catch (_: Exception) { continue }
+            if (size != item.size) continue
+            val shot = Shot(uri, item.video, item.taken, item.taken, mine = true)
+            // Null: deleted. Otherwise Android would want to ask, which nobody is waiting for.
+            if (runCatching { Shots.delete(shot) == null }.getOrDefault(false)) { Thumbs.forget(shot); gone++ }
         }
         if (gone > 0) cleared.value++
     }
