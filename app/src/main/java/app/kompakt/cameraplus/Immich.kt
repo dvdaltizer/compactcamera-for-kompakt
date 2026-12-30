@@ -33,9 +33,9 @@ import java.io.FileNotFoundException
  *
  * Each photo and video taken from then on is listed in immich.json and sent by a job of Android's, which waits for the
  * network the settings allow and goes on after the app is closed. What's in the Locked album goes to Immich's locked
- * folder. What's deleted on the server is deleted here too: the app asks as it opens and every few seconds while it's on
- * screen. With Delete after sending, copies the server has are deleted when the app is next opened. Nothing wakes the
- * app for either.
+ * folder. What's deleted on the server is deleted here too, and what's moved to its locked folder moves to the Locked
+ * album: the app asks as it opens and every few seconds while it's on screen. With Delete after sending, copies the
+ * server has are deleted when the app is next opened. Nothing wakes the app for any of it.
  */
 object Immich {
     /**
@@ -71,7 +71,7 @@ object Immich {
     /** How many are waiting to be sent. */
     val waiting = MutableStateFlow(items.count { it.waiting })
     val trouble = MutableStateFlow<Trouble?>(null)
-    /** Counts up when copies have been deleted here by themselves, for the Gallery to look again. */
+    /** Counts up when copies have been deleted or locked here by themselves, for the Gallery to look again. */
     val cleared = MutableStateFlow(0)
 
     // The settings.
@@ -319,7 +319,7 @@ object Immich {
     private var visible = false
     private var watching: Job? = null
 
-    /** The app came on screen: whatever is left goes, and the server is asked what was deleted there. */
+    /** The app came on screen: whatever is left goes, and the server is asked what changed there. */
     fun opened() {
         visible = true
         release(null)
@@ -335,7 +335,7 @@ object Immich {
     }
 
     /**
-     * Asks the server what was deleted there, now and every few seconds until the app leaves the screen. (Immich can also
+     * Asks the server what was deleted or locked there, now and every few seconds until the app leaves the screen. (Immich can also
      * say so by itself, but only to a key that's allowed everything.) Old copies are deleted once, when the camera is up.
      */
     private fun watch() {
@@ -345,6 +345,7 @@ object Immich {
             var first = true
             while (on()) {
                 runCatching { follow() }
+                runCatching { followLocked() }
                 if (first) {
                     first = false
                     delay(4000)
@@ -373,6 +374,37 @@ object Immich {
             if (there.isNotEmpty()) change { list -> list.map { if (it.id in there) it.copy(seen = true) else it } }
             deleteHere(gone)
         }
+    }
+
+    /** Moves to the Locked album what was moved to the server's locked folder. */
+    internal suspend fun followLocked() = withContext(Dispatchers.IO) {
+        val asked = server.value to key.value
+        val api = api().over((network() ?: return@withContext).first)
+        for (some in listed().filter { it.sent > 0L && !it.removing && !it.locked && !it.sentLocked }.chunked(100)) {
+            val there = api.look(some.map { it.sha1 }).filterValues { it.id != null && !it.binned }.mapValues { it.value.id!! }
+            val locked = api.locked(there.values.distinct())
+            if (asked != (server.value to key.value)) return@withContext
+            lockHere(some.filter { there[it.sha1] in locked })
+        }
+    }
+
+    /** Moves these to the Locked album. Once begun, it's finished. */
+    private suspend fun lockHere(some: List<Item>) = withContext(NonCancellable) {
+        var moved = 0
+        for (item in some) {
+            // Moved or deleted since the list was read: left alone.
+            if (find(item.id) != item) continue
+            val uri = Uri.parse(item.uri)
+            try { Media(uri).size } catch (_: FileNotFoundException) { forget(listOf(uri)); continue } catch (_: Exception) { continue }
+            fun there(yes: Boolean) = change { list -> list.map { if (it.id == item.id) it.copy(sentLocked = yes) else it } }
+            // It's in the server's locked folder already, so there's nothing to ask for once it's locked here.
+            there(true)
+            val ask = runCatching { Locked.lock(listOf(Shot(uri, item.video, item.taken, item.taken, mine = true))) }
+            // Android would want to ask, which nobody is waiting for: it stays where it was.
+            if (ask.getOrNull() != null) Locked.confirmed(false)
+            if (find(item.id)?.locked == true) moved++ else there(false)
+        }
+        if (moved > 0) cleared.value++
     }
 
     /** What was sent at least [days] days ago, and is where it belongs on the server. */

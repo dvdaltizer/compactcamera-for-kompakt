@@ -16,12 +16,12 @@ import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 
 /**
- * The four calls to Immich's API the app makes, as version 4.0 documents them (version 3 takes them too). The key needs
+ * The five calls to Immich's API the app makes, as version 4.0 documents them (version 3 takes them too). The key needs
  * asset.upload, asset.update to move photos that are locked after they were sent, and asset.delete to delete them there.
  */
 class ImmichApi(private val server: String, private val key: String, private val network: Network? = null) {
     /** The server answered, but not with yes. */
-    class Refusal(val code: Int) : IOException("Immich answered $code")
+    class Refusal(val code: Int, val words: String = "") : IOException("Immich answered $code")
 
     /** The same, over one network only. */
     fun over(network: Network) = ImmichApi(server, key, network)
@@ -85,6 +85,23 @@ class ImmichApi(private val server: String, private val key: String, private val
         catch (e: Refusal) { if (e.code == 404 || e.code == 405) json("PUT", "/assets", body) { _, _ -> } else throw e }
     }
 
+    /**
+     * Which of these (by their ids there) are in the server's locked folder. A key isn't shown what's in it, but it's
+     * refused a change to it, by name; so a change is asked for that's never made: the same one twice, which the server
+     * turns down once it has looked at whether each may be changed. One refusal stands for all, so they're halved until
+     * it's known which.
+     */
+    suspend fun locked(ids: List<String>): Set<String> {
+        if (ids.isEmpty()) return emptySet()
+        val items = JSONArray()
+        for (id in ids + ids.first()) items.put(JSONObject().put("assetId", id).put("key", "compactcamera").put("value", JSONObject()))
+        val refused = try { json("PUT", "/assets/metadata", JSONObject().put("items", items)) { _, _ -> false } }
+        catch (e: Refusal) { if (e.code == 400) "asset.update access" in e.words else throw e }
+        if (!refused) return emptySet()
+        if (ids.size == 1) return ids.toSet()
+        return locked(ids.take(ids.size / 2)) + locked(ids.drop(ids.size / 2))
+    }
+
     /** Puts a photo or video in the server's bin. */
     suspend fun delete(id: String) = json("DELETE", "/assets", JSONObject().put("ids", JSONArray().put(id))) { _, _ -> }
 
@@ -124,7 +141,7 @@ class ImmichApi(private val server: String, private val key: String, private val
                     val early = runCatching { connection.responseCode }.getOrDefault(-1)
                     if (early >= 400) early else throw e
                 }
-                if (code !in 200..299) throw Refusal(code)
+                if (code !in 200..299) throw Refusal(code, runCatching { connection.errorStream?.bufferedReader()?.use { it.readText() } }.getOrNull().orEmpty())
                 val body = connection.inputStream.bufferedReader().use { it.readText() }
                 val result = try { read(code, body) } catch (e: JSONException) { throw IOException(e) }
                 if (done.isActive) done.resume(result)

@@ -36,7 +36,7 @@ CompactCamera turns off Android's cloud backup. Uninstalling it, or clearing its
 - This is off until you type your server's address and an API key in Settings › Immich. Empty either one to turn it off.
 - From then on, each photo and video you take with CompactCamera is sent to that server and nowhere else, with everything written in it, the location included if Location is on. Photos you lock go to Immich's locked folder.
 - The address and the key are kept in the app's private storage. The connection is encrypted (https) unless you type an address that starts with http://.
-- While CompactCamera is open, it asks the server which of the photos and videos it sent are still there. What you delete in Immich, even just into its bin, is deleted from the phone too.
+- While CompactCamera is open, it asks the server which of the photos and videos it sent are still there. What you delete in Immich, even just into its bin, is deleted from the phone too, and what you move to Immich's locked folder moves to the Locked album.
 - Deleting on the phone leaves the server's copy alone, unless you choose to delete it there too. What's in Immich's locked folder can only be deleted or taken out in Immich.
 - What happens on the server is up to whoever runs it. Slow Pixels has no part in it.
 
